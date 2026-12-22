@@ -1,0 +1,21 @@
+{
+  "revision": "50d587fbed6e9a623bedd1db769bece83c047c48b779f0d6a667d94921f554f0",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 150,
+  "selected": [
+    "cosmoteer-yard"
+  ]
+}

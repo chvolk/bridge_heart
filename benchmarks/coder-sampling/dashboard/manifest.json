@@ -1,0 +1,39 @@
+{
+  "image": "sha256:2346b216750dbafb48b4fb63b236ef342438de7ca6ccb94851622fd113d4eb52",
+  "revision": "54aa570b87bc2c0105d43179ed36cf914a225a91ff86f309dc355adbbe628471",
+  "sampling": {
+    "layout": "stable",
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "coderProfiles": {
+    "baseline": {
+      "temperature": 0.2,
+      "top_k": 40,
+      "top_p": 0.9,
+      "min_p": 0.05,
+      "repeat_penalty": 1
+    },
+    "qwen": {
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8,
+      "min_p": 0,
+      "repeat_penalty": 1.05
+    }
+  },
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 3,
+  "timeout": 1800,
+  "selected": [
+    "journey-releases"
+  ]
+}

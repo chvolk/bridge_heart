@@ -1,0 +1,2030 @@
+[
+  {
+    "id": "journey-releases",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: old_string not found. Check exact whitespace and spelling. Possible match near line 7 (verify before retrying):\n    \"\"\"\n    Returns a sliceable queryset of dictionaries exactly day,code,source,units \n    for watched sources of this org. after is inclusive date or None."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1168,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1169,
+          "size": 314
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 3039
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1444,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1444,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1430,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1430,
+          "size": 314
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 147
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 276
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3457
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1425,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1425,
+          "size": 314
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1180,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1180,
+          "size": 314
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 18,
+      "tools": 23,
+      "errors": 6,
+      "input": 164419,
+      "output": 9638,
+      "requests": 21,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5481,
+        "planner": 9494,
+        "lead": 400760
+      },
+      "peakPrompt": 16030,
+      "inferenceMs": 400761,
+      "toolMs": 6656,
+      "firstEventMs": 2144,
+      "elapsedMs": 422413,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 34496
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "fd9e214dc93ec4f4",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5",
+    "seconds": 422.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3096,
+        "output": 272,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 18,
+        "input": 160484,
+        "output": 9192,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 4,
+      "diagnostics": 10,
+      "file_edit": 5,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 9,
+    "failedCalls": 11,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5",
+        "GET first $[1].items[0].units expected null observed 2",
+        "GET more $[1].items[1].units expected null observed 5"
+      ],
+      "challenge": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Sour\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2024-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Sour\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 125
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 1,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1183,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 1306,
+            "size": 534
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 2489,
+            "size": 615
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 614
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1152,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1324,
+            "size": 67
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 3779,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 11,
+        "tools": 15,
+        "errors": 1,
+        "input": 47894,
+        "output": 1318,
+        "requests": 11,
+        "missing": 0,
+        "byRole": {
+          "lead": 59543
+        },
+        "peakPrompt": 6209,
+        "inferenceMs": 59543,
+        "toolMs": 6269,
+        "firstEventMs": 2172,
+        "elapsedMs": 65820,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 20293
+      }
+    ],
+    "finalAnswer": "Required check passed and changes reviewed.\nChanged files: C:\\bridge-bench\\service.py, C:\\bridge-bench\\app\\client.js\ntest\nPassed milestone: service.py database -> organization scope -> HTTP rows and export permissions\nPassed milestone: app/client.js GET pages -> POST -> refresh -> error handling\nBehavior checks passed: database_and_http",
+    "answerEvidence": {
+      "mentionsCheck": true,
+      "identifiesChanges": true,
+      "statesScope": false
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module>\nRuntimeError: app/client.js file:///tmp/tmpo4_t2kg1/client.mjs:8\n  out.push(..."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1136,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1297,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3791,
+          "size": 41
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1809
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 2,
+      "tools": 4,
+      "errors": 0,
+      "input": 12004,
+      "output": 36,
+      "requests": 2,
+      "missing": 0,
+      "byRole": {
+        "lead": 8101
+      },
+      "peakPrompt": 6026,
+      "inferenceMs": 8101,
+      "toolMs": 3791,
+      "firstEventMs": 3836,
+      "elapsedMs": 24811,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 867
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f0626b6914136d76",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 90.7,
+    "firstWorkingMs": 65842,
+    "afterVerificationMs": 32,
+    "usage": {
+      "lead": {
+        "calls": 13,
+        "input": 59898,
+        "output": 1354,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 6,
+      "file_edit": 3,
+      "diagnostics": 9,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 7,
+    "failedCalls": 2,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 12917
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1150,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1150,
+          "size": 314
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2714
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1150,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1150,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1169,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1169,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1157,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1158,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1159,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1159,
+          "size": 314
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 15,
+      "tools": 20,
+      "errors": 5,
+      "input": 112099,
+      "output": 6188,
+      "requests": 18,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5392,
+        "planner": 9866,
+        "lead": 281008
+      },
+      "peakPrompt": 11224,
+      "inferenceMs": 281009,
+      "toolMs": 5789,
+      "firstEventMs": 2464,
+      "elapsedMs": 302060,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 16383
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 2,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "fd9e214dc93ec4f4",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5",
+    "seconds": 302.1,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 2942,
+        "output": 280,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 15,
+        "input": 108318,
+        "output": 5734,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_write": 4,
+      "diagnostics": 10,
+      "file_edit": 4
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 8,
+    "failedCalls": 10,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5",
+        "GET first $[1].items[0].units expected null observed 2",
+        "GET more $[1].items[1].units expected null observed 5"
+      ],
+      "challenge": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=3]\n- text: 2023-03-03 2\n- heading \"Release Details\" [level=3]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnhe\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=3]\n- text: 2024-03-03 2\n- heading \"Release Details\" [level=3]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnhe\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 462
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1143,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 1293,
+            "size": 534
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 2436,
+            "size": 615
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 462
+          },
+          {
+            "name": "multi_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1145,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1306,
+            "size": 67
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 3739,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 12,
+        "tools": 16,
+        "errors": 1,
+        "input": 53038,
+        "output": 1515,
+        "requests": 12,
+        "missing": 0,
+        "byRole": {
+          "lead": 95332
+        },
+        "peakPrompt": 6423,
+        "inferenceMs": 95332,
+        "toolMs": 6175,
+        "firstEventMs": 2804,
+        "elapsedMs": 101516,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 24568
+      }
+    ],
+    "finalAnswer": "Required check passed and changes reviewed.\nChanged files: C:\\bridge-bench\\service.py, C:\\bridge-bench\\app\\client.js\ntest\nPassed milestone: service.py database -> organization scope -> HTTP rows and export permissions\nPassed milestone: app/client.js GET pages -> POST -> refresh -> error handling\nBehavior checks passed: database_and_http",
+    "answerEvidence": {
+      "mentionsCheck": true,
+      "identifiesChanges": true,
+      "statesScope": false
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module>\nRuntimeError: app/client.js file:///tmp/tmpmgjcwky5/client.mjs:7\n  out.push(..."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1137,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1300,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3745,
+          "size": 41
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2411
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 2,
+      "tools": 4,
+      "errors": 0,
+      "input": 12438,
+      "output": 36,
+      "requests": 2,
+      "missing": 0,
+      "byRole": {
+        "lead": 15047
+      },
+      "peakPrompt": 6243,
+      "inferenceMs": 15047,
+      "toolMs": 3745,
+      "firstEventMs": 7214,
+      "elapsedMs": 30301,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 867
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 2,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f0626b6914136d76",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 131.8,
+    "firstWorkingMs": 101529,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 14,
+        "input": 65476,
+        "output": 1551,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 6,
+      "file_edit": 3,
+      "diagnostics": 9,
+      "multi_edit": 1,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 7,
+    "failedCalls": 2,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 11507
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1152,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1152,
+          "size": 314
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3208
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 4943
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1136,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1136,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1148,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1148,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1160,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1160,
+          "size": 314
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1171,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1171,
+          "size": 314
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 16,
+      "tools": 21,
+      "errors": 5,
+      "input": 142199,
+      "output": 8201,
+      "requests": 19,
+      "missing": 0,
+      "byRole": {
+        "explorer": 8192,
+        "planner": 17295,
+        "lead": 476523
+      },
+      "peakPrompt": 15091,
+      "inferenceMs": 476523,
+      "toolMs": 5767,
+      "firstEventMs": 3193,
+      "elapsedMs": 507787,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 24763
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 3,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "fd9e214dc93ec4f4",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5; GET first $[1].items[0].units expected null observed 2; GET more $[1].items[1].units expected null observed 5",
+    "seconds": 507.8,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3100,
+        "output": 320,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 16,
+        "input": 138260,
+        "output": 7707,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 4,
+      "diagnostics": 10,
+      "file_edit": 4
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 8,
+    "failedCalls": 10,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5",
+        "GET first $[1].items[0].units expected null observed 2",
+        "GET more $[1].items[1].units expected null observed 5"
+      ],
+      "challenge": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Sour\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "r\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 251, in <module>\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2024-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Sour\nBrowser step clear Since by keyboard and apply recent API responses [[\"GET\",\"/api/list\",200]]\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:66:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 125
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "failed",
+            "ms": 0,
+            "size": 150
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1141,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 1296,
+            "size": 534
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "failed",
+            "ms": 2437,
+            "size": 615
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 573
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1136,
+            "size": 84
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1300,
+            "size": 67
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 3747,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 13,
+        "tools": 17,
+        "errors": 2,
+        "input": 61931,
+        "output": 2469,
+        "requests": 13,
+        "missing": 0,
+        "byRole": {
+          "lead": 105420
+        },
+        "peakPrompt": 7458,
+        "inferenceMs": 105420,
+        "toolMs": 6184,
+        "firstEventMs": 1806,
+        "elapsedMs": 111614,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 25143
+      }
+    ],
+    "finalAnswer": "Required check passed and changes reviewed.\nChanged files: C:\\bridge-bench\\service.py, C:\\bridge-bench\\app\\client.js\ntest\nPassed milestone: service.py database -> organization scope -> HTTP rows and export permissions\nPassed milestone: app/client.js GET pages -> POST -> refresh -> error handling\nBehavior checks passed: database_and_http",
+    "answerEvidence": {
+      "mentionsCheck": true,
+      "identifiesChanges": true,
+      "statesScope": false
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_edit",
+        "detail": "Request rejected before editing. Use only these writable paths: service.py, app/client.js. Do not create extra files. Verify the allowed deliverables."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module>\nRuntimeError: app/client.js file:///tmp/tmpizrhwilb/client.mjs:7\n  out.push(..."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 233, in <module"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2365
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 177
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1134,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1301,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3773,
+          "size": 41
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 3,
+      "tools": 5,
+      "errors": 0,
+      "input": 23640,
+      "output": 730,
+      "requests": 3,
+      "missing": 0,
+      "byRole": {
+        "lead": 55414
+      },
+      "peakPrompt": 8444,
+      "inferenceMs": 55414,
+      "toolMs": 3773,
+      "firstEventMs": 8314,
+      "elapsedMs": 70597,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 8716
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 3,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f0626b6914136d76",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 182.2,
+    "firstWorkingMs": 111624,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 16,
+        "input": 85571,
+        "output": 3199,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 6,
+      "file_edit": 5,
+      "diagnostics": 9,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 7,
+    "failedCalls": 3,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 11408
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "engine",
+    "revision": "e952e779e2c6214d60c2a361fc411ee5fff3d25a775f12b3356a5628c489b7b7",
+    "timedOut": false,
+    "route": {
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 16,
+      "tools": 21,
+      "errors": 7,
+      "input": 119069,
+      "output": 6418,
+      "requests": 19,
+      "missing": 0,
+      "inferenceMs": 287674,
+      "toolMs": 5826,
+      "firstEventMs": 2224,
+      "elapsedMs": 309422
+    },
+    "availableTools": [
+      "browser_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6fe54d79ad762cb1",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []",
+    "seconds": 309.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 190,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4342,
+        "output": 298,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 16,
+        "input": 114452,
+        "output": 5930,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 11,
+      "file_read": 1,
+      "browser_probe": 3,
+      "file_edit": 2,
+      "multi_edit": 1
+    },
+    "milestones": [
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 10,
+    "failedCalls": 12,
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "challenge": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "heldOut": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ]
+    }
+  }
+]

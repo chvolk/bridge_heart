@@ -1,0 +1,27 @@
+{
+  "revision": "afabc7b405f345111e4f3c1ba8277e1f6b433f46b0ba867da69794e473ed135b",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 180,
+  "selected": [
+    "api",
+    "counter",
+    "docs-version",
+    "compat-unknown",
+    "compat-url-kit",
+    "compat-time-format",
+    "compat-grid-reader"
+  ]
+}

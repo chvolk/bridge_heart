@@ -1,0 +1,28 @@
+{
+  "revision": "63760ad15888008690b421668f402b31b7cab8b1510d31de07dc4420aac35c7f",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 3,
+  "timeout": 180,
+  "selected": [
+    "stripe-events",
+    "stripe-price",
+    "ui-form",
+    "ui-overflow",
+    "api",
+    "counter",
+    "docs-version",
+    "compat-unknown"
+  ]
+}

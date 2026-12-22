@@ -1,0 +1,216 @@
+[
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "memory",
+    "atStart": [
+      39048,
+      9101,
+      135170,
+      0
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "warm",
+    "sample": {
+      "seconds": 2.67,
+      "correct": true,
+      "seed": 7,
+      "prompt": 707,
+      "completion": 82,
+      "cached": 0,
+      "finish": "stop",
+      "decode_tps": 37.677204965390466,
+      "prefill_ms": 517.888
+    }
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "generation",
+    "seconds": 29.133,
+    "samples": [
+      {
+        "seed": 600,
+        "correct": true,
+        "seconds": 29.131,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 40.566174205519225
+      },
+      {
+        "seed": 601,
+        "correct": true,
+        "seconds": 14.762,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 40.032573726830364
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "generation",
+    "seconds": 29.854,
+    "samples": [
+      {
+        "seed": 602,
+        "correct": true,
+        "seconds": 14.483,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 40.51214953034391
+      },
+      {
+        "seed": 603,
+        "correct": true,
+        "seconds": 29.852,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 38.22218529770371
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "loading",
+    "memory": [
+      74053,
+      9101,
+      135170,
+      0
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "ready",
+    "memory": [
+      35797,
+      9101,
+      135170,
+      0
+    ],
+    "gpuMiB": [
+      "37115"
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "warm",
+    "sample": {
+      "seconds": 3.05,
+      "correct": true,
+      "seed": 7,
+      "prompt": 707,
+      "completion": 82,
+      "cached": 0,
+      "finish": "stop",
+      "decode_tps": 35.64176070297873,
+      "prefill_ms": 773.19
+    }
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "generation",
+    "seconds": 17.077,
+    "samples": [
+      {
+        "seed": 600,
+        "correct": true,
+        "seconds": 17.076,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 35.06656102053434
+      },
+      {
+        "seed": 601,
+        "correct": true,
+        "seconds": 17.075,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 35.06571564711982
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "generation",
+    "seconds": 16.815,
+    "samples": [
+      {
+        "seed": 602,
+        "correct": true,
+        "seconds": 16.814,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 34.99845150080469
+      },
+      {
+        "seed": 603,
+        "correct": true,
+        "seconds": 16.814,
+        "prompt": 441,
+        "completion": 577,
+        "finish": "tool_calls",
+        "decode_tps": 34.99836856563197
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "complete",
+    "minimumMiB": 35206,
+    "guard": [],
+    "memory": [
+      74077,
+      9101,
+      135170,
+      0
+    ]
+  },
+  {
+    "restored": true,
+    "memory": [
+      38765,
+      9104,
+      135172,
+      0
+    ]
+  }
+]

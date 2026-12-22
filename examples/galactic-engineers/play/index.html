@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galactic Engineers · Orbital duel</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<header><div class="row"><span class="logo"></span><h1>Galactic Engineers</h1></div>
+<div class="row"><button id="help">How to play</button><button id="restart-btn">New game</button></div></header>
+<div class="layout">
+<div>
+<section>
+<div><h2>Vega <small>· Computer</small></h2><div id="opponent-stats" class="stats"></div></div>
+<div class="built" id="opponent-play-area"></div>
+</section>
+<section>
+<div><h2>Shared market</h2><small id="supply"></small></div>
+<div id="market" class="cards"></div>
+</section>
+<section>
+<div><h2>Your station</h2><div id="player-stats" class="stats"></div></div>
+<div class="built" id="player-play-area"></div>
+<div class="cards" id="player-hand"></div>
+<nav><div><strong id="round"></strong><br><small id="cycle"></small></div><button id="end-turn-btn">End turn →</button></nav>
+</section>
+</div>
+<aside>
+<div><h2>Flight plan</h2><p>Lead on stars after 10 rounds. Habitats score every round.</p>
+<p><b style="color:#ffd46c">⚡ Energy</b> buys market cards. They enter your discard pile.</p>
+<p><b style="color:#85ebe2">◆ Materials</b> build structures from your hand. Play gold and green resource cards first.</p>
+<p class="hint">Bright cards are available. Swipe a row for more cards on small screens.</p></div>
+<hr>
+<div><h2>Turn log</h2><div id="log-content" aria-live="polite"></div></div>
+</aside>
+</div>
+</main>
+<dialog id="modal"><h2 id="caption"></h2><div id="body"></div><button class="primary" id="dismiss">Got it</button></dialog>
+</body>
+</html>

@@ -3,3 +3,5 @@ dist/
 *.tsbuildinfo
 .env
 ss/
+
+.bridge-bench/

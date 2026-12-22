@@ -1,0 +1,26 @@
+{
+  "revision": "373f5ad3349417484dff702180bc287aa8ccaf2b45a6edcc299fad4c7301bf69",
+  "sampling": {
+    "thinking": "off",
+    "lead": 0.2,
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "turing",
+  "context": 65536,
+  "mode": "single",
+  "repeats": 1,
+  "timeout": 180,
+  "selected": [
+    "recurring",
+    "printer",
+    "rename",
+    "sins-recovery"
+  ]
+}

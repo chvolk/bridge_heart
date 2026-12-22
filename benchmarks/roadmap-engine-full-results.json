@@ -1,0 +1,472 @@
+[
+  {
+    "id": "engine",
+    "revision": "79ed813443fc468afae5e8b532555cb75d5d0e4371dd20fb175438fc5d0f28b1",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: old_string not found. Check exact whitespace and spelling. Possible match near line 25 (verify before retrying):\n// Card purchase buttons\nconst buyGeneratorButton = document.getElementById('buy-generator');\nconst buyBeaconButton = document.getElementById('buy-beacon');"
+      },
+      {
+        "name": "multi_edit",
+        "detail": "Error: old_string not found. Check exact whitespace and spelling. Possible match near line 108 (verify before retrying):\nfunction aiTurn() {\n    // AI automatically buys at least one affordable card\n    // AI will prioritize beacons (higher point value) but also buy generators if needed"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: old_string not found. Check exact whitespace and spelling. Possible match near line 108 (verify before retrying):\nfunction aiTurn() {\n    // AI automatically buys at least one affordable card\n    // AI will prioritize beacons (higher point value) but also buy generators if needed"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: Error: #credits expected 3 observed [\"0\"]"
+      }
+    ],
+    "browserEvidence": [
+      "{\"completed\":0,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buy-generator\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"buy-beacon\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 1 Credits: 3 Your Score: 0 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":1,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buy-generator\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"buy-beacon\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 2 Credits: 3 Your Score: 0 Rival Score: 1\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":2,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buy-generator\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"buy-beacon\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 3 Credits: 3 Your Score: 0 Rival Score: 3\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 248,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 199,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 261,
+          "size": 109
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 709,
+          "size": 221
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 6509
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 196,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 197,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 280,
+          "size": 109
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 674,
+          "size": 221
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 191
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 223,
+          "size": 631
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 276
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1170
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 991
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1198
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 287
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 885
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 192,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 190,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 265,
+          "size": 109
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 647,
+          "size": 221
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 287
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 253,
+          "size": 631
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 577,
+          "size": 631
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 154,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 158,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 228,
+          "size": 109
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 541,
+          "size": 221
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 24,
+      "tools": 35,
+      "errors": 7,
+      "input": 262379,
+      "output": 9787,
+      "requests": 27,
+      "missing": 1,
+      "byRole": {
+        "explorer": 6275,
+        "planner": 11765,
+        "lead": 518272
+      },
+      "peakPrompt": 17203,
+      "inferenceMs": 518272,
+      "toolMs": 3633,
+      "firstEventMs": 2327,
+      "elapsedMs": 539967,
+      "cached": 97530
+    },
+    "availableTools": [
+      "browser_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 540000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "57bf83842f844bfa",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 540,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 192,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4337,
+        "output": 312,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 24,
+        "input": 257767,
+        "output": 9283,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 16,
+      "file_read": 5,
+      "file_edit": 6,
+      "todo_write": 1,
+      "browser_probe": 3,
+      "multi_edit": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 12,
+    "failedCalls": 11,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 3,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "production"
+      ],
+      "heldOut": [
+        "Error: Incorrect production at round 2"
+      ]
+    }
+  }
+]

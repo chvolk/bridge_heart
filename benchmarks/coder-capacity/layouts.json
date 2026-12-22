@@ -1,0 +1,85 @@
+{
+  "files": 1194,
+  "readable": 162,
+  "context": 32768,
+  "pairs": {
+    "101": {
+      "default": {
+        "passed": true,
+        "seconds": 79.713,
+        "tools": 13,
+        "requests": 13,
+        "prefixes": 5,
+        "peak": 14475,
+        "prompt": 96435,
+        "cached": 39707,
+        "completion": 667,
+        "inferenceMs": 63292
+      },
+      "stable": {
+        "passed": true,
+        "seconds": 38.963,
+        "tools": 10,
+        "requests": 10,
+        "prefixes": 1,
+        "peak": 6763,
+        "prompt": 48396,
+        "cached": 39125,
+        "completion": 499,
+        "inferenceMs": 22839
+      }
+    },
+    "202": {
+      "stable": {
+        "passed": true,
+        "seconds": 33.615,
+        "tools": 9,
+        "requests": 9,
+        "prefixes": 1,
+        "peak": 6326,
+        "prompt": 39847,
+        "cached": 32350,
+        "completion": 449,
+        "inferenceMs": 17530
+      },
+      "default": {
+        "passed": true,
+        "seconds": 59.872,
+        "tools": 10,
+        "requests": 10,
+        "prefixes": 4,
+        "peak": 10195,
+        "prompt": 58793,
+        "cached": 26301,
+        "completion": 521,
+        "inferenceMs": 43755
+      }
+    },
+    "303": {
+      "default": {
+        "passed": true,
+        "seconds": 72.391,
+        "tools": 13,
+        "requests": 13,
+        "prefixes": 5,
+        "peak": 12072,
+        "prompt": 90609,
+        "cached": 48036,
+        "completion": 721,
+        "inferenceMs": 56138
+      },
+      "stable": {
+        "passed": true,
+        "seconds": 36.752,
+        "tools": 9,
+        "requests": 9,
+        "prefixes": 1,
+        "peak": 6335,
+        "prompt": 39854,
+        "cached": 31294,
+        "completion": 458,
+        "inferenceMs": 20733
+      }
+    }
+  }
+}

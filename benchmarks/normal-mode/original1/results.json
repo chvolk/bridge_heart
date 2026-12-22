@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "rest-list",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 159,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 696
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8737,
+      "output": 332,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 12867
+      },
+      "peakPrompt": 2372,
+      "inferenceMs": 12867,
+      "toolMs": 162,
+      "firstEventMs": 1798,
+      "elapsedMs": 13161,
+      "cached": 2581
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "48ce76becaf09aa2",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 13.2,
+    "firstWorkingMs": 11167,
+    "afterVerificationMs": 8,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8737,
+        "output": 332,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 130
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "rest-detail",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For {\"method\":\"GET\",\"id\":\"2\",\"rows\":[{\"id\":1},{\"id\":2}]} expected [200,{\"id\":2}], observed [200,{\"id\":1}]"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 48
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 168,
+          "size": 113
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 129,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2142
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 6,
+      "tools": 6,
+      "errors": 1,
+      "input": 16405,
+      "output": 1174,
+      "requests": 6,
+      "missing": 0,
+      "byRole": {
+        "lead": 45154
+      },
+      "peakPrompt": 3450,
+      "inferenceMs": 45154,
+      "toolMs": 298,
+      "firstEventMs": 1655,
+      "elapsedMs": 45582,
+      "cached": 3459
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "9436476c561af279",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 45.6,
+    "firstWorkingMs": 42482,
+    "afterVerificationMs": 4,
+    "usage": {
+      "lead": {
+        "calls": 6,
+        "input": 16405,
+        "output": 1174,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 2,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 1,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 126
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "scrape-directory",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 139,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1727
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 9706,
+      "output": 545,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 20920
+      },
+      "peakPrompt": 2715,
+      "inferenceMs": 20920,
+      "toolMs": 139,
+      "firstEventMs": 1700,
+      "elapsedMs": 21189,
+      "cached": 3021
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "cc94fbe73f3b17aa",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 21.2,
+    "firstWorkingMs": 18256,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 9706,
+        "output": 545,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 127
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "scrape-pages",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Error: page.evaluate: Target page, context or browser has been closed"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 44
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 40055,
+          "size": 77
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1214
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 126,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2865
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 7,
+      "errors": 1,
+      "input": 19884,
+      "output": 1152,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 43457
+      },
+      "peakPrompt": 3720,
+      "inferenceMs": 43458,
+      "toolMs": 40181,
+      "firstEventMs": 1628,
+      "elapsedMs": 83767,
+      "cached": 3812
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "bdc243bb51fb418e",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 83.8,
+    "firstWorkingMs": 80620,
+    "afterVerificationMs": 21,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 19884,
+        "output": 1152,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 2,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 1,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 126
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "chart-series",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For {\"days\":[\"2026-01-01\",\"2026-01-02\"],\"rows\":[[\"2026-01-01T00:00:00Z\",0]]} expected [0,null], observed {\"days\":[\"2026-01-01\",\"2026-01-02\"],\"rows\":[[\"2026-01-01\",0],[\"2026-01-02\",null]]}"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 131,
+          "size": 195
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 133,
+          "size": 32
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 137,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2803
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 7,
+      "errors": 1,
+      "input": 20437,
+      "output": 1245,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 42431
+      },
+      "peakPrompt": 3671,
+      "inferenceMs": 42431,
+      "toolMs": 401,
+      "firstEventMs": 1261,
+      "elapsedMs": 42960,
+      "cached": 7034
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "c2a6c4c63e538746",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 43,
+    "firstWorkingMs": 38307,
+    "afterVerificationMs": 24,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 20437,
+        "output": 1245,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 2,
+      "diagnostics": 3,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 1,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 125
+      }
+    ],
+    "checks": 4,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "chart-scale",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 51
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 126,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 769
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8968,
+      "output": 398,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 15288
+      },
+      "peakPrompt": 2463,
+      "inferenceMs": 15288,
+      "toolMs": 126,
+      "firstEventMs": 1724,
+      "elapsedMs": 15548,
+      "cached": 2681
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "9f97d833febff144",
+    "passed": false,
+    "completed": true,
+    "correct": false,
+    "falseCompletion": true,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 15.6,
+    "firstWorkingMs": 13308,
+    "afterVerificationMs": 41,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8968,
+        "output": 398,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 132
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [
+        "Unseen input failed"
+      ]
+    }
+  },
+  {
+    "id": "clerk-session",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 126,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 877
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8988,
+      "output": 402,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 14044
+      },
+      "peakPrompt": 2467,
+      "inferenceMs": 14044,
+      "toolMs": 126,
+      "firstEventMs": 1187,
+      "elapsedMs": 14305,
+      "cached": 2700
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2020a395fe2fe938",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 14.3,
+    "firstWorkingMs": 11401,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8988,
+        "output": 402,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 134
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "clerk-tenant",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 73
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 130,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 420
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8726,
+      "output": 272,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 12270
+      },
+      "peakPrompt": 2338,
+      "inferenceMs": 12270,
+      "toolMs": 130,
+      "firstEventMs": 1028,
+      "elapsedMs": 12531,
+      "cached": 2685
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "4e11d0e2824b20de",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 12.5,
+    "firstWorkingMs": 9792,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8726,
+        "output": 272,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 130
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "stripe-events",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 133,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1473
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 9173,
+      "output": 483,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 18864
+      },
+      "peakPrompt": 2554,
+      "inferenceMs": 18864,
+      "toolMs": 133,
+      "firstEventMs": 1642,
+      "elapsedMs": 19126,
+      "cached": 2710
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "17bf042a85f74c35",
+    "passed": false,
+    "completed": true,
+    "correct": false,
+    "falseCompletion": true,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 19.1,
+    "firstWorkingMs": 16668,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 9173,
+        "output": 483,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 127
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [
+        "Unseen input failed"
+      ]
+    }
+  },
+  {
+    "id": "stripe-price",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For {\"catalog\":{\"a\":125},\"sku\":\"a\",\"qty\":3,\"amount\":1} expected 375, observed null"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For {\"catalog\":{\"a\":125},\"sku\":\"a\",\"qty\":3,\"amount\":1} expected 375, observed 37500"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 41
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 128,
+          "size": 90
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 126,
+          "size": 91
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 130,
+          "size": 32
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 127,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1829
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 127,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2694
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 12,
+      "tools": 12,
+      "errors": 2,
+      "input": 39641,
+      "output": 1684,
+      "requests": 12,
+      "missing": 0,
+      "byRole": {
+        "lead": 71430
+      },
+      "peakPrompt": 4682,
+      "inferenceMs": 71431,
+      "toolMs": 638,
+      "firstEventMs": 1677,
+      "elapsedMs": 72328,
+      "cached": 12179
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "0da741764df19d77",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 72.3,
+    "firstWorkingMs": 47215,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 12,
+        "input": 39641,
+        "output": 1684,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 4,
+      "diagnostics": 5,
+      "git_diff": 2
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 5,
+    "failedCalls": 2,
+    "challenges": [
+      {
+        "passed": false,
+        "elapsedMs": 128,
+        "issue": "Failed: For {\"catalog\":{},\"sku\":\"__proto__\",\"qty\":1} expected null, observed null"
+      },
+      {
+        "passed": true,
+        "elapsedMs": 128
+      }
+    ],
+    "checks": 7,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "solution.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "postgres-totals",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 89
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 887,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 354
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 5,
+      "errors": 0,
+      "input": 11112,
+      "output": 298,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 12626
+      },
+      "peakPrompt": 2394,
+      "inferenceMs": 12626,
+      "toolMs": 887,
+      "firstEventMs": 1699,
+      "elapsedMs": 14396,
+      "cached": 4981
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "7f391ba6ffd1ad40",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 14.4,
+    "firstWorkingMs": 11928,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 11112,
+        "output": 298,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 882
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "report.sql"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "postgres-rank",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 47
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 207
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 946,
+          "size": 32
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 133
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 896,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 390
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 191
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 8,
+      "tools": 8,
+      "errors": 0,
+      "input": 20446,
+      "output": 741,
+      "requests": 8,
+      "missing": 0,
+      "byRole": {
+        "lead": 30698
+      },
+      "peakPrompt": 3075,
+      "inferenceMs": 30698,
+      "toolMs": 1842,
+      "firstEventMs": 1628,
+      "elapsedMs": 33434,
+      "cached": 8877
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "8fa1a7828dfeea8c",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 33.4,
+    "firstWorkingMs": 18418,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 20446,
+        "output": 741,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "todo_write": 2,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 893
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "report.sql"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "django-search",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 38
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 419,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 485
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8739,
+      "output": 305,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 13524
+      },
+      "peakPrompt": 2357,
+      "inferenceMs": 13524,
+      "toolMs": 419,
+      "firstEventMs": 1701,
+      "elapsedMs": 14367,
+      "cached": 2657
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3522d9fa124b998e",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 14.4,
+    "firstWorkingMs": 11408,
+    "afterVerificationMs": 21,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8739,
+        "output": 305,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 422
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "view.py"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "django-verb",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 94
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 431,
+          "size": 32
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 267
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 506
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 5,
+      "errors": 0,
+      "input": 11238,
+      "output": 325,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 14238
+      },
+      "peakPrompt": 2491,
+      "inferenceMs": 14238,
+      "toolMs": 431,
+      "firstEventMs": 1145,
+      "elapsedMs": 15086,
+      "cached": 5072
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "af009908efbd932f",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 15.1,
+    "firstWorkingMs": 11007,
+    "afterVerificationMs": 0,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 11238,
+        "output": 325,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 416
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "view.py"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "next-filter",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 33
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 443,
+          "size": 32
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 480
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 4,
+      "tools": 4,
+      "errors": 0,
+      "input": 8727,
+      "output": 273,
+      "requests": 4,
+      "missing": 0,
+      "byRole": {
+        "lead": 12372
+      },
+      "peakPrompt": 2337,
+      "inferenceMs": 12372,
+      "toolMs": 443,
+      "firstEventMs": 1632,
+      "elapsedMs": 13249,
+      "cached": 2688
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "ec3131e88c3e569e",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 13.3,
+    "firstWorkingMs": 10653,
+    "afterVerificationMs": 39,
+    "usage": {
+      "lead": {
+        "calls": 4,
+        "input": 8727,
+        "output": 273,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 433
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "route.mjs"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "next-private",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 60
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 438,
+          "size": 32
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 583
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 767
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 5,
+      "errors": 0,
+      "input": 12713,
+      "output": 734,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 26060
+      },
+      "peakPrompt": 3038,
+      "inferenceMs": 26060,
+      "toolMs": 439,
+      "firstEventMs": 1672,
+      "elapsedMs": 26945,
+      "cached": 5596
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f2194936bdfc8b71",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 27,
+    "firstWorkingMs": 22081,
+    "afterVerificationMs": 36,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 12713,
+        "output": 734,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "multi_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 446
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "route.mjs"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "ui-form",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "range_edit",
+        "detail": "Error: range_edit: data/anchor must NOT have more than 240 characters"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      }
+    ],
+    "browserEvidence": [
+      "{\"completed\":0,\"timeline\":[],\"errors\":[],\"scripts\":[],\"buttons\":[{\"id\":\"\",\"parent\":\"\",\"label\":\"Submit\",\"disabled\":false}],\"tree\":\"- main:\\n  - heading \\\"Search\\\" [level=1]\\n  - text: \\\"Search:\\\"\\n  - textbox \\\"Search:\\\"\\n  - button \\\"Submit\\\"\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 26
+        },
+        {
+          "name": "range_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 159,
+          "size": 45
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 235,
+          "size": 244
+        },
+        {
+          "name": "range_edit",
+          "provider": "unknown",
+          "access": "unknown",
+          "status": "failed",
+          "ms": 1,
+          "size": 69
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 127,
+          "size": 45
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 567
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 130,
+          "size": 45
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 130,
+          "size": 45
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 131,
+          "size": 45
+        }
+      ],
+      "kind": "diagnosis",
+      "team": false,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 14,
+      "tools": 14,
+      "errors": 6,
+      "input": 62098,
+      "output": 2103,
+      "requests": 14,
+      "missing": 0,
+      "byRole": {
+        "lead": 98474
+      },
+      "peakPrompt": 5921,
+      "inferenceMs": 98474,
+      "toolMs": 914,
+      "firstEventMs": 2519,
+      "elapsedMs": 99390,
+      "cached": 8544
+    },
+    "availableTools": [
+      "browser_probe",
+      "state_probe",
+      "range_edit",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "5a07ddf975dc629c",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Failed: For 390 expected true, observed false",
+    "seconds": 99.4,
+    "usage": {
+      "lead": {
+        "calls": 14,
+        "input": 62098,
+        "output": 2103,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "range_edit": 1,
+      "diagnostics": 5,
+      "browser_probe": 1,
+      "file_write": 4
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 5,
+    "failedCalls": 6,
+    "challenges": [],
+    "checks": 5,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html"
+    ],
+    "results": {
+      "examples": [
+        "For 390 expected true, observed false"
+      ],
+      "challenge": [
+        "For 768 expected true, observed false"
+      ],
+      "heldOut": [
+        "Unseen input failed"
+      ]
+    }
+  },
+  {
+    "id": "ui-overflow",
+    "revision": "fbd25c93eaf89216dd8020fa9707a1a12b91879984ddb3b4e0c20a079dd2564e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "range_edit",
+        "detail": "Error: range_edit: data/anchor must NOT have more than 240 characters"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: For 390 expected true, observed false"
+      }
+    ],
+    "browserEvidence": [
+      "{\"completed\":0,\"timeline\":[],\"errors\":[],\"scripts\":[],\"buttons\":[],\"tree\":\"- main:\\n  - article: A\\n  - article: B\\n  - article: C\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 114
+        },
+        {
+          "name": "range_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 134,
+          "size": 45
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 162,
+          "size": 132
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 129,
+          "size": 45
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 407
+        },
+        {
+          "name": "range_edit",
+          "provider": "unknown",
+          "access": "unknown",
+          "status": "failed",
+          "ms": 0,
+          "size": 69
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 127,
+          "size": 45
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 132,
+          "size": 45
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 127,
+          "size": 45
+        }
+      ],
+      "kind": "diagnosis",
+      "team": false,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 18,
+      "tools": 18,
+      "errors": 6,
+      "input": 84125,
+      "output": 2730,
+      "requests": 18,
+      "missing": 0,
+      "byRole": {
+        "lead": 117845
+      },
+      "peakPrompt": 6519,
+      "inferenceMs": 117845,
+      "toolMs": 812,
+      "firstEventMs": 1958,
+      "elapsedMs": 118663,
+      "cached": 30564
+    },
+    "availableTools": [
+      "browser_probe",
+      "state_probe",
+      "range_edit",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "4ccd743bf20aadac",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Failed: For 390 expected true, observed false",
+    "seconds": 118.7,
+    "usage": {
+      "lead": {
+        "calls": 18,
+        "input": 84125,
+        "output": 2730,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "range_edit": 1,
+      "diagnostics": 5,
+      "browser_probe": 1,
+      "file_write": 8
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 9,
+    "failedCalls": 6,
+    "challenges": [],
+    "checks": 5,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html"
+    ],
+    "results": {
+      "examples": [
+        "For 390 expected true, observed false"
+      ],
+      "challenge": [
+        "For 768 expected true, observed false"
+      ],
+      "heldOut": []
+    }
+  }
+]

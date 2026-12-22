@@ -1,0 +1,2048 @@
+[
+  {
+    "id": "journey-releases",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 2295
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 462
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 125
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1177,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1161,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1417,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1157,
+          "size": 994
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1400,
+          "size": 994
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 16,
+      "tools": 16,
+      "errors": 5,
+      "input": 120086,
+      "output": 8078,
+      "requests": 19,
+      "missing": 0,
+      "byRole": {
+        "explorer": 4392,
+        "planner": 10005,
+        "lead": 304500
+      },
+      "peakPrompt": 12880,
+      "inferenceMs": 304500,
+      "toolMs": 6318,
+      "firstEventMs": 1678,
+      "elapsedMs": 325235,
+      "skills": [
+        "next",
+        "charts",
+        "frontend"
+      ],
+      "cached": 21255
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3f4fe712092a119d",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],",
+    "seconds": 325.3,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3082,
+        "output": 260,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 16,
+        "input": 116165,
+        "output": 7644,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 5,
+      "diagnostics": 5,
+      "file_edit": 3
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 4,
+    "failedCalls": 5,
+    "challenges": [],
+    "checks": 5,
+    "recoveryHints": 2,
+    "duplicateChars": 2832,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],[\"ui\",\"web\",\"2025-03-03\",null]]",
+        "GET first expected [200,{\"items\":[{\"code\":\"r02\",\"source\":\"web\",\"day\":\"2025-03-01\",\"units\":null},{\"code\":\"core\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-01\",\"code\":\"r02\",\"source\":\"web\",\"units\":2},{\"day\":\"2025-03-03\",\"code\":\"core\",\"source\":\"web\",\"units\":14}]}]",
+        "GET more expected [200,{\"items\":[{\"code\":\"ui\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null},{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-03\",\"code\":\"ui\",\"source\":\"web\",\"units\":null},{\"day\":\"2025-03-05\",\"code\":\"a07\",\"source\":\"web\",\"units\":5}]}]"
+      ],
+      "challenge": [
+        "\nRuntimeError: Visible state: - main:\n  - heading \"Release Dashboard\" [level=1]\n  - text: \"Since:\"\n  - textbox \"Since:\": 2023-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - button \"Export\"\n  - heading \"Release Activity\" [level=2]\n  - text: 2 Mar 3, 2023\n  - heading \"Release Details\" [level=2]\n  - table:\n    - rowgroup:\n      - row \"Day Code Source Units\":\n        - columnheader \"Day\"\n        - columnheader \"Code\"\n        - columnheader \"Source\"\n        - columnheader \"Units\"\n    - rowgroup:\n      - row \"Mar 3, 2023 core web 14\":\n        - cell \"Mar 3, 2023\"\n        - cell \"core\"\n        - cell \"web\"\n        - cell \"\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "\nRuntimeError: Visible state: - main:\n  - heading \"Release Dashboard\" [level=1]\n  - text: \"Since:\"\n  - textbox \"Since:\": 2024-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - button \"Export\"\n  - heading \"Release Activity\" [level=2]\n  - text: 2 Mar 2, 2024\n  - heading \"Release Details\" [level=2]\n  - table:\n    - rowgroup:\n      - row \"Day Code Source Units\":\n        - columnheader \"Day\"\n        - columnheader \"Code\"\n        - columnheader \"Source\"\n        - columnheader \"Units\"\n    - rowgroup:\n      - row \"Mar 2, 2024 core web 14\":\n        - cell \"Mar 2, 2024\"\n        - cell \"core\"\n        - cell \"web\"\n        - cell \"\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 125
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 462
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 1,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1146,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 10,
+        "tools": 10,
+        "errors": 0,
+        "input": 38012,
+        "output": 1062,
+        "requests": 10,
+        "missing": 0,
+        "byRole": {
+          "lead": 39169
+        },
+        "peakPrompt": 5135,
+        "inferenceMs": 39169,
+        "toolMs": 1147,
+        "firstEventMs": 2388,
+        "elapsedMs": 40324,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 25576
+      }
+    ],
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2011
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1132,
+          "size": 41
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 705
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1144,
+          "size": 41
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1500
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 228
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 705
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2011
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1133,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 221
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1142,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 234
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        }
+      ],
+      "kind": "diagnosis",
+      "team": false,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 20,
+      "tools": 19,
+      "errors": 3,
+      "input": 186693,
+      "output": 4328,
+      "requests": 20,
+      "missing": 0,
+      "byRole": {
+        "lead": 231686
+      },
+      "peakPrompt": 14139,
+      "inferenceMs": 231686,
+      "toolMs": 4551,
+      "firstEventMs": 3699,
+      "elapsedMs": 294707,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 75736
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "51853e97c6ac2239",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated file_read without progress. Independent tests failed: Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link",
+    "seconds": 335.1,
+    "firstWorkingMs": 40345,
+    "usage": {
+      "lead": {
+        "calls": 30,
+        "input": 224705,
+        "output": 5390,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 13,
+      "file_edit": 6,
+      "diagnostics": 5,
+      "git_diff": 2,
+      "todo_write": 3
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 13,
+    "failedCalls": 3,
+    "challenges": [
+      {
+        "passed": false,
+        "elapsedMs": 14638,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14663,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14563,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14585,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      }
+    ],
+    "checks": 9,
+    "recoveryHints": 1,
+    "duplicateChars": 5152,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2023-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2024-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2024-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1183,
+          "size": 994
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2671
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1233,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1168,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1190,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1160,
+          "size": 994
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 15,
+      "tools": 15,
+      "errors": 5,
+      "input": 122868,
+      "output": 7598,
+      "requests": 18,
+      "missing": 0,
+      "byRole": {
+        "explorer": 4580,
+        "planner": 9155,
+        "lead": 297049
+      },
+      "peakPrompt": 13130,
+      "inferenceMs": 297050,
+      "toolMs": 5936,
+      "firstEventMs": 2064,
+      "elapsedMs": 316727,
+      "skills": [
+        "next",
+        "charts",
+        "frontend"
+      ],
+      "cached": 15379
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 2,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3f4fe712092a119d",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],",
+    "seconds": 316.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3086,
+        "output": 267,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 15,
+        "input": 118943,
+        "output": 7157,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_write": 4,
+      "diagnostics": 5,
+      "file_edit": 4
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 4,
+    "failedCalls": 5,
+    "challenges": [],
+    "checks": 5,
+    "recoveryHints": 2,
+    "duplicateChars": 2832,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],[\"ui\",\"web\",\"2025-03-03\",null]]",
+        "GET first expected [200,{\"items\":[{\"code\":\"r02\",\"source\":\"web\",\"day\":\"2025-03-01\",\"units\":null},{\"code\":\"core\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-01\",\"code\":\"r02\",\"source\":\"web\",\"units\":2},{\"day\":\"2025-03-03\",\"code\":\"core\",\"source\":\"web\",\"units\":14}]}]",
+        "GET more expected [200,{\"items\":[{\"code\":\"ui\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null},{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-03\",\"code\":\"ui\",\"source\":\"web\",\"units\":null},{\"day\":\"2025-03-05\",\"code\":\"a07\",\"source\":\"web\",\"units\":5}]}]"
+      ],
+      "challenge": [
+        "\nRuntimeError: Visible state: - text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=2]\n- text: 2023-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnheader \"Units\"\n  - rowgroup:\n    - row \"2023-03-03 core web 14\":\n      - cell \"2023-03-03\"\n      - cell \"core\"\n      - cell \"web\"\n      - cell \"14\"\n    - row \"2023-03-03 ui web -\":\n      - cell \"2023-03-03\"\n      - cell \"u\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "\nRuntimeError: Visible state: - text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=2]\n- text: 2024-03-03 2\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnheader \"Units\"\n  - rowgroup:\n    - row \"2024-03-03 core web 14\":\n      - cell \"2024-03-03\"\n      - cell \"core\"\n      - cell \"web\"\n      - cell \"14\"\n    - row \"2024-03-03 ui web -\":\n      - cell \"2024-03-03\"\n      - cell \"u\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 125
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1353
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "failed",
+            "ms": 0,
+            "size": 16
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "failed",
+            "ms": 0,
+            "size": 150
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1156,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 11,
+        "tools": 11,
+        "errors": 2,
+        "input": 45460,
+        "output": 1316,
+        "requests": 11,
+        "missing": 0,
+        "byRole": {
+          "lead": 54464
+        },
+        "peakPrompt": 5930,
+        "inferenceMs": 54464,
+        "toolMs": 1156,
+        "firstEventMs": 2298,
+        "elapsedMs": 55627,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 26557
+      }
+    ],
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Request rejected before editing. Use only these writable paths: service.py, app/client.js. Do not create extra files. Verify the allowed deliverables."
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1100
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1143,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 172
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 620
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1153,
+          "size": 41
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1100
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 172
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1150,
+          "size": 41
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 172
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1134,
+          "size": 41
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 13,
+      "tools": 12,
+      "errors": 0,
+      "input": 96300,
+      "output": 2409,
+      "requests": 13,
+      "missing": 0,
+      "byRole": {
+        "lead": 92368
+      },
+      "peakPrompt": 8945,
+      "inferenceMs": 92368,
+      "toolMs": 4580,
+      "firstEventMs": 4636,
+      "elapsedMs": 96958,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 70073
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 2,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "51853e97c6ac2239",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. file_edit: Error: No change",
+    "seconds": 152.6,
+    "firstWorkingMs": 55639,
+    "usage": {
+      "lead": {
+        "calls": 24,
+        "input": 141760,
+        "output": 3725,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 9,
+      "file_edit": 4,
+      "diagnostics": 5,
+      "git_diff": 2,
+      "todo_write": 3
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 10,
+    "failedCalls": 2,
+    "challenges": [],
+    "checks": 5,
+    "recoveryHints": 0,
+    "duplicateChars": 2163,
+    "compactions": 0,
+    "changed": [
+      "service.py"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2023-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2024-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2024-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1160,
+          "size": 994
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2882
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1164,
+          "size": 994
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 11767
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1178,
+          "size": 994
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2882
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 288
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1221,
+          "size": 994
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 15,
+      "tools": 15,
+      "errors": 6,
+      "input": 133080,
+      "output": 5923,
+      "requests": 18,
+      "missing": 0,
+      "byRole": {
+        "explorer": 6104,
+        "planner": 7964,
+        "lead": 257532
+      },
+      "peakPrompt": 15390,
+      "inferenceMs": 257532,
+      "toolMs": 4723,
+      "firstEventMs": 2278,
+      "elapsedMs": 276334,
+      "skills": [
+        "next",
+        "charts",
+        "frontend"
+      ],
+      "cached": 14680
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 3,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3f4fe712092a119d",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. Failed: Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],[\"",
+    "seconds": 276.3,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 2908,
+        "output": 239,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 15,
+        "input": 129333,
+        "output": 5510,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 4,
+      "diagnostics": 4,
+      "file_edit": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 4,
+    "failedCalls": 6,
+    "challenges": [],
+    "checks": 4,
+    "recoveryHints": 3,
+    "duplicateChars": 4720,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "Database rows after import/upgrade expected [[\"a07\",\"web\",\"2025-03-05\",null],[\"core\",\"web\",\"2025-03-03\",null],[\"lib\",\"tools\",\"2025-03-04\",null],[\"r02\",\"web\",\"2025-03-01\",null],[\"ui\",\"web\",\"2025-03-03\",null]] observed [[\"a07\",\"web\",\"2025-03-05\",5],[\"core\",\"web\",\"2025-03-03\",14],[\"lib\",\"tools\",\"2025-03-04\",0],[\"r02\",\"web\",\"2025-03-01\",2],[\"ui\",\"web\",\"2025-03-03\",null]]",
+        "GET first expected [200,{\"items\":[{\"code\":\"r02\",\"source\":\"web\",\"day\":\"2025-03-01\",\"units\":null},{\"code\":\"core\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-01\",\"code\":\"r02\",\"source\":\"web\",\"units\":2},{\"day\":\"2025-03-03\",\"code\":\"core\",\"source\":\"web\",\"units\":14}]}]",
+        "GET more expected [200,{\"items\":[{\"code\":\"ui\",\"source\":\"web\",\"day\":\"2025-03-03\",\"units\":null},{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":null}]}] observed [200,{\"items\":[{\"day\":\"2025-03-03\",\"code\":\"ui\",\"source\":\"web\",\"units\":null},{\"day\":\"2025-03-05\",\"code\":\"a07\",\"source\":\"web\",\"units\":5}]}]"
+      ],
+      "challenge": [
+        "\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=2]\n- text: 2023-03-03 14\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnheader \"Units\"\n  - rowgroup:\n    - row \"2023-03-03 core web 14\":\n      - cell \"2023-03-03\"\n      - cell \"core\"\n      - cell \"web\"\n      - cell \"14\"\n    - row \"2023-03-03 ui web -\":\n\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "\nRuntimeError: Visible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Activity\" [level=2]\n- text: 2024-03-03 14\n- heading \"Release Details\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - columnheader \"Code\"\n      - columnheader \"Source\"\n      - columnheader \"Units\"\n  - rowgroup:\n    - row \"2024-03-03 core web 14\":\n      - cell \"2024-03-03\"\n      - cell \"core\"\n      - cell \"web\"\n      - cell \"14\"\n    - row \"2024-03-03 ui web -\":\n\nlocator.focus: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByLabel('Since', { exact: true })\n\n    at [eval]:58:16 {\n  log: [ \"  - waiting for getByLabel('Since', { exact: true })\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  },
+  {
+    "id": "journey-stock",
+    "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+    "sampling": {
+      "specialist": 0
+    },
+    "resumed": true,
+    "routeBeforeResume": [
+      {
+        "audit": [
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 1500
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 584
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 620
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 2050
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 125
+          },
+          {
+            "name": "file_read",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 0,
+            "size": 462
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 34
+          },
+          {
+            "name": "file_edit",
+            "provider": "native",
+            "access": "write",
+            "status": "ok",
+            "ms": 0,
+            "size": 37
+          },
+          {
+            "name": "diagnostics",
+            "provider": "native",
+            "access": "read",
+            "status": "ok",
+            "ms": 1150,
+            "size": 41
+          }
+        ],
+        "kind": "fix",
+        "team": false,
+        "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+        "limit": 40,
+        "turns": 10,
+        "tools": 10,
+        "errors": 0,
+        "input": 37972,
+        "output": 1055,
+        "requests": 10,
+        "missing": 0,
+        "byRole": {
+          "lead": 41484
+        },
+        "peakPrompt": 5130,
+        "inferenceMs": 41484,
+        "toolMs": 1150,
+        "firstEventMs": 2227,
+        "elapsedMs": 42640,
+        "skills": [
+          "charts",
+          "frontend"
+        ],
+        "cached": 25540
+      }
+    ],
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "apply_patch",
+        "detail": "Error: Hunk at line 3 has more lines than expected (expected 6 old lines and 6 new lines)"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1866
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1157,
+          "size": 41
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 666
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2050
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1150,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 70
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 666
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1147,
+          "size": 41
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3123
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1144,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 63
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3865
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 666
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1151,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 234
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3865
+        },
+        {
+          "name": "apply_patch",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 89
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1143,
+          "size": 41
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 234
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 593
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 32,
+      "tools": 29,
+      "errors": 2,
+      "input": 357293,
+      "output": 5461,
+      "requests": 32,
+      "missing": 0,
+      "byRole": {
+        "lead": 333234
+      },
+      "peakPrompt": 17032,
+      "inferenceMs": 333237,
+      "toolMs": 6893,
+      "firstEventMs": 3370,
+      "elapsedMs": 398676,
+      "skills": [
+        "charts",
+        "frontend"
+      ],
+      "cached": 173144
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 3,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "51853e97c6ac2239",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated file_read without progress. apply_patch: Error: Hunk at line 3 has more lines than expected (expected 6 old lines and 6 new lines)",
+    "seconds": 441.3,
+    "firstWorkingMs": 42650,
+    "usage": {
+      "lead": {
+        "calls": 42,
+        "input": 395265,
+        "output": 6516,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 16,
+      "file_edit": 6,
+      "diagnostics": 7,
+      "git_diff": 4,
+      "todo_write": 4,
+      "multi_edit": 1,
+      "apply_patch": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 20,
+    "failedCalls": 2,
+    "challenges": [
+      {
+        "passed": false,
+        "elapsedMs": 14675,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14650,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14600,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14600,
+        "issue": "Failed: Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledge"
+      }
+    ],
+    "checks": 11,
+    "recoveryHints": 0,
+    "duplicateChars": 9219,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2023-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2023-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ],
+      "heldOut": [
+        "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 219, in <module>\nRuntimeError: Visible state: - main:\n  - text: Fieldnote / Monitor\n  - link \"Export\":\n    - /url: /api/export?after=2024-03-03\n  - heading \"Stock ledger\" [level=1]\n  - text: Since\n  - textbox \"Since\": 2024-03-03\n  - button \"Apply\"\n  - button \"Watch tools\"\n  - status:\n    - text: Could not load.\n    - button \"Retry\"\n- alert\npage.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\n    at read ([eval]:29:18)\n    at [eval]:57:22 {\n  log: [ \"  - waiting for locator('tbody tr') to be visible\" ],\n  name: 'TimeoutError'\n}\n\n"
+      ]
+    }
+  }
+]

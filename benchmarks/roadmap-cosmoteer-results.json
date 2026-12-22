@@ -1,0 +1,157 @@
+[
+  {
+    "id": "cosmoteer-yard",
+    "revision": "50d587fbed6e9a623bedd1db769bece83c047c48b779f0d6a667d94921f554f0",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 728
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3,
+          "size": 365
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 33
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 728
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 363
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 519
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. For legacy text use mod_text with the known encoding. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 7,
+      "errors": 0,
+      "input": 24404,
+      "output": 665,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 27598
+      },
+      "peakPrompt": 4110,
+      "inferenceMs": 27599,
+      "toolMs": 8,
+      "firstEventMs": 2346,
+      "elapsedMs": 27611,
+      "cached": 13846
+    },
+    "availableTools": [
+      "mod_check",
+      "mod_ini",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "790017cd12391da2",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 27.7,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 24404,
+        "output": 665,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "mod_check": 2,
+      "multi_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "mod.rules"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

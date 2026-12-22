@@ -1,0 +1,63 @@
+{
+  "model": "qwen3.6:35b-a3b-q8_0",
+  "reviews": [
+    {
+      "label": "A",
+      "prefix": "journey-releases-auto-1-before-",
+      "journeyPassed": false,
+      "total": 7,
+      "visualThreshold": false,
+      "criteria": {
+        "hierarchy": {
+          "score": 1,
+          "reason": "The 'Since' label and input are visually equal in weight to the table headers; no clear visual hierarchy between controls and data."
+        },
+        "readability": {
+          "score": 2,
+          "reason": "High contrast text on white background, consistent font sizes, and clear column alignment make all content easily readable across widths."
+        },
+        "consistency": {
+          "score": 1,
+          "reason": "Button styles (Apply, Watch tools) change from full-width at 390px to inline at 768/1440px — inconsistent treatment of interactive elements."
+        },
+        "stateClarity": {
+          "score": 1,
+          "reason": "No visual indication of selected or active state for date filters; blue boxes lack hover/active states or selection indicators."
+        },
+        "smallScreen": {
+          "score": 2,
+          "reason": "At 390px, layout stacks vertically without overflow; buttons and table remain usable with minimal horizontal scrolling needed."
+        }
+      }
+    },
+    {
+      "label": "B",
+      "prefix": "journey-stock-auto-1-before-",
+      "journeyPassed": true,
+      "total": 9,
+      "visualThreshold": true,
+      "criteria": {
+        "hierarchy": {
+          "score": 2,
+          "reason": "Clear visual hierarchy: large title 'Stock ledger', prominent 'Apply' button with orange border, secondary controls like 'Watch tools' are less emphasized."
+        },
+        "readability": {
+          "score": 2,
+          "reason": "Consistent typography, ample spacing, and high-contrast text ensure readability even at smallest width; bar chart adds visual clarity to daily records."
+        },
+        "consistency": {
+          "score": 2,
+          "reason": "Button styling (Apply highlighted, Watch tools outlined) remains consistent across widths; table header and row styling are uniform."
+        },
+        "stateClarity": {
+          "score": 2,
+          "reason": "'Apply' button has distinct orange border indicating active/focus state; date filter input shows placeholder but no ambiguity about its purpose."
+        },
+        "smallScreen": {
+          "score": 1,
+          "reason": "At 390px, table columns compress slightly but remain legible; however, the bar chart may feel cramped and reduce visual impact compared to larger screens."
+        }
+      }
+    }
+  ]
+}

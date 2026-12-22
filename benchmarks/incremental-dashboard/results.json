@@ -1,0 +1,1377 @@
+{
+  "date": "2026-12-21",
+  "case": "journey-releases",
+  "settings": {
+    "model": "qwen3-coder",
+    "node": "v22.17.1",
+    "context": 32768,
+    "timeout": 840,
+    "mode": "auto",
+    "parallelReviews": true,
+    "karenLock": true
+  },
+  "trials": [
+    {
+      "attempt": 1,
+      "revision": "b7cdb2c48a5ce9c5af346fc1e0d1ec631f1e02a7b94de52bd496a67c4b203616",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 401.3,
+      "turns": 24,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": false,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 5,
+        "file_write": 8,
+        "diagnostics": 12,
+        "file_edit": 6
+      },
+      "checks": 0,
+      "independentChecks": [],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py"
+      ],
+      "modelRequests": 27,
+      "peakPrompt": 17385,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        0,
+        0
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 2287,
+          "output": 270,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 24,
+          "input": 240352,
+          "output": 9639,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 15,
+      "compactions": 0
+    },
+    {
+      "attempt": 2,
+      "revision": "959824b4caf1ce6e1d3b097bc6d74c6bc2b7f9ca61f8b9511cb9effbcf7add64",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 552.5,
+      "turns": 34,
+      "completed": false,
+      "correct": true,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": true,
+        "heldOut": true
+      },
+      "tools": {
+        "file_read": 1,
+        "file_write": 4,
+        "diagnostics": 39,
+        "file_edit": 9,
+        "git_diff": 7
+      },
+      "checks": 16,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "pairedReviews": 3,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 47,
+      "peakPrompt": 24054,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        11,
+        10
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 414,
+          "output": 117,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 34,
+          "input": 488918,
+          "output": 7140,
+          "missing": 0
+        },
+        "tester": {
+          "calls": 3,
+          "input": 861,
+          "output": 295,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 8,
+          "input": 28132,
+          "output": 1419,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 44,
+      "compactions": 0
+    },
+    {
+      "attempt": 3,
+      "revision": "81ddaf6c24b43cc8112a9113dd1776c20a073e24a92071e58f8002a20a342d64",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 752.3,
+      "turns": 40,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": false,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 4,
+        "file_write": 9,
+        "diagnostics": 38,
+        "file_edit": 10,
+        "git_diff": 5
+      },
+      "checks": 15,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 42,
+      "peakPrompt": 23864,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        12,
+        10
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 164,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 408,
+          "output": 203,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 40,
+          "input": 621979,
+          "output": 13057,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 43,
+      "compactions": 1
+    },
+    {
+      "attempt": 4,
+      "revision": "7b2b842e2b7d6a2cc1d0f746f9c43c874aff6fc1387918c5f0fe7e3454aead1c",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 712.2,
+      "turns": 35,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 14,
+        "file_write": 4,
+        "diagnostics": 26,
+        "file_edit": 5,
+        "git_diff": 4
+      },
+      "checks": 10,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 37,
+      "peakPrompt": 23350,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        8,
+        6
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 414,
+          "output": 117,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 35,
+          "input": 519220,
+          "output": 11497,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 33,
+      "compactions": 2
+    },
+    {
+      "attempt": 5,
+      "revision": "f202376d1674b485e7c8f9d3b9fae54f0ec56ceaa450b9021c04d60b752bcb9c",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 840,
+      "turns": 39,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 8,
+        "file_write": 4,
+        "diagnostics": 36,
+        "file_edit": 10,
+        "git_diff": 4
+      },
+      "checks": 12,
+      "independentChecks": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "pairedReviews": 2,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 47,
+      "peakPrompt": 24253,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": true,
+      "milestonePasses": [
+        10,
+        8
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 414,
+          "output": 117,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 39,
+          "input": 549324,
+          "output": 13847,
+          "missing": 1
+        },
+        "tester": {
+          "calls": 2,
+          "input": 574,
+          "output": 156,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 4,
+          "input": 17350,
+          "output": 587,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 40,
+      "compactions": 2
+    },
+    {
+      "attempt": 6,
+      "revision": "634801dc7d2157b650a224c13f93e3077033c711ef75e1067999a822a559a6d5",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 765.8,
+      "turns": 31,
+      "completed": true,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": true,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 8,
+        "file_write": 4,
+        "diagnostics": 35,
+        "file_edit": 6,
+        "git_diff": 2
+      },
+      "checks": 16,
+      "independentChecks": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "pairedReviews": 2,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer pass"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 42,
+      "peakPrompt": 23876,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        11,
+        9
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 3019,
+          "output": 270,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 31,
+          "input": 464107,
+          "output": 11833,
+          "missing": 0
+        },
+        "tester": {
+          "calls": 2,
+          "input": 574,
+          "output": 186,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 6,
+          "input": 26996,
+          "output": 1322,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 39,
+      "compactions": 1
+    },
+    {
+      "attempt": 7,
+      "revision": "f0e63e694249d48abc27d2ac446be0d3f2c76888bb72420aa24b64eb360e847b",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 242.9,
+      "turns": 22,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": false,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 4,
+        "file_write": 9,
+        "diagnostics": 20,
+        "file_edit": 2,
+        "git_diff": 1
+      },
+      "checks": 0,
+      "independentChecks": [],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx"
+      ],
+      "modelRequests": 25,
+      "peakPrompt": 16072,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        6,
+        0
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 164,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 2604,
+          "output": 325,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 22,
+          "input": 198660,
+          "output": 5675,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 18,
+      "compactions": 0
+    },
+    {
+      "attempt": 8,
+      "revision": "05daa423f325d16ec0e12b252002233ac5897963bacff112c1d0ec27abac81d9",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 732.9,
+      "turns": 40,
+      "completed": false,
+      "correct": true,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": true,
+        "heldOut": true
+      },
+      "tools": {
+        "file_read": 11,
+        "file_write": 4,
+        "diagnostics": 26,
+        "file_edit": 11,
+        "git_diff": 6
+      },
+      "checks": 14,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "pairedReviews": 1,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 46,
+      "peakPrompt": 24217,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        8,
+        6
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 2954,
+          "output": 251,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 40,
+          "input": 637928,
+          "output": 10104,
+          "missing": 0
+        },
+        "tester": {
+          "calls": 1,
+          "input": 287,
+          "output": 88,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 2,
+          "input": 8408,
+          "output": 317,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 32,
+      "compactions": 1
+    },
+    {
+      "attempt": 9,
+      "revision": "bfd9a363e9a37681eaa32e2f39fb3677c4c809cf666ca55baaea4dfdfbfc3607",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 669.7,
+      "turns": 30,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 5,
+        "file_write": 4,
+        "diagnostics": 29,
+        "file_edit": 7,
+        "git_diff": 5
+      },
+      "checks": 12,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 32,
+      "peakPrompt": 22700,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        9,
+        7
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 164,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 408,
+          "output": 150,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 30,
+          "input": 401021,
+          "output": 10115,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 31,
+      "compactions": 2
+    },
+    {
+      "attempt": 10,
+      "revision": "2284b18871df6a72a6443dfb8121d640044061eb1275ddbd27155e73e1ee75a6",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 619.9,
+      "turns": 36,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 8,
+        "file_write": 4,
+        "diagnostics": 34,
+        "file_edit": 9,
+        "git_diff": 4
+      },
+      "checks": 11,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 39,
+      "peakPrompt": 23805,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        10,
+        7
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 2239,
+          "output": 344,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 36,
+          "input": 535125,
+          "output": 11739,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 39,
+      "compactions": 2
+    },
+    {
+      "attempt": 11,
+      "revision": "7e3831cdab4f75375424c2865e1db4fc201c0c8c0be0bf7619521c87dcde7085",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 744.9,
+      "turns": 34,
+      "completed": false,
+      "correct": true,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": true,
+        "heldOut": true
+      },
+      "tools": {
+        "file_read": 2,
+        "file_write": 4,
+        "diagnostics": 38,
+        "file_edit": 10,
+        "git_diff": 5
+      },
+      "checks": 15,
+      "independentChecks": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pairedReviews": 3,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise",
+        "reviewer revise",
+        "tester pass",
+        "reviewer revise"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 45,
+      "peakPrompt": 23732,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        10,
+        8
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 414,
+          "output": 163,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 34,
+          "input": 489308,
+          "output": 11621,
+          "missing": 0
+        },
+        "tester": {
+          "calls": 3,
+          "input": 861,
+          "output": 207,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 6,
+          "input": 26885,
+          "output": 1108,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 42,
+      "compactions": 1
+    },
+    {
+      "attempt": 12,
+      "revision": "54fea2dc532f6ec3ec643d1270a944904e683c099184e092b7f83456f1744bb0",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 840.1,
+      "turns": 37,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 3,
+        "file_write": 4,
+        "diagnostics": 44,
+        "file_edit": 9,
+        "git_diff": 7
+      },
+      "checks": 19,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 39,
+      "peakPrompt": 24497,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": true,
+      "milestonePasses": [
+        14,
+        12
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 414,
+          "output": 117,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 37,
+          "input": 445164,
+          "output": 12772,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 48,
+      "compactions": 3
+    },
+    {
+      "attempt": 13,
+      "revision": "435afb36c00e026b916dc85daa7619bea110dda799cc5d21fa9bd203a33bdd96",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 747.6,
+      "turns": 33,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 3,
+        "file_write": 4,
+        "diagnostics": 41,
+        "file_edit": 8,
+        "git_diff": 5
+      },
+      "checks": 19,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 36,
+      "peakPrompt": 22160,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        13,
+        11
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 2971,
+          "output": 230,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 33,
+          "input": 392360,
+          "output": 11271,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 44,
+      "compactions": 2
+    },
+    {
+      "attempt": 14,
+      "revision": "1f3053a9226ca952838abe95aa583f4c92457e00837bc9a1c809cf5661931a3a",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 662.2,
+      "turns": 33,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 3,
+        "file_write": 4,
+        "diagnostics": 35,
+        "file_edit": 8,
+        "git_diff": 7
+      },
+      "checks": 16,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 35,
+      "peakPrompt": 21510,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        11,
+        9
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 164,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 408,
+          "output": 203,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 33,
+          "input": 381222,
+          "output": 10635,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 39,
+      "compactions": 2
+    },
+    {
+      "attempt": 15,
+      "revision": "ce7d033a6618ad98cea52596a04be96e297668910e30038c19d1a570546874ed",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 789.4,
+      "turns": 40,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 5,
+        "file_write": 5,
+        "diagnostics": 40,
+        "file_edit": 9,
+        "git_diff": 7
+      },
+      "checks": 19,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 43,
+      "peakPrompt": 23581,
+      "sampling": {
+        "layout": "stable",
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        12,
+        11
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 3018,
+          "output": 214,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 40,
+          "input": 285290,
+          "output": 15191,
+          "missing": 1
+        }
+      },
+      "repeatedCalls": 44,
+      "compactions": 2
+    },
+    {
+      "attempt": 16,
+      "revision": "99464ca4344f68f7661b27658a7f74ded3e8b4fe42af30c071ff98b532c68dd6",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 215.6,
+      "turns": 11,
+      "completed": true,
+      "correct": true,
+      "passed": true,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": true,
+        "heldOut": true
+      },
+      "tools": {
+        "file_read": 1,
+        "file_write": 4,
+        "diagnostics": 14,
+        "file_edit": 1,
+        "git_diff": 1
+      },
+      "checks": 4,
+      "independentChecks": [
+        true
+      ],
+      "pairedReviews": 1,
+      "reviews": [
+        "reviewer revise",
+        "tester pass",
+        "reviewer pass"
+      ],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 16,
+      "peakPrompt": 9808,
+      "sampling": {
+        "layout": "stable",
+        "lead": 0,
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        4,
+        3
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 164,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 1,
+          "input": 408,
+          "output": 203,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 11,
+          "input": 56510,
+          "output": 4624,
+          "missing": 0
+        },
+        "tester": {
+          "calls": 1,
+          "input": 287,
+          "output": 78,
+          "missing": 0
+        },
+        "reviewer": {
+          "calls": 2,
+          "input": 8773,
+          "output": 227,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 11,
+      "compactions": 0
+    },
+    {
+      "attempt": 17,
+      "revision": "99464ca4344f68f7661b27658a7f74ded3e8b4fe42af30c071ff98b532c68dd6",
+      "fixture": "126e93f1430916f4",
+      "agentSeconds": 517.4,
+      "turns": 30,
+      "completed": false,
+      "correct": false,
+      "passed": false,
+      "falseCompletion": false,
+      "infrastructure": false,
+      "grade": {
+        "examples": true,
+        "challenge": false,
+        "heldOut": false
+      },
+      "tools": {
+        "file_read": 5,
+        "file_write": 4,
+        "diagnostics": 29,
+        "file_edit": 8,
+        "git_diff": 4
+      },
+      "checks": 12,
+      "independentChecks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pairedReviews": 0,
+      "reviews": [],
+      "outputFiles": [
+        "service.py",
+        "app/client.js",
+        "app/Panel.jsx",
+        "app/view.css"
+      ],
+      "modelRequests": 33,
+      "peakPrompt": 27908,
+      "sampling": {
+        "layout": "stable",
+        "lead": 0,
+        "specialist": 0
+      },
+      "timedOut": false,
+      "milestonePasses": [
+        9,
+        7
+      ],
+      "usage": {
+        "explorer": {
+          "calls": 1,
+          "input": 839,
+          "output": 174,
+          "missing": 0
+        },
+        "planner": {
+          "calls": 2,
+          "input": 3080,
+          "output": 284,
+          "missing": 0
+        },
+        "lead": {
+          "calls": 30,
+          "input": 270014,
+          "output": 8503,
+          "missing": 0
+        }
+      },
+      "repeatedCalls": 32,
+      "compactions": 1
+    }
+  ],
+  "screenshots": {
+    "desktop.png": {
+      "width": 1440,
+      "sha256": "f8a50626e78d16bd81c4f9f8b1b95af34a578b9845df86537531ff1839c05059"
+    },
+    "phone.png": {
+      "width": 390,
+      "sha256": "f0e0e264f88e61cebf9ba153f7eda9b9e5383d4e7a9cb5f4518d8073e4b14b08"
+    }
+  },
+  "screenshotAttempt": 16
+}

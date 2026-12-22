@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "journey-releases",
+    "revision": "f003ab7746b19db0446c40fbfb72680035014c31bf460bbd2108e3d8bc7feeef",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "file_read",
+        "detail": "Error reading file: File not found"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1180,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1181,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1267,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1267,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1186,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1187,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1299,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 45
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1299,
+          "size": 126
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1261,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1440,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2700,
+          "size": 372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1246,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1323,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2570,
+          "size": 372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1233,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1426,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2660,
+          "size": 372
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 10112
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3513
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1163,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1317,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2481,
+          "size": 372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1195,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1313,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2509,
+          "size": 372
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 23,
+      "tools": 38,
+      "errors": 10,
+      "input": 243099,
+      "output": 9810,
+      "requests": 26,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5099,
+        "planner": 9114,
+        "lead": 459524
+      },
+      "peakPrompt": 18216,
+      "inferenceMs": 459524,
+      "toolMs": 17861,
+      "firstEventMs": 1800,
+      "elapsedMs": 491619,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 33376
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3dc5f078622185fa",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filte",
+    "seconds": 491.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 2382,
+        "output": 311,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 23,
+        "input": 239878,
+        "output": 9325,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 4,
+      "diagnostics": 24,
+      "file_edit": 6,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 21,
+    "readPaths": [
+      "CONTRACT.md",
+      "service.py"
+    ],
+    "failedCalls": 19,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 3,
+    "duplicateChars": 932,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      ],
+      "challenge": [
+        "Browser step read filtered ISO rows on deep link\nTimeoutError: page.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\nVisible state: - paragraph: \"Error: (0 , a.loadAll) is not a function\"\n- button \"Retry\"\n- alert\nAPI responses: []"
+      ],
+      "heldOut": [
+        "Browser step read filtered ISO rows on deep link\nTimeoutError: page.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\nVisible state: - paragraph: \"Error: (0 , a.loadAll) is not a function\"\n- button \"Retry\"\n- alert\nAPI responses: []"
+      ]
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "f003ab7746b19db0446c40fbfb72680035014c31bf460bbd2108e3d8bc7feeef",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Missing app/view.css"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 462
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 125
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1158,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1158,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1165,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 45
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1165,
+          "size": 126
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1175,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1331,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2506,
+          "size": 372
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1159,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1322,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2481,
+          "size": 372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1182,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1378,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2560,
+          "size": 28
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1171,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1333,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3836,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 12801
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1235,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1353,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3948,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 13258
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1162,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1324,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3866,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 13922
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1316,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1590,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 4508,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 14651
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5118
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1263,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1342,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 4064,
+          "size": 102
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1164,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1412,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3968,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 15254
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1180,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1379,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3996,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 15857
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5118
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1176,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1342,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3846,
+          "size": 102
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1164,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1333,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3837,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 16431
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 40,
+      "tools": 65,
+      "errors": 5,
+      "input": 561518,
+      "output": 8964,
+      "requests": 43,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5415,
+        "planner": 11099,
+        "lead": 514136
+      },
+      "peakPrompt": 24254,
+      "inferenceMs": 514136,
+      "toolMs": 45741,
+      "firstEventMs": 2061,
+      "elapsedMs": 688435,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 309167
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 2,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3dc5f078622185fa",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Independent verification limit reached. Inspect the unresolved checks before resuming.",
+    "seconds": 688.5,
+    "firstWorkingMs": 186006,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3195,
+        "output": 297,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 40,
+        "input": 557484,
+        "output": 8493,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "file_write": 4,
+      "diagnostics": 41,
+      "file_edit": 8,
+      "git_diff": 7
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 45,
+    "readPaths": [
+      "CONTRACT.md",
+      "app/page.jsx",
+      "app/layout.jsx",
+      "app/Panel.jsx"
+    ],
+    "failedCalls": 9,
+    "challenges": [
+      {
+        "passed": false,
+        "elapsedMs": 10870,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByLabel('Since', { exact: true }), getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 1\n- heading \""
+      },
+      {
+        "passed": false,
+        "elapsedMs": 10573,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: Since\n- textbox \"Since\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 1\n- heading \"Release Table\" [level=2]\n- table:\n  - rowg"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 10715,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: Since\n- textbox \"Since\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 1\n- heading \"Release Table\" [level=2]\n- table:\n  - rowg"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 15418,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 17324,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 16025,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 15866,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 15234,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      }
+    ],
+    "checks": 18,
+    "recoveryHints": 1,
+    "duplicateChars": 5068,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.waitFor: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByText('Loading', { exact: true }) to be visible\n\nVisible state: - text: Since\n- textbox \"Since\": 2023-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- link \"Export\":\n  - /url: \"#\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-04 1 2023-03-05 1\n- heading \"Release Table\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - col\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      ],
+      "heldOut": [
+        "Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.waitFor: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByText('Loading', { exact: true }) to be visible\n\nVisible state: - text: Since\n- textbox \"Since\": 2024-03-03\n- button \"Apply\"\n- button \"Watch tools\"\n- link \"Export\":\n  - /url: \"#\"\n- heading \"Release Chart\" [level=2]\n- text: 2024-03-03 2 2024-03-04 1 2024-03-05 1\n- heading \"Release Table\" [level=2]\n- table:\n  - rowgroup:\n    - row \"Day Code Source Units\":\n      - columnheader \"Day\"\n      - col\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      ]
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "f003ab7746b19db0446c40fbfb72680035014c31bf460bbd2108e3d8bc7feeef",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - Implement app/client.js per CONTRACT.md first"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "file_read",
+        "detail": "Error reading file: File not found"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js paginated load, refresh after watch, filter and 503 handling $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Missing app/view.css"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 462
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 125
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1173,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1173,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1164,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 45
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1164,
+          "size": 126
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1158,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1372,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2530,
+          "size": 372
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1161,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1326,
+          "size": 291
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2487,
+          "size": 372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1167,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1326,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2494,
+          "size": 28
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1180,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1314,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3812,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 14308
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1172,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1336,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3833,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 14767
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1180,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1329,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3893,
+          "size": 102
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 222
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1163,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1332,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3823,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 15322
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1191,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1319,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3825,
+          "size": 102
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 222
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1167,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1387,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3925,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 15966
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5829
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1162,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1319,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3793,
+          "size": 102
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1172,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1329,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3834,
+          "size": 102
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1221,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1371,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3975,
+          "size": 102
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 16568
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1177,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1325,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3882,
+          "size": 102
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 222
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1160,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1344,
+          "size": 67
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3818,
+          "size": 102
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 40,
+      "tools": 71,
+      "errors": 6,
+      "input": 561277,
+      "output": 9075,
+      "requests": 43,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5944,
+        "planner": 11462,
+        "lead": 602196
+      },
+      "peakPrompt": 24325,
+      "inferenceMs": 602197,
+      "toolMs": 52261,
+      "firstEventMs": 2071,
+      "elapsedMs": 748988,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 239043
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 3,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3dc5f078622185fa",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Reached maximum agent turns (40)",
+    "seconds": 749,
+    "firstWorkingMs": 209725,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 174,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3313,
+        "output": 316,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 40,
+        "input": 557125,
+        "output": 8585,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "file_write": 4,
+      "diagnostics": 47,
+      "file_edit": 7,
+      "git_diff": 5,
+      "todo_write": 3
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 passed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 51,
+    "readPaths": [
+      "CONTRACT.md",
+      "app/page.jsx",
+      "app/layout.jsx",
+      "app/Panel.jsx"
+    ],
+    "failedCalls": 10,
+    "challenges": [
+      {
+        "passed": false,
+        "elapsedMs": 10543,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByLabel('Since', { exact: true }), getByRole('button', { name: 'Watch tools', exact: true }), getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Export\"\n- heading \"Release Chart\" [l"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 10613,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByRole('button', { name: 'Watch tools', exact: true }), getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: Since\n- textbox \"Since\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 1\n"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 10798,
+        "issue": "Failed: Browser step check accessible names on populated dashboard\nError: Expected one match per control for getByRole('link', { name: 'Export', exact: true })\nVisible state: - text: Since\n- textbox \"Since\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- button \"Export\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 1\n- heading \"Release Table\" [level=2]\n"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 15182,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 15092,
+        "issue": "Failed: Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      },
+      {
+        "passed": false,
+        "elapsedMs": 14879,
+        "issue": "Failed: Browser step filter to empty and reset\nTimeoutError: locator.waitFor: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByText('No results', { exact: true }) to be visible\n\nVisible state: - text: Since\n- textbox \"Since\": 2099-01-01\n- button \"Apply\"\n- button \"Reset\"\n- button \"Watch tools\"\n- link \"Export\":\n  - /url: \"#\"\n- heading \"Release Chart\" [level=2]\n- text: 2023-03-03 2 2023-03-05 "
+      }
+    ],
+    "checks": 18,
+    "recoveryHints": 1,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      ],
+      "heldOut": [
+        "Browser step show Loading, fail 503, then Retry\nTimeoutError: locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Apply', exact: true })\n\nVisible state: - text: Loading...\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200],[\"GET\",\"/api/list\",200]]"
+      ]
+    }
+  }
+]

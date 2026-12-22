@@ -1,0 +1,418 @@
+[
+  {
+    "id": "engine",
+    "revision": "12a49a4edee25e684449ec5782cfb7da50aa12a7594146b374b8dca9e63c906c",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [
+      {
+        "name": "browser_probe",
+        "detail": "{\"completed\":8,\"errors\":[\"TimeoutError: locator.click: Timeout 3000ms exceeded.\\nCall log:\\n\\u001b[2m  - waiting for getByRole('button', { name: 'End Turn', exact: true })\\u001b[22m\\n\\u001b[2m    - locator resolved to <button id=\\\"end\\\" disabled>End Turn</button>\\u001b[22m\\n\\u001b[2m  - attempting click action\\u001b[22"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Two consecutive Beacon turns: Error: #score expected 3 observed [\"2\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Regression: Purchase a scoring card and check the first two turn transitions - Two consecutive Beacon turns: Error: #score expected 3 observed [\"2\"]"
+      }
+    ],
+    "browserEvidence": [
+      "{\"completed\":0,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"generator-btn\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"beacon-btn\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 1 Credits: 3 Your Score: 0 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":8,\"errors\":[\"TimeoutError: locator.click: Timeout 3000ms exceeded.\\nCall log:\\n\\u001b[2m  - waiting for getByRole('button', { name: 'End Turn', exact: true })\\u001b[22m\\n\\u001b[2m    - locator resolved to <button id=\\\"end\\\" disabled>End Turn</button>\\u001b[22m\\n\\u001b[2m  - attempting click action\\u001b[22m\\n\\u001b[2m    2 × waiting \"],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"generator-btn\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"beacon-btn\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":true},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 6 Credits: 4 Your Score: 4 Rival Score: 12\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\" [disabled]\\n- button \\\"Restart Game\\\"\\n- text: You Lose!\"}",
+      "{\"completed\":4,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"generator-btn\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"beacon-btn\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 3 Credits: 3 Your Score: 2 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":2,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"generator-btn\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"beacon-btn\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 2 Credits: 3 Your Score: 1 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 3,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 320,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 264,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 825,
+          "size": 71
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 2210,
+          "size": 40
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 210,
+          "size": 631
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 4164,
+          "size": 985
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 166,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 169,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 660,
+          "size": 71
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1195,
+          "size": 40
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 11081
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 7372
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 173,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 162,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 644,
+          "size": 69
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 979,
+          "size": 148
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 691,
+          "size": 631
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 241,
+          "size": 631
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        }
+      ],
+      "kind": "application",
+      "team": true,
+      "reason": "Build the smallest runnable journey first. Use browser_probe if available to inspect actual controls, errors and state before styling. Extend one tested behavior at a time.",
+      "limit": 40,
+      "turns": 19,
+      "tools": 27,
+      "errors": 3,
+      "input": 185065,
+      "output": 7651,
+      "requests": 25,
+      "missing": 1,
+      "byRole": {
+        "explorer": 7113,
+        "planner": 4795,
+        "lead": 372113,
+        "reviewer": 24157,
+        "tester": 1812
+      },
+      "peakPrompt": 16289,
+      "inferenceMs": 372113,
+      "toolMs": 9699,
+      "firstEventMs": 1844,
+      "elapsedMs": 419956,
+      "cached": 58375
+    },
+    "availableTools": [
+      "browser_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 420000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "c06d4c3a64c208dc",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 420,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 192,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 543,
+        "output": 189,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 19,
+        "input": 173734,
+        "output": 6659,
+        "missing": 1
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 10073,
+        "output": 563,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 440,
+        "output": 48,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 12,
+      "browser_probe": 4,
+      "git_diff": 1,
+      "file_edit": 6,
+      "file_read": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 passed - Purchase a scoring card and check the first two turn transitions",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 passed - Purchase a scoring card and check the first two turn transitions",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Purchase a scoring card and check the first two turn transitions"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "AI scoring logic is incorrect and game over condition not properly handled"
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The AI scoring logic is incorrect. Beacons purchased in the current round do not score points until the next round, violating the requirement that beacons score immediately. The game over logic is incomplete and doesn't properly disable the"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 8,
+    "failedCalls": 4,
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [
+        "Error: Wrong player score after round 6"
+      ]
+    }
+  }
+]

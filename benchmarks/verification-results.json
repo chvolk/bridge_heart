@@ -1,0 +1,271 @@
+[
+  {
+    "id": "csv",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "81e7953c209a1263",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 101.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 168,
+        "output": 104,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 284,
+        "output": 116,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 13,
+        "input": 43305,
+        "output": 2071,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 1570,
+        "output": 240,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 705,
+        "output": 207,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 1,
+      "diagnostics": 5,
+      "git_diff": 4,
+      "file_edit": 3
+    },
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "Found a bug in null/undefined handling and missing test coverage for boolean values"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "Found a bug in CSV encoding logic where boolean values are not properly stringified and null/undefined handling is incorrect."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "Found a bug in null/undefined handling and missing test coverage for edge cases"
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 7,
+    "failedCalls": 0,
+    "checks": 8,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "csv.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "api",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "509537b108bf4893",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 278.2,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 233,
+        "output": 158,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 375,
+        "output": 201,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 21,
+        "input": 129976,
+        "output": 5509,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 2054,
+        "output": 351,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 855,
+        "output": 167,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "todo_write": 2,
+      "file_edit": 6,
+      "diagnostics": 8,
+      "git_diff": 4
+    },
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The function fails to match full paths only. The path '/notes/' with trailing slash incorrectly matches the prefix check but should be rejected as it doesn't match '/notes' exactly."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "Test failed due to incorrect path matching implementation"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The function has a path matching bug for GET /notes/<id> where it incorrectly accepts paths with trailing slashes or extra path segments, and doesn't properly validate exact path matching for the root path."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "Test failed due to incorrect path matching implementation"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "The function has a logic error in ID validation and path matching. The condition for checking positive integers incorrectly includes '0' and doesn't properly validate the path format."
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "Test failed due to incorrect path matching implementation"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 10,
+    "failedCalls": 2,
+    "checks": 11,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "api.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "wrong prefix"
+      ],
+      "heldOut": [
+        "zero",
+        "suffix"
+      ]
+    }
+  }
+]

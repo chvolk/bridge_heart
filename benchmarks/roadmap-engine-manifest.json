@@ -1,0 +1,11 @@
+{
+  "revision": "e952e779e2c6214d60c2a361fc411ee5fff3d25a775f12b3356a5628c489b7b7",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 360,
+  "selected": [
+    "engine"
+  ]
+}

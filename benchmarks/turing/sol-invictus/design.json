@@ -1,0 +1,140 @@
+{
+  "bodies": [
+    {
+      "name": "Mercury",
+      "kind": "barren",
+      "au": 0.387
+    },
+    {
+      "name": "Venus",
+      "kind": "desert",
+      "au": 0.723
+    },
+    {
+      "name": "Earth",
+      "kind": "terran",
+      "au": 1,
+      "moons": [
+        "Moon"
+      ]
+    },
+    {
+      "name": "Mars",
+      "kind": "desert",
+      "au": 1.524,
+      "moons": [
+        "Phobos",
+        "Deimos"
+      ]
+    },
+    {
+      "name": "AsteroidBelt1",
+      "kind": "asteroid",
+      "au": 2.2,
+      "count": 12
+    },
+    {
+      "name": "Ceres",
+      "kind": "dwarf",
+      "au": 2.77
+    },
+    {
+      "name": "Jupiter",
+      "kind": "gas",
+      "au": 5.203,
+      "moons": [
+        "Io",
+        "Europa",
+        "Ganymede",
+        "Callisto"
+      ]
+    },
+    {
+      "name": "Saturn",
+      "kind": "gas",
+      "au": 9.537,
+      "moons": [
+        "Mimas",
+        "Enceladus",
+        "Tethys",
+        "Dione",
+        "Rhea",
+        "Titan"
+      ]
+    },
+    {
+      "name": "Uranus",
+      "kind": "ice",
+      "au": 19.19,
+      "moons": [
+        "Miranda",
+        "Ariel",
+        "Umbriel",
+        "Titania",
+        "Oberon"
+      ]
+    },
+    {
+      "name": "Neptune",
+      "kind": "ice",
+      "au": 30.067,
+      "moons": [
+        "Proteus",
+        "Triton",
+        "Nereid"
+      ]
+    },
+    {
+      "name": "KuiperBelt1",
+      "kind": "ice_asteroid",
+      "au": 35,
+      "count": 12
+    },
+    {
+      "name": "Pluto",
+      "kind": "dwarf",
+      "au": 39.487,
+      "moons": [
+        "Charon",
+        "Styx",
+        "Nix",
+        "Kerberos",
+        "Hydra"
+      ]
+    },
+    {
+      "name": "Haumea",
+      "kind": "dwarf",
+      "au": 43.1,
+      "moons": [
+        "Namaka",
+        "Hi'iaka"
+      ]
+    },
+    {
+      "name": "Makemake",
+      "kind": "dwarf",
+      "au": 45,
+      "moons": [
+        "MK 2"
+      ]
+    },
+    {
+      "name": "Eris",
+      "kind": "dwarf",
+      "au": 67.78,
+      "moons": [
+        "Dysnomia"
+      ]
+    }
+  ],
+  "homes": [
+    "Earth",
+    "Mars"
+  ],
+  "name": "Sol Invictus",
+  "star": {
+    "name": "Sol",
+    "color": "yellow"
+  }
+}

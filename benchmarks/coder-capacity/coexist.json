@@ -1,0 +1,867 @@
+[
+  {
+    "note": "Initial one-slot baseline. The first dual load stopped on pressure and restored Coder.",
+    "rows": [
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "memory",
+        "atStart": [
+          21071,
+          9103,
+          135174,
+          0.0
+        ]
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "warmChat",
+        "model": "qwen3-next-karen:q4",
+        "memory": {
+          "availableMiB": 21071,
+          "freeMiB": 3157,
+          "swapInBytes": 97425379328,
+          "swapOutBytes": 141740728320,
+          "oom": 0,
+          "pressureUs": 542086610
+        },
+        "chat": {
+          "first": 0.314,
+          "seconds": 1.305,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 35.3
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 0,
+        "active": [
+          0,
+          0
+        ],
+        "chat": {
+          "first": 0.087,
+          "seconds": 0.835,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 46.88
+        },
+        "code": [],
+        "minAvailableMiB": 20610,
+        "minFreeMiB": 2996,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 186
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 0,
+        "active": [
+          1,
+          1
+        ],
+        "chat": {
+          "first": 0.143,
+          "seconds": 2.624,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 14.1
+        },
+        "code": [
+          {
+            "seed": 600,
+            "correct": true,
+            "seconds": 17.362,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 34.330431716503114
+          }
+        ],
+        "minAvailableMiB": 19973,
+        "minFreeMiB": 2359,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 2926
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 1,
+        "active": [
+          1,
+          1
+        ],
+        "chat": {
+          "first": 0.289,
+          "seconds": 3.328,
+          "tokens": 41,
+          "prompt": 21,
+          "finish": "stop",
+          "decode_tps": 13.5
+        },
+        "code": [
+          {
+            "seed": 602,
+            "correct": true,
+            "seconds": 17.11,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 34.24285568294968
+          }
+        ],
+        "minAvailableMiB": 20036,
+        "minFreeMiB": 2426,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 8364
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 1,
+        "active": [
+          0,
+          0
+        ],
+        "chat": {
+          "first": 0.178,
+          "seconds": 1.664,
+          "tokens": 41,
+          "prompt": 21,
+          "finish": "stop",
+          "decode_tps": 27.62
+        },
+        "code": [],
+        "minAvailableMiB": 19933,
+        "minFreeMiB": 2319,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 9516
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 2,
+        "active": [
+          0,
+          0
+        ],
+        "chat": {
+          "first": 0.184,
+          "seconds": 1.077,
+          "tokens": 43,
+          "prompt": 25,
+          "finish": "stop",
+          "decode_tps": 48.16
+        },
+        "code": [],
+        "minAvailableMiB": 19923,
+        "minFreeMiB": 2309,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 9531
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 2,
+        "active": [
+          1,
+          1
+        ],
+        "chat": {
+          "first": 0.241,
+          "seconds": 3.477,
+          "tokens": 43,
+          "prompt": 25,
+          "finish": "stop",
+          "decode_tps": 13.29
+        },
+        "code": [
+          {
+            "seed": 604,
+            "correct": true,
+            "seconds": 17.108,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 34.0220072771656
+          }
+        ],
+        "minAvailableMiB": 19655,
+        "minFreeMiB": 2040,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 13164
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "loading",
+        "memory": [
+          62949,
+          9103,
+          135174,
+          0.0
+        ]
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "complete",
+        "minimumMiB": 31117,
+        "guard": [
+          [
+            31352,
+            9103,
+            135174,
+            1.99
+          ]
+        ],
+        "memory": [
+          63083,
+          9103,
+          135174,
+          1.63
+        ]
+      },
+      {
+        "restored": true,
+        "memory": [
+          28069,
+          9103,
+          135174,
+          0.76
+        ]
+      }
+    ]
+  },
+  {
+    "note": "Dual generation. Stopped when the main model was no longer resident.",
+    "rows": [
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "memory",
+        "atStart": [
+          28013,
+          9103,
+          135174,
+          0.02
+        ]
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "loading",
+        "memory": [
+          63270,
+          9103,
+          135174,
+          0.01
+        ]
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "ready",
+        "memory": [
+          24981,
+          9103,
+          135174,
+          0.33
+        ],
+        "gpuMiB": [
+          "37115"
+        ]
+      },
+      {
+        "loadingSeconds": 30.09,
+        "peakPSI": 1.27,
+        "stallUs": 311162
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "warmChat",
+        "model": "qwen3-next-karen:q4",
+        "memory": {
+          "availableMiB": 24890,
+          "freeMiB": 6475,
+          "swapInBytes": 97425625088,
+          "swapOutBytes": 141740769280,
+          "oom": 0,
+          "pressureUs": 542888678
+        },
+        "chat": {
+          "first": 0.284,
+          "seconds": 1.589,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 26.83
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 0,
+        "active": [
+          0,
+          0
+        ],
+        "chat": {
+          "first": 0.176,
+          "seconds": 0.962,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 44.58
+        },
+        "code": [],
+        "minAvailableMiB": 24612,
+        "minFreeMiB": 6196,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 0
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 0,
+        "active": [
+          2,
+          2
+        ],
+        "chat": {
+          "first": 0.12,
+          "seconds": 2.351,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 15.69
+        },
+        "code": [
+          {
+            "seed": 600,
+            "correct": true,
+            "seconds": 19.264,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 31.370860870885597
+          },
+          {
+            "seed": 601,
+            "correct": true,
+            "seconds": 19.264,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 31.370640468115315
+          }
+        ],
+        "minAvailableMiB": 24411,
+        "minFreeMiB": 6173,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 1894
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "overlap",
+        "iteration": 1,
+        "active": [
+          2,
+          2
+        ],
+        "chat": {
+          "first": 0.264,
+          "seconds": 3.311,
+          "tokens": 41,
+          "prompt": 21,
+          "finish": "stop",
+          "decode_tps": 13.46
+        },
+        "code": [
+          {
+            "seed": 602,
+            "correct": true,
+            "seconds": 21.705,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 26.99386353561594
+          },
+          {
+            "seed": 603,
+            "correct": true,
+            "seconds": 21.705,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 26.99405961975493
+          }
+        ],
+        "minAvailableMiB": 24416,
+        "minFreeMiB": 6177,
+        "delta": {
+          "swapInBytes": 4096,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 3595
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "complete",
+        "minimumMiB": 24361,
+        "guard": [],
+        "memory": [
+          74220,
+          9103,
+          135174,
+          0.0
+        ]
+      },
+      {
+        "restored": true,
+        "memory": [
+          39134,
+          9103,
+          135174,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "note": "Second startup pressure stop. No timed chat batches.",
+    "rows": [
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "memory",
+        "atStart": [
+          28874,
+          9103,
+          135174,
+          0.0
+        ]
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "loading",
+        "memory": [
+          64139,
+          9103,
+          135174,
+          0.0
+        ]
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "ready",
+        "memory": [
+          25886,
+          9103,
+          135174,
+          0.0
+        ],
+        "gpuMiB": [
+          "37115"
+        ]
+      },
+      {
+        "loadingSeconds": 19.06,
+        "peakPSI": 0,
+        "stallUs": 189879
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "warmChat",
+        "model": "qwen3-next-karen:q4",
+        "memory": {
+          "availableMiB": 25886,
+          "freeMiB": 5798,
+          "swapInBytes": 97425960960,
+          "swapOutBytes": 141740781568,
+          "oom": 0,
+          "pressureUs": 543131750
+        },
+        "chat": {
+          "first": 0.168,
+          "seconds": 0.856,
+          "tokens": 35,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 50.98
+        }
+      },
+      {
+        "profile": [
+          2,
+          32768
+        ],
+        "kind": "complete",
+        "minimumMiB": 25497,
+        "guard": [
+          [
+            25497,
+            9103,
+            135174,
+            1.26
+          ]
+        ],
+        "memory": [
+          63603,
+          9103,
+          135174,
+          1.26
+        ]
+      },
+      {
+        "restored": true,
+        "memory": [
+          41816,
+          9103,
+          135174,
+          0.16
+        ]
+      }
+    ]
+  },
+  {
+    "note": "Resident Qwen3 30B Instruct companion, unchanged one-slot service.",
+    "rows": [
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "warmChat",
+        "model": "hf.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF:Q8_0",
+        "memory": {
+          "availableMiB": 41810,
+          "freeMiB": 8614,
+          "swapInBytes": 97425960960,
+          "swapOutBytes": 141740785664,
+          "oom": 0,
+          "pressureUs": 543176631
+        },
+        "chat": {
+          "first": 0.17,
+          "seconds": 1.46,
+          "tokens": 41,
+          "prompt": 24,
+          "finish": "stop",
+          "decode_tps": 31.79
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "idle",
+        "count": 0,
+        "replies": [
+          {
+            "iteration": 0,
+            "active": [
+              0,
+              0
+            ],
+            "chat": {
+              "first": 0.023,
+              "seconds": 0.678,
+              "tokens": 41,
+              "prompt": 24,
+              "finish": "stop",
+              "decode_tps": 62.7
+            }
+          },
+          {
+            "iteration": 1,
+            "active": [
+              0,
+              0
+            ],
+            "chat": {
+              "first": 0.083,
+              "seconds": 0.832,
+              "tokens": 47,
+              "prompt": 21,
+              "finish": "stop",
+              "decode_tps": 62.41
+            }
+          },
+          {
+            "iteration": 2,
+            "active": [
+              0,
+              0
+            ],
+            "chat": {
+              "first": 0.084,
+              "seconds": 0.835,
+              "tokens": 39,
+              "prompt": 25,
+              "finish": "stop",
+              "decode_tps": 52.0
+            }
+          }
+        ],
+        "code": [],
+        "minAvailableMiB": 41794,
+        "minFreeMiB": 8598,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 0
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "retrieval",
+        "count": 1,
+        "replies": [
+          {
+            "iteration": 0,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.197,
+              "seconds": 2.621,
+              "tokens": 41,
+              "prompt": 24,
+              "finish": "stop",
+              "decode_tps": 16.93
+            }
+          },
+          {
+            "iteration": 1,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.073,
+              "seconds": 2.999,
+              "tokens": 48,
+              "prompt": 21,
+              "finish": "stop",
+              "decode_tps": 16.39
+            }
+          },
+          {
+            "iteration": 2,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.288,
+              "seconds": 2.306,
+              "tokens": 34,
+              "prompt": 25,
+              "finish": "stop",
+              "decode_tps": 16.83
+            }
+          }
+        ],
+        "code": [
+          {
+            "seconds": 11.798,
+            "correct": true,
+            "seed": 800,
+            "prompt": 14619,
+            "completion": 82,
+            "cached": 0,
+            "finish": "stop",
+            "decode_tps": 43.683053024754805,
+            "prefill_ms": 9935.501
+          }
+        ],
+        "minAvailableMiB": 41547,
+        "minFreeMiB": 8351,
+        "delta": {
+          "swapInBytes": 0,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 0
+        }
+      },
+      {
+        "profile": [
+          1,
+          32768
+        ],
+        "kind": "generation",
+        "count": 1,
+        "replies": [
+          {
+            "iteration": 0,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.091,
+              "seconds": 1.802,
+              "tokens": 41,
+              "prompt": 24,
+              "finish": "stop",
+              "decode_tps": 23.98
+            }
+          },
+          {
+            "iteration": 1,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.051,
+              "seconds": 2.041,
+              "tokens": 48,
+              "prompt": 21,
+              "finish": "stop",
+              "decode_tps": 24.14
+            }
+          },
+          {
+            "iteration": 2,
+            "active": [
+              1,
+              1
+            ],
+            "chat": {
+              "first": 0.09,
+              "seconds": 2.189,
+              "tokens": 34,
+              "prompt": 25,
+              "finish": "stop",
+              "decode_tps": 16.21
+            }
+          }
+        ],
+        "code": [
+          {
+            "seed": 610,
+            "correct": true,
+            "seconds": 16.193,
+            "prompt": 441,
+            "completion": 577,
+            "finish": "tool_calls",
+            "decode_tps": 36.62763280187655
+          }
+        ],
+        "minAvailableMiB": 40145,
+        "minFreeMiB": 6949,
+        "delta": {
+          "swapInBytes": 16384,
+          "swapOutBytes": 0,
+          "oom": 0,
+          "pressureUs": 0
+        }
+      }
+    ]
+  }
+]

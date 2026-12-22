@@ -1,0 +1,13 @@
+{
+  "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "compare",
+  "repeats": 1,
+  "timeout": 140,
+  "selected": [
+    "capacity",
+    "rename",
+    "printer"
+  ]
+}

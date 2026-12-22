@@ -1,0 +1,108 @@
+[
+  {
+    "id": "counter",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "b1b5db7341b65d49",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 52.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 246,
+        "output": 151,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 683,
+        "output": 369,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 7,
+        "input": 16140,
+        "output": 947,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 695,
+        "output": 47,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 523,
+        "output": 75,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "multi_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "checks": 3,
+    "compactions": 0,
+    "changed": [
+      "counter.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

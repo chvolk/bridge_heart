@@ -1,0 +1,284 @@
+[
+  {
+    "id": "ci-review",
+    "revision": "7d4f18db7d4ce294e8f4d7fa0ff4e3f87ff333ff542bf1ae308c95e943f642c3",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_read",
+        "detail": "Error reading file: File not found"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 6,
+          "size": 85
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 104
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 35
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 135
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 29
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 319
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 2,
+          "size": 85
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 104
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 164
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 85
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 29
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 135
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 29
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 744
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 161
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 85
+        },
+        {
+          "name": "mcp_fixture_read",
+          "provider": "fixture",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 104
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 35
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 29
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1160
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 23,
+      "tools": 23,
+      "errors": 1,
+      "input": 81700,
+      "output": 1924,
+      "requests": 23,
+      "missing": 0,
+      "byRole": {
+        "lead": 86571
+      },
+      "peakPrompt": 5242,
+      "inferenceMs": 86573,
+      "toolMs": 19,
+      "firstEventMs": 1690,
+      "elapsedMs": 86601,
+      "cached": 37078
+    },
+    "availableTools": [
+      "mcp_fixture_read",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 120000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "596eddda39bf2cad",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 86.7,
+    "usage": {
+      "lead": {
+        "calls": 23,
+        "input": 81700,
+        "output": 1924,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "mcp_fixture_read": 7,
+      "file_write": 4,
+      "file_read": 3,
+      "diagnostics": 4,
+      "git_diff": 3,
+      "todo_write": 2
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 12,
+    "failedCalls": 1,
+    "checks": 7,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "report.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

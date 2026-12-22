@@ -1,0 +1,11 @@
+{
+  "revision": "cbbd2214a9935ca67a79312e888b4a80247cf8323fd83f49fb22d41ce15d3df2",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 145,
+  "selected": [
+    "rename"
+  ]
+}

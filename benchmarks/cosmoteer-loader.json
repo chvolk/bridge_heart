@@ -1,0 +1,460 @@
+{
+    "build":  "0.30.5a",
+    "mod":  "bridge.pocket_yard",
+    "sha256":  "67f4dd63e2c9de2ecff605be344617266b6cbbbef0eb5c734e41e414ca7e8dae",
+    "dataSeconds":  60.6,
+    "cacheWarnings":  1,
+    "scope":  "loader only",
+    "localGpu":  [
+                     {
+                         "time":  "2026-12-20T18:03:24.479Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  37,
+                                             "usedMiB":  2576,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  139.85
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:26.549Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  37,
+                                             "usedMiB":  2595,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  141.37
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:28.612Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  37,
+                                             "usedMiB":  2592,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  142.43
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:30.669Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  2604,
+                                             "totalMiB":  12288,
+                                             "tempC":  63,
+                                             "watts":  134.27
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:32.731Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  2602,
+                                             "totalMiB":  12288,
+                                             "tempC":  63,
+                                             "watts":  131.67
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:34.786Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  36,
+                                             "usedMiB":  2613,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  142.54
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:36.853Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  2604,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  140.76
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:38.914Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  37,
+                                             "usedMiB":  2610,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  133
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:40.974Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  2615,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  132.57
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:43.030Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  2615,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  132.03
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:45.098Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  2620,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  131.82
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:47.167Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  2635,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  131.54
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:49.225Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  2632,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  132.12
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:51.295Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  2641,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  131.03
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:53.381Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  2720,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  138.55
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:55.443Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  41,
+                                             "usedMiB":  2822,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  137.85
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:57.502Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  36,
+                                             "usedMiB":  2860,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  140.32
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:03:59.653Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  2907,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  135.71
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:01.731Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  2972,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  140.05
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:03.816Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  3093,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  140.97
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:05.876Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  3164,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  138.04
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:07.931Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  3205,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  137.06
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:09.986Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  3261,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  134.35
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:12.053Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  37,
+                                             "usedMiB":  3270,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  133.05
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:14.111Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  3261,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  133.6
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:16.178Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  3326,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  135.44
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:18.246Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  39,
+                                             "usedMiB":  3321,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  133.11
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:20.316Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  38,
+                                             "usedMiB":  3382,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  132.83
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:22.381Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  3418,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  131.41
+                                         }
+                                     ]
+                     },
+                     {
+                         "time":  "2026-12-20T18:04:24.436Z",
+                         "devices":  [
+                                         {
+                                             "index":  0,
+                                             "name":  "NVIDIA GeForce RTX 3080 Ti",
+                                             "driver":  "617.42",
+                                             "loadPercent":  40,
+                                             "usedMiB":  3426,
+                                             "totalMiB":  12288,
+                                             "tempC":  64,
+                                             "watts":  133.56
+                                         }
+                                     ]
+                     }
+                 ]
+}

@@ -1,5 +1,9 @@
 # Bridge development roadmap
 
+**Next pass · December 21, 2026** — [Normal Mode full-stack development plan](NORMAL_MODE.md). Prioritize Qwen3-Coder on everyday web projects, with isolated evaluation and a multi-service acceptance test.
+
+See the [implementation record and measured results](benchmarks/roadmap.md) for current status. The [modding guide](MODDING.md) covers the additional modern and legacy game workflow.
+
 **Adopted December 20, 2026.** This is the full development plan for Bridge, a local coding and IT agent backed by a DGX Spark. The first implementation pass spans five deliverables across the seven workstreams below. Workstream 4 has priority throughout that pass.
 
 ## What success looks like

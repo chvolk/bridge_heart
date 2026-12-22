@@ -1,0 +1,89 @@
+[
+  {
+    "id": "engine",
+    "timedOut": true,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6fe54d79ad762cb1",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 360,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 192,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4316,
+        "output": 292,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 18,
+        "input": 135506,
+        "output": 6798,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_write": 5,
+      "diagnostics": 9,
+      "file_read": 3,
+      "multi_edit": 3,
+      "apply_patch": 1
+    },
+    "milestones": [
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 7,
+    "failedCalls": 10,
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "challenge": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "heldOut": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ]
+    }
+  }
+]

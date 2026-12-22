@@ -1,0 +1,368 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+.game-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.game-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #4fc3f7;
+    text-shadow: 0 0 10px rgba(79, 195, 247, 0.5);
+}
+
+.game-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.2rem;
+}
+
+/* Game Log */
+.game-log {
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.game-log h3 {
+    color: #4fc3f7;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#log-content {
+    max-height: 120px;
+    overflow-y: auto;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+/* Game Board */
+.game-board {
+    display: grid;
+    grid-template-columns: 1fr 300px 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Player Areas */
+.player-area {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.player-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.player-header h3 {
+    color: #4fc3f7;
+}
+
+.resource-display {
+    display: flex;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.resource-display span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Market Area */
+.market-area {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.market-area h3 {
+    color: #4fc3f7;
+    margin-bottom: 15px;
+}
+
+.market {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+/* Hand and Play Area */
+.hand, .play-area {
+    min-height: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.hand {
+    min-height: 100px;
+}
+
+/* Card Styles */
+.card {
+    background: linear-gradient(145deg, #1a237e, #0d47a1);
+    border: 2px solid #4fc3f7;
+    border-radius: 8px;
+    padding: 10px;
+    width: 110px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(79, 195, 247, 0.4);
+    border-color: #81d4fa;
+}
+
+.card.selected {
+    border-color: #ffeb3b;
+    box-shadow: 0 0 15px rgba(255, 235, 59, 0.6);
+    transform: scale(1.05);
+}
+
+.card-title {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+}
+
+.card-cost {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.card-cost span {
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.card-effect {
+    font-size: 0.7rem;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.card-type {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 0.6rem;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Card Types */
+.card-resource {
+    background: linear-gradient(145deg, #00695c, #004d40);
+    border-color: #4caf50;
+}
+
+.card-building {
+    background: linear-gradient(145deg, #1565c0, #0d47a1);
+    border-color: #2196f3;
+}
+
+.card-upgrade {
+    background: linear-gradient(145deg, #7b1fa2, #4a148c);
+    border-color: #9c27b0;
+}
+
+.card-reaction {
+    background: linear-gradient(145deg, #e65100, #bf360c);
+    border-color: #ff9800;
+}
+
+.card-event {
+    background: linear-gradient(145deg, #3e2723, #1d1d1d);
+    border-color: #795548;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background: linear-gradient(145deg, #2196f3, #0d47a1);
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    background: linear-gradient(145deg, #4fc3f7, #0d47a1);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Rules */
+.rules {
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.rules h3 {
+    color: #4fc3f7;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.rules ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.rules li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.rules li:before {
+    content: "•";
+    color: #4fc3f7;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .game-board {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .game-header h1 {
+        font-size: 2rem;
+    }
+    
+    .game-stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .card {
+        width: 90px;
+        height: 120px;
+    }
+    
+    .card-title {
+        font-size: 0.8rem;
+    }
+    
+    .card-effect {
+        font-size: 0.6rem;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    button {
+        width: 80%;
+        max-width: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .game-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .card {
+        width: 80px;
+        height: 110px;
+    }
+    
+    .market {
+        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    }
+}

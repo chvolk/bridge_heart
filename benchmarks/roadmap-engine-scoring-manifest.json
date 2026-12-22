@@ -1,0 +1,21 @@
+{
+  "revision": "12a49a4edee25e684449ec5782cfb7da50aa12a7594146b374b8dca9e63c906c",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 420,
+  "selected": [
+    "engine"
+  ]
+}

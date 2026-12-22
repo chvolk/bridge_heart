@@ -1,0 +1,213 @@
+[
+  {
+    "id": "engine",
+    "revision": "cb473f238322ed03aaf0d331d15b9c1f724b7df9ebe636e8a9067f373248b4fc",
+    "sampling": {
+      "layout": "stable",
+      "lead": 0.15,
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "After Generator and one #end, expected round 2 with 4 credits (base 3 plus the owned generator). Observed round 2 with 7. Check income reset and timing, including the AI handoff."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: One production purchase, end turn and verify next income before extending the match - After Generator and one #end, expected round 2 with 4 credits (base 3 plus the owned generator). Observed round 2 with 7. Check income reset and timing, including the AI handoff."
+      },
+      {
+        "name": "state_probe",
+        "detail": "{\"step\":2,\"action\":{\"type\":\"END_TURN\"},\"key\":\"credits\",\"expected\":4,\"before\":{\"round\":1,\"credits\":1,\"score\":0,\"rivalScore\":0,\"playerGenerators\":1,\"playerBeacons\":0,\"rivalGenerators\":0,\"rivalBeacons\":0,\"gameOver\":false},\"actual\":{\"round\":2,\"credits\":7,\"score\":0,\"rivalScore\":0,\"playerGenerators\":1,\"playerBeacons\":0,\"riva"
+      }
+    ],
+    "browserEvidence": [
+      "{\"step\":2,\"action\":{\"type\":\"END_TURN\"},\"key\":\"credits\",\"expected\":4,\"before\":{\"round\":1,\"credits\":1,\"score\":0,\"rivalScore\":0,\"playerGenerators\":1,\"playerBeacons\":0,\"rivalGenerators\":0,\"rivalBeacons\":0,\"gameOver\":false},\"actual\":{\"round\":2,\"credits\":7,\"score\":0,\"rivalScore\":0,\"playerGenerators\":1,\"playerBeacons\":0,\"rivalGenerators\":1,\"rivalBeacons\":0,\"gameOver\":false}}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 33
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 199,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 163,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 250,
+          "size": 178
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 613,
+          "size": 282
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 142,
+          "size": 370
+        }
+      ],
+      "kind": "application",
+      "team": true,
+      "reason": "Build the smallest runnable journey first. Use browser_probe if available to inspect actual controls, errors and state before styling. Extend one tested behavior at a time.",
+      "limit": 40,
+      "turns": 6,
+      "tools": 8,
+      "errors": 2,
+      "input": 26700,
+      "output": 3141,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5670,
+        "planner": 4326,
+        "lead": 89639
+      },
+      "peakPrompt": 6619,
+      "inferenceMs": 89640,
+      "toolMs": 758,
+      "firstEventMs": 2652,
+      "elapsedMs": 105021,
+      "cached": 9270
+    },
+    "availableTools": [
+      "browser_probe",
+      "state_probe",
+      "range_edit",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 540000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "4fddab4f95b2a4b7",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": true,
+    "stopped": "Connection error.",
+    "seconds": 105.1,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 285,
+        "output": 176,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 590,
+        "output": 182,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 5,
+        "input": 25825,
+        "output": 2783,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 4,
+      "state_probe": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - One production purchase, end turn and verify next income before extending the match"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 0,
+    "failedCalls": 3,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "production"
+      ],
+      "heldOut": [
+        "Error: Incorrect production at round 2"
+      ]
+    }
+  }
+]

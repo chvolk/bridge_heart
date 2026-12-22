@@ -1,0 +1,114 @@
+[
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "b0961e9ca3e98f43",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 23.2,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 297,
+        "output": 123,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 342,
+        "output": 143,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 10,
+        "input": 24714,
+        "output": 557,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 608,
+        "output": 65,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 269,
+        "output": 90,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 6,
+      "multi_edit": 2,
+      "diagnostics": 3,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

@@ -1,0 +1,679 @@
+[
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "memory",
+    "atStart": [
+      31231,
+      9449,
+      135165,
+      0
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "warm",
+    "sample": {
+      "seconds": 2.654,
+      "correct": true,
+      "seed": 7,
+      "prompt": 707,
+      "completion": 82,
+      "cached": 1,
+      "finish": "stop",
+      "decode_tps": 46.3831719561616,
+      "prefill_ms": 517.262
+    }
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 0,
+    "seconds": 3.129,
+    "samples": [
+      {
+        "seconds": 3.129,
+        "correct": true,
+        "seed": 102,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 5,
+        "finish": "stop",
+        "decode_tps": 47.9645275671681,
+        "prefill_ms": 1418.081
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 0,
+    "seconds": 6.601,
+    "samples": [
+      {
+        "seconds": 6.588,
+        "correct": true,
+        "seed": 100,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 41.11172186549767,
+        "prefill_ms": 1509.685
+      },
+      {
+        "seconds": 3.052,
+        "correct": true,
+        "seed": 101,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 48.92264484273785,
+        "prefill_ms": 1337.623
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 1,
+    "seconds": 13.777,
+    "samples": [
+      {
+        "seconds": 6.482,
+        "correct": true,
+        "seed": 110,
+        "prompt": 7209,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 30.820229028546382,
+        "prefill_ms": 3760.731
+      },
+      {
+        "seconds": 13.775,
+        "correct": false,
+        "seed": 111,
+        "prompt": 7209,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 29.411220053659136,
+        "prefill_ms": 4345.765
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 1,
+    "seconds": 6.325,
+    "samples": [
+      {
+        "seconds": 6.325,
+        "correct": true,
+        "seed": 112,
+        "prompt": 7209,
+        "completion": 87,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 39.17934756363683,
+        "prefill_ms": 3612.323
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 2,
+    "seconds": 11.261,
+    "samples": [
+      {
+        "seconds": 11.26,
+        "correct": false,
+        "seed": 122,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 33.039836252939935,
+        "prefill_ms": 8624.045
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 2,
+    "seconds": 24.827,
+    "samples": [
+      {
+        "seconds": 13.052,
+        "correct": true,
+        "seed": 120,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 27.025575202666786,
+        "prefill_ms": 9601.827
+      },
+      {
+        "seconds": 24.825,
+        "correct": true,
+        "seed": 121,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 28.776017427608778,
+        "prefill_ms": 8572.744
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "loading",
+    "memory": [
+      74206,
+      9096,
+      135165,
+      0
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "ready",
+    "memory": [
+      35946,
+      9096,
+      135165,
+      0.18
+    ],
+    "gpuMiB": [
+      "37115"
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "warm",
+    "sample": {
+      "seconds": 2.753,
+      "correct": true,
+      "seed": 7,
+      "prompt": 707,
+      "completion": 82,
+      "cached": 0,
+      "finish": "stop",
+      "decode_tps": 45.56011094168249,
+      "prefill_ms": 962.731
+    }
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 0,
+    "seconds": 3.371,
+    "samples": [
+      {
+        "seconds": 3.371,
+        "correct": true,
+        "seed": 102,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 0,
+        "finish": "stop",
+        "decode_tps": 41.37996565973714,
+        "prefill_ms": 1375.225
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 0,
+    "seconds": 5.766,
+    "samples": [
+      {
+        "seconds": 5.762,
+        "correct": true,
+        "seed": 100,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 30.716886627384447,
+        "prefill_ms": 2046.754
+      },
+      {
+        "seconds": 5.728,
+        "correct": true,
+        "seed": 101,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 5,
+        "finish": "stop",
+        "decode_tps": 24.396502806501395,
+        "prefill_ms": 2306.408
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 1,
+    "seconds": 11.289,
+    "samples": [
+      {
+        "seconds": 11.287,
+        "correct": true,
+        "seed": 110,
+        "prompt": 7209,
+        "completion": 87,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 12.110124401956996,
+        "prefill_ms": 4049.918
+      },
+      {
+        "seconds": 11.248,
+        "correct": false,
+        "seed": 111,
+        "prompt": 7209,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 22.105738021896688,
+        "prefill_ms": 4790.538
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 1,
+    "seconds": 7.593,
+    "samples": [
+      {
+        "seconds": 7.593,
+        "correct": true,
+        "seed": 112,
+        "prompt": 7209,
+        "completion": 87,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 31.09442617948209,
+        "prefill_ms": 4274.536
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "single",
+    "iteration": 2,
+    "seconds": 12.947,
+    "samples": [
+      {
+        "seconds": 12.947,
+        "correct": false,
+        "seed": 122,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 26.753475639804417,
+        "prefill_ms": 9678.995
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "pair",
+    "iteration": 2,
+    "seconds": 24.575,
+    "samples": [
+      {
+        "seconds": 24.369,
+        "correct": true,
+        "seed": 120,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 6.050356444425123,
+        "prefill_ms": 10481.548
+      },
+      {
+        "seconds": 24.572,
+        "correct": true,
+        "seed": 121,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 18.928196703689597,
+        "prefill_ms": 11100.276
+      }
+    ]
+  },
+  {
+    "profile": [
+      2,
+      32768
+    ],
+    "kind": "complete",
+    "minimumMiB": 31400,
+    "guard": [],
+    "memory": [
+      74261,
+      9096,
+      135165,
+      0
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "loading",
+    "memory": [
+      74259,
+      9096,
+      135165,
+      0
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "ready",
+    "memory": [
+      35874,
+      9099,
+      135167,
+      0
+    ],
+    "gpuMiB": [
+      "37147"
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "warm",
+    "sample": {
+      "seconds": 3.255,
+      "correct": true,
+      "seed": 7,
+      "prompt": 707,
+      "completion": 82,
+      "cached": 0,
+      "finish": "stop",
+      "decode_tps": 32.71404171484583,
+      "prefill_ms": 775.768
+    }
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "single",
+    "iteration": 0,
+    "seconds": 3.463,
+    "samples": [
+      {
+        "seconds": 3.462,
+        "correct": true,
+        "seed": 102,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 5,
+        "finish": "stop",
+        "decode_tps": 37.243485493662405,
+        "prefill_ms": 1257.786
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "pair",
+    "iteration": 0,
+    "seconds": 8.432,
+    "samples": [
+      {
+        "seconds": 8.43,
+        "correct": true,
+        "seed": 100,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 34.93650182963754,
+        "prefill_ms": 1515.895
+      },
+      {
+        "seconds": 4.476,
+        "correct": true,
+        "seed": 101,
+        "prompt": 2659,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 31.17959330262336,
+        "prefill_ms": 1784.239
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "pair",
+    "iteration": 1,
+    "seconds": 14.564,
+    "samples": [
+      {
+        "seconds": 7.169,
+        "correct": true,
+        "seed": 110,
+        "prompt": 7209,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 35.87243761185225,
+        "prefill_ms": 4806.679
+      },
+      {
+        "seconds": 14.563,
+        "correct": false,
+        "seed": 111,
+        "prompt": 7209,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 35.11992587527744,
+        "prefill_ms": 4810.28
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "single",
+    "iteration": 1,
+    "seconds": 7.667,
+    "samples": [
+      {
+        "seconds": 7.667,
+        "correct": true,
+        "seed": 112,
+        "prompt": 7209,
+        "completion": 87,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 33.13719453575368,
+        "prefill_ms": 4828.303
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "single",
+    "iteration": 2,
+    "seconds": 13.166,
+    "samples": [
+      {
+        "seconds": 13.165,
+        "correct": false,
+        "seed": 122,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 6,
+        "finish": "stop",
+        "decode_tps": 25.131326695146768,
+        "prefill_ms": 9802.698
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "pair",
+    "iteration": 2,
+    "seconds": 26.369,
+    "samples": [
+      {
+        "seconds": 12.939,
+        "correct": true,
+        "seed": 120,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 28.53589710166882,
+        "prefill_ms": 9560.898
+      },
+      {
+        "seconds": 26.367,
+        "correct": true,
+        "seed": 121,
+        "prompt": 14619,
+        "completion": 82,
+        "cached": 7,
+        "finish": "stop",
+        "decode_tps": 25.1441832657079,
+        "prefill_ms": 9889.082
+      }
+    ]
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "long",
+    "sample": {
+      "seconds": 58.023,
+      "correct": true,
+      "seed": 404,
+      "prompt": 54815,
+      "completion": 87,
+      "cached": 5,
+      "finish": "stop",
+      "decode_tps": 16.064707145992696,
+      "prefill_ms": 52205.726
+    }
+  },
+  {
+    "profile": [
+      1,
+      65536
+    ],
+    "kind": "complete",
+    "minimumMiB": 28496,
+    "guard": [],
+    "memory": [
+      74258,
+      9101,
+      135170,
+      0
+    ]
+  },
+  {
+    "restored": true,
+    "memory": [
+      39054,
+      9101,
+      135170,
+      0
+    ]
+  }
+]

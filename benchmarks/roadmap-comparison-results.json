@@ -1,0 +1,751 @@
+[
+  {
+    "id": "capacity",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "operations",
+      "team": false,
+      "reason": "Inspect actual records, calculate before changing settings and compare preserved fields. Avoid hypothetical code changes.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 9,
+      "errors": 0,
+      "input": 17057,
+      "output": 1081,
+      "requests": 7,
+      "missing": 0,
+      "inferenceMs": 43374,
+      "toolMs": 5,
+      "firstEventMs": 1143,
+      "elapsedMs": 43383
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6a5937b24ba22098",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 43.4,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 17057,
+        "output": 1081,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "calculate": 1,
+      "file_write": 1,
+      "diagnostics": 4,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "capacity",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "operations",
+      "team": true,
+      "reason": "Explicit or restored mode. Inspect actual records, calculate before changing settings and compare preserved fields. Avoid hypothetical code changes.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 6,
+      "errors": 0,
+      "input": 13105,
+      "output": 872,
+      "requests": 9,
+      "missing": 0,
+      "inferenceMs": 19019,
+      "toolMs": 1,
+      "firstEventMs": 1476,
+      "elapsedMs": 29566
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6a5937b24ba22098",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 29.6,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 256,
+        "output": 87,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 306,
+        "output": 86,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 5,
+        "input": 11720,
+        "output": 453,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 552,
+        "output": 190,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 271,
+        "output": 56,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "calculate": 1,
+      "file_write": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "rename",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "refactor",
+      "team": true,
+      "reason": "Explicit or restored mode. Use repository_map when available. Map definitions, callers and tests first. Update dependents together and check remaining references.",
+      "limit": 40,
+      "turns": 29,
+      "tools": 29,
+      "errors": 1,
+      "input": 104967,
+      "output": 2365,
+      "requests": 35,
+      "missing": 0,
+      "inferenceMs": 71370,
+      "toolMs": 955,
+      "firstEventMs": 1174,
+      "elapsedMs": 91246
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2a4a486af9fa454c",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. multi_edit: Error: old_string not found. Check exact whitespace and spelling. Possible match near line 1 (verify before retrying):\nfunction title(u){return 'Welcome '+displayName(u);}",
+    "seconds": 91.3,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 248,
+        "output": 125,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 330,
+        "output": 124,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 29,
+        "input": 102911,
+        "output": 1612,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 2,
+        "input": 900,
+        "output": 348,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 578,
+        "output": 156,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 18,
+      "file_edit": 5,
+      "diagnostics": 4,
+      "git_diff": 1,
+      "multi_edit": 1
+    },
+    "milestones": [],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The refactoring from labelFor to displayName was partially implemented but incomplete. The function name was changed in name.js, but the callers in title.js and mail.js still reference the old labelFor function instead of the new displayNam"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The refactoring from labelFor to displayName was partially implemented but incomplete. The function name was changed in name.js, but the callers in title.js and mail.js still reference the old labelFor function instead of the new displayNam"
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 11,
+    "failedCalls": 1,
+    "checks": 6,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "name.js",
+      "title.js",
+      "mail.js",
+      "badge.js",
+      "search.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "rename",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "refactor",
+      "team": true,
+      "reason": "Use repository_map when available. Map definitions, callers and tests first. Update dependents together and check remaining references.",
+      "limit": 40,
+      "turns": 24,
+      "tools": 24,
+      "errors": 1,
+      "input": 81626,
+      "output": 2174,
+      "requests": 30,
+      "missing": 0,
+      "inferenceMs": 80292,
+      "toolMs": 1012,
+      "firstEventMs": 1618,
+      "elapsedMs": 107356
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2a4a486af9fa454c",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. multi_edit: Error: old_string not found. Check exact whitespace and spelling. Possible match near line 1 (verify before retrying):\nfunction displayName(user){return user.alias || user.name;}",
+    "seconds": 107.4,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 248,
+        "output": 141,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 341,
+        "output": 135,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 24,
+        "input": 79559,
+        "output": 1342,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 2,
+        "input": 900,
+        "output": 396,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 578,
+        "output": 160,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 12,
+      "file_edit": 5,
+      "diagnostics": 4,
+      "git_diff": 2,
+      "multi_edit": 1
+    },
+    "milestones": [],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The refactoring from labelFor to displayName was partially implemented but incomplete. The function name was changed in name.js, but the callers in title.js and mail.js still reference the old labelFor function instead of the new displayNam"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The refactoring from labelFor to displayName was partially implemented but incomplete. The function name was changed in name.js, but the callers in title.js and mail.js still reference the old labelFor function instead of the new displayNam"
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 11,
+    "failedCalls": 1,
+    "checks": 6,
+    "recoveryHints": 0,
+    "duplicateChars": 1694,
+    "compactions": 0,
+    "changed": [
+      "name.js",
+      "title.js",
+      "mail.js",
+      "badge.js",
+      "search.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "operations",
+      "team": false,
+      "reason": "Inspect actual records, calculate before changing settings and compare preserved fields. Avoid hypothetical code changes.",
+      "limit": 40,
+      "turns": 8,
+      "tools": 8,
+      "errors": 0,
+      "input": 18114,
+      "output": 754,
+      "requests": 8,
+      "missing": 0,
+      "inferenceMs": 48767,
+      "toolMs": 0,
+      "firstEventMs": 2664,
+      "elapsedMs": 48770
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 48.8,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 18114,
+        "output": 754,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "checks": 1,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "revision": "781263ba2fa1ff0f1954c6189f1f64fb7b383d2cef9bab936033f20efda5425d",
+    "timedOut": false,
+    "route": {
+      "kind": "operations",
+      "team": true,
+      "reason": "Explicit or restored mode. Inspect actual records, calculate before changing settings and compare preserved fields. Avoid hypothetical code changes.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 6,
+      "errors": 0,
+      "input": 12220,
+      "output": 645,
+      "requests": 9,
+      "missing": 0,
+      "inferenceMs": 19288,
+      "toolMs": 1,
+      "firstEventMs": 2643,
+      "elapsedMs": 34539
+    },
+    "availableTools": [
+      "file_read",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 140000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 34.6,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 230,
+        "output": 118,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 312,
+        "output": 113,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 5,
+        "input": 10954,
+        "output": 293,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 481,
+        "output": 78,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 243,
+        "output": 43,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

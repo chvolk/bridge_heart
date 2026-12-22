@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Engineers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>Galactic Engineers</h1>
+            <div class="game-stats">
+                <div class="turn-info">Turn: <span id="turn-count">1</span></div>
+                <div class="player-info">Player: <span id="player-name">Engineer</span></div>
+            </div>
+        </header>
+
+        <div class="game-log">
+            <h3>Turn Log</h3>
+            <div id="log-content"></div>
+        </div>
+
+        <div class="game-board">
+            <!-- Opponent Area -->
+            <div class="player-area opponent">
+                <div class="player-header">
+                    <h3>Opponent</h3>
+                    <div class="resource-display">
+                        <span class="energy">⚡<span id="opponent-energy">3</span></span>
+                        <span class="materials">⚙️<span id="opponent-materials">2</span></span>
+                        <span class="points">⭐<span id="opponent-points">0</span></span>
+                    </div>
+                </div>
+                <div class="hand" id="opponent-hand"></div>
+                <div class="play-area" id="opponent-play-area"></div>
+            </div>
+
+            <!-- Market Area -->
+            <div class="market-area">
+                <h3>Market</h3>
+                <div class="market" id="market"></div>
+            </div>
+
+            <!-- Player Area -->
+            <div class="player-area player">
+                <div class="player-header">
+                    <h3>You</h3>
+                    <div class="resource-display">
+                        <span class="energy">⚡<span id="player-energy">3</span></span>
+                        <span class="materials">⚙️<span id="player-materials">2</span></span>
+                        <span class="points">⭐<span id="player-points">0</span></span>
+                    </div>
+                </div>
+                <div class="hand" id="player-hand"></div>
+                <div class="play-area" id="player-play-area"></div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="end-turn-btn">End Turn</button>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+
+        <div class="rules">
+            <h3>How to Play</h3>
+            <ul>
+                <li>Collect resources (⚡ Energy, ⚙️ Materials)</li>
+                <li>Build structures and upgrade them</li>
+                <li>Play reactions to counter opponent actions</li>
+                <li>Use renewable resources to power your actions</li>
+                <li>Win by having the most points at the end of 10 turns</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,741 @@
+[
+  {
+    "id": "recurring",
+    "revision": "373f5ad3349417484dff702180bc287aa8ccaf2b45a6edcc299fad4c7301bf69",
+    "sampling": {
+      "thinking": "off",
+      "lead": 0.2,
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: stacking cards expected scoreTurns([1,1,1]).join() === '1,3,6'; no new purchase expected scoreTurns([1,0]).join() === '1,2'"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 138
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 255,
+          "size": 131
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 3,
+          "size": 32
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 214,
+          "size": 55
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 436
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 592
+        }
+      ],
+      "kind": "fix",
+      "team": false,
+      "reason": "Explicit or restored mode. Read the relevant code, make the smallest supported change and test the affected behavior.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 6,
+      "errors": 1,
+      "input": 13261,
+      "output": 787,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 133779
+      },
+      "peakPrompt": 3109,
+      "inferenceMs": 133779,
+      "toolMs": 474,
+      "firstEventMs": 2337,
+      "elapsedMs": 134260,
+      "cached": 2011
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "turing",
+    "context": 65536,
+    "fixture": "673bd4e756e5897f",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 134.3,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 13261,
+        "output": 787,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "diagnostics": 2,
+      "file_edit": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 1,
+    "challenges": [],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "score.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "revision": "373f5ad3349417484dff702180bc287aa8ccaf2b45a6edcc299fad4c7301bf69",
+    "sampling": {
+      "thinking": "off",
+      "lead": 0.2,
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 94
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 89
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 7,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 44
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 86
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 422
+        }
+      ],
+      "kind": "operations",
+      "team": false,
+      "reason": "Explicit or restored mode. Inspect actual records, calculate before changing settings and compare preserved fields. Avoid hypothetical code changes.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 6,
+      "errors": 0,
+      "input": 11410,
+      "output": 533,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 91540
+      },
+      "peakPrompt": 2641,
+      "inferenceMs": 91540,
+      "toolMs": 8,
+      "firstEventMs": 2245,
+      "elapsedMs": 91551,
+      "cached": 2830
+    },
+    "availableTools": [
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "turing",
+    "context": 65536,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 91.6,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 11410,
+        "output": 533,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [],
+    "checks": 1,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "rename",
+    "revision": "373f5ad3349417484dff702180bc287aa8ccaf2b45a6edcc299fad4c7301bf69",
+    "sampling": {
+      "thinking": "off",
+      "lead": 0.2,
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "repository_map",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 16,
+          "size": 582
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 63
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 56
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 61
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 53
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 63
+        },
+        {
+          "name": "grep",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3,
+          "size": 399
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 200
+        },
+        {
+          "name": "batch_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 153
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 66
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 59
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 64
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 56
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 66
+        },
+        {
+          "name": "grep",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 80
+        },
+        {
+          "name": "grep",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 414
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 194
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 246,
+          "size": 41
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 1744
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 187
+        }
+      ],
+      "kind": "refactor",
+      "team": false,
+      "reason": "Explicit or restored mode. Use repository_map when available. Map definitions, callers and tests first. Use batch_edit if available for identical replacements after reading all files. Update dependents together and check remaining references.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 20,
+      "errors": 0,
+      "input": 19895,
+      "output": 1003,
+      "requests": 7,
+      "missing": 1,
+      "byRole": {
+        "lead": 179687
+      },
+      "peakPrompt": 4302,
+      "inferenceMs": 179688,
+      "toolMs": 268,
+      "firstEventMs": 2585,
+      "elapsedMs": 179959,
+      "cached": 7196
+    },
+    "availableTools": [
+      "repository_map",
+      "grep",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "turing",
+    "context": 65536,
+    "fixture": "2a4a486af9fa454c",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 180,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 19895,
+        "output": 1003,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "repository_map": 1,
+      "file_read": 10,
+      "grep": 3,
+      "todo_write": 3,
+      "batch_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 6,
+    "failedCalls": 0,
+    "challenges": [],
+    "checks": 1,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "name.js",
+      "title.js",
+      "mail.js",
+      "badge.js",
+      "search.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "sins-recovery",
+    "revision": "373f5ad3349417484dff702180bc287aa8ccaf2b45a6edcc299fad4c7301bf69",
+    "sampling": {
+      "thinking": "off",
+      "lead": 0.2,
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 7,
+          "size": 889
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 464
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 395
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3,
+          "size": 411
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 424
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 712
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 234
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 50
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 139
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 231
+        },
+        {
+          "name": "mod_package",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 5,
+          "size": 1220
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Explicit or restored mode. Inspect local examples first with mod_archive. Set member to read each relevant JSON inside a ZIP. Sins II .scenario files are ZIP archives. Save JSON separately as scenario_info.json, galaxy_chart_fillings.json and either galaxy_chart_generator_params.json or galaxy_chart.json. Use mod_package with a bare .scenario output and these root entries, then mod_archive on bridge-packages/<output>. Use filling_name IDs from matching examples. Common planet IDs include player_home_planet, random_asteroid, random_debris_field_planet, random_desert_planet, random_ferrous_planet, random_gas_giant_planet, random_ice_planet, random_moon_planet and random_volcanic_planet. For a single body use count [1,1], and for a fixed orbit use solar_system_radius_range [r,r] with positive r. Check IDs, counts, radii and any custom filling references before exporting. Keep originals intact. Avoid shell packaging. Run diagnostics and git_diff after edits. Distinguish static checks from in-game testing.",
+      "limit": 40,
+      "turns": 6,
+      "tools": 11,
+      "errors": 0,
+      "input": 20385,
+      "output": 880,
+      "requests": 6,
+      "missing": 1,
+      "byRole": {
+        "lead": 179972
+      },
+      "peakPrompt": 5034,
+      "inferenceMs": 179972,
+      "toolMs": 17,
+      "firstEventMs": 3296,
+      "elapsedMs": 179993,
+      "cached": 7449
+    },
+    "availableTools": [
+      "mod_package",
+      "mod_archive",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "turing",
+    "context": 65536,
+    "fixture": "15780a85c0a2a838",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 180,
+    "usage": {
+      "lead": {
+        "calls": 6,
+        "input": 20385,
+        "output": 880,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_read": 4,
+      "mod_archive": 3,
+      "todo_write": 2,
+      "file_write": 1,
+      "mod_package": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "galaxy_chart_fillings.json",
+      "bridge-packages/sol.scenario"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [],
+      "tools": [
+        "Missing verification mod_archive"
+      ]
+    }
+  }
+]

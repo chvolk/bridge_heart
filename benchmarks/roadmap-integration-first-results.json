@@ -1,0 +1,474 @@
+[
+  {
+    "id": "engine",
+    "revision": "fc9ad251d2c3e0a594674287678db5ec774aeb68b37f574b2f6d68431f164487",
+    "sampling": {
+      "lead": 0.15,
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"end\" disabled>Game Over</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element t"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button "
+      },
+      {
+        "name": "state_probe",
+        "detail": "{\"step\":2,\"action\":{\"type\":\"END_TURN\"},\"key\":\"player\",\"expected\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"before\":{\"round\":1,\"currentPlayer\":\"player\",\"player\":{\"credits\":0,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGe"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: Error: #score expected 1 observed [\"0\"]"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: Error: #score expected 1 observed [\"0\"]"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"end\" disabled>Game Over</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element t"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button "
+      },
+      {
+        "name": "browser_probe",
+        "detail": "{\"completed\":11,\"watch\":[\"#score\",\"#round\",\"#credits\",\"#rivalScore\"],\"timeline\":[[\"0\",\"1\",\"3\",\"0\"],[\"0\",\"1\",\"0\",\"0\"],[\"1\",\"2\",\"3\",\"1\"],[\"1\",\"2\",\"0\",\"1\"],[\"3\",\"3\",\"3\",\"3\"],[\"3\",\"3\",\"0\",\"3\"],[\"6\",\"4\",\"3\",\"6\"],[\"6\",\"4\",\"0\",\"6\"],[\"10\",\"5\",\"3\",\"10\"],[\"10\",\"5\",\"0\",\"10\"],[\"15\",\"6\",\"3\",\"15\"],[\"15\",\"6\",\"0\",\"15\"]],\"changes\":[{\"c"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"end\" disabled>Game Over</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element t"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Buy a Beacon each round. Verify cumulative points through the sixth turn including game end - Consecutive Beacon turns, including final scoring before game over: TimeoutError: page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#end')\u001b[22m\n\u001b[2m    - locator resolved to <button "
+      },
+      {
+        "name": "browser_probe",
+        "detail": "{\"completed\":11,\"watch\":[\"#score\",\"#round\",\"#credits\",\"#rivalScore\"],\"timeline\":[[\"0\",\"1\",\"3\",\"0\"],[\"0\",\"1\",\"0\",\"0\"],[\"1\",\"2\",\"3\",\"1\"],[\"1\",\"2\",\"0\",\"1\"],[\"3\",\"3\",\"3\",\"3\"],[\"3\",\"3\",\"0\",\"3\"],[\"6\",\"4\",\"3\",\"6\"],[\"6\",\"4\",\"0\",\"6\"],[\"10\",\"5\",\"3\",\"10\"],[\"10\",\"5\",\"0\",\"10\"],[\"15\",\"6\",\"3\",\"15\"],[\"15\",\"6\",\"0\",\"15\"]],\"changes\":[{\"c"
+      }
+    ],
+    "browserEvidence": [
+      "{\"step\":2,\"action\":{\"type\":\"END_TURN\"},\"key\":\"player\",\"expected\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"before\":{\"round\":1,\"currentPlayer\":\"player\",\"player\":{\"credits\":0,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},\"actual\":{\"round\":1,\"currentPlayer\":\"rival\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}}}",
+      "{\"states\":[{\"round\":1,\"currentPlayer\":\"player\",\"player\":{\"credits\":0,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":1,\"currentPlayer\":\"rival\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":2,\"currentPlayer\":\"player\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":2,\"currentPlayer\":\"rival\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":2},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":3,\"currentPlayer\":\"player\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":2},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":2,\"activeGenerators\":0,\"score\":3}}]}",
+      "{\"states\":[{\"round\":1,\"currentPlayer\":\"player\",\"player\":{\"credits\":0,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":1,\"currentPlayer\":\"rival\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":2,\"currentPlayer\":\"player\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":2,\"currentPlayer\":\"rival\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":3,\"currentPlayer\":\"player\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":2,\"activeGenerators\":0,\"score\":3}}]}",
+      "{\"states\":[{\"round\":1,\"currentPlayer\":\"player\",\"player\":{\"credits\":0,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":1,\"currentPlayer\":\"rival\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":0,\"activeGenerators\":0,\"score\":0}},{\"round\":2,\"currentPlayer\":\"player\",\"player\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":2,\"currentPlayer\":\"rival\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":1}},{\"round\":3,\"currentPlayer\":\"player\",\"player\":{\"credits\":6,\"generators\":0,\"beacons\":1,\"activeGenerators\":0,\"score\":0},\"rival\":{\"credits\":3,\"generators\":0,\"beacons\":2,\"activeGenerators\":0,\"score\":3}},{",
+      "{\"completed\":4,\"watch\":[\"#score\",\"#round\",\"#credits\",\"#rivalScore\"],\"timeline\":[[\"0\",\"1\",\"3\",\"0\"],[\"0\",\"1\",\"0\",\"0\"],[\"0\",\"2\",\"3\",\"1\"],[\"0\",\"2\",\"0\",\"1\"],[\"0\",\"3\",\"3\",\"3\"]],\"changes\":[{\"click\":\"Beacon (3 credits)\",\"deltas\":[0,0,-3,0]},{\"click\":\"End Turn\",\"deltas\":[0,1,3,1]},{\"click\":\"Beacon (3 credits)\",\"deltas\":[0,0,-3,0]},{\"click\":\"End Turn\",\"deltas\":[0,1,3,2]}],\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"\",\"parent\":\"market\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"\",\"parent\":\"market\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 3 Credits: 3 Your Score: 0 Rival Score: 3\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 258,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 166,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 5125,
+          "size": 528
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 5549,
+          "size": 640
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 144,
+          "size": 550
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 152,
+          "size": 1000
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 163,
+          "size": 1000
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 178,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 170,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 255,
+          "size": 107
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 602,
+          "size": 219
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 16
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 142,
+          "size": 2192
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 704,
+          "size": 958
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 31
+        },
+        {
+          "name": "state_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 145,
+          "size": 605
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 155,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 154,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 4938,
+          "size": 528
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 5247,
+          "size": 640
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 4971,
+          "size": 1578
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 679,
+          "size": 958
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 171,
+          "size": 83
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 169,
+          "size": 65
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 4919,
+          "size": 528
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 5258,
+          "size": 640
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 739
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 13727
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 8492
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 4962,
+          "size": 1578
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 23,
+      "tools": 34,
+      "errors": 8,
+      "input": 281313,
+      "output": 10955,
+      "requests": 25,
+      "missing": 0,
+      "byRole": {
+        "explorer": 5629,
+        "planner": 11610,
+        "lead": 491883
+      },
+      "peakPrompt": 24853,
+      "inferenceMs": 491884,
+      "toolMs": 28727,
+      "firstEventMs": 3070,
+      "elapsedMs": 539972,
+      "cached": 106872
+    },
+    "availableTools": [
+      "browser_probe",
+      "state_probe",
+      "range_edit",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 540000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "57bf83842f844bfa",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 540,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 192,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3844,
+        "output": 305,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 22,
+        "input": 277194,
+        "output": 10458,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 16,
+      "state_probe": 5,
+      "file_edit": 3,
+      "browser_probe": 4,
+      "todo_write": 1,
+      "git_diff": 1,
+      "file_read": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end",
+      "Milestone 1 passed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 2 passed - Start at round 1 with 3 credits and both players scoring 0",
+      "Milestone 3 failed - Buy a Beacon each round. Verify cumulative points through the sixth turn including game end"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 15,
+    "failedCalls": 12,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 1,
+    "duplicateChars": 2708,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [
+        "production"
+      ],
+      "heldOut": [
+        "Error: Incorrect production at round 2"
+      ]
+    }
+  }
+]

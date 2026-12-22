@@ -1,0 +1,314 @@
+[
+  {
+    "id": "pak-release",
+    "revision": "a5a11b9447f869b990080370dd111ea4a08ebe35f340051af74c3205bfed0d6e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 43
+        },
+        {
+          "name": "mod_package",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 701
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 297
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 722
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 216
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. For legacy text use mod_text with the known encoding. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 8,
+      "tools": 8,
+      "errors": 0,
+      "input": 26993,
+      "output": 729,
+      "requests": 8,
+      "missing": 0,
+      "byRole": {
+        "lead": 33475
+      },
+      "peakPrompt": 4462,
+      "inferenceMs": 33476,
+      "toolMs": 6,
+      "firstEventMs": 2579,
+      "elapsedMs": 33485,
+      "cached": 10319
+    },
+    "availableTools": [
+      "mod_package",
+      "mod_archive",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "cb15f82b503669eb",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 33.5,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 26993,
+        "output": 729,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "mod_package": 1,
+      "mod_archive": 1,
+      "diagnostics": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "bridge-packages/bright.pak"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "wad-release",
+    "revision": "a5a11b9447f869b990080370dd111ea4a08ebe35f340051af74c3205bfed0d6e",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 43
+        },
+        {
+          "name": "mod_package",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 429
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 243
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 450
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 106
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. For legacy text use mod_text with the known encoding. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 6,
+      "errors": 0,
+      "input": 22409,
+      "output": 621,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 28187
+      },
+      "peakPrompt": 3903,
+      "inferenceMs": 28187,
+      "toolMs": 4,
+      "firstEventMs": 1862,
+      "elapsedMs": 28191,
+      "cached": 7260
+    },
+    "availableTools": [
+      "mod_package",
+      "mod_archive",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "8106d6c2697b2339",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 28.2,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 22409,
+        "output": 621,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "mod_package": 1,
+      "mod_archive": 1,
+      "diagnostics": 1,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "bridge-packages/hello.wad"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

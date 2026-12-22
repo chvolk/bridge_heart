@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "fabric-update",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 380
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 3,
+          "size": 39
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 385
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 4,
+          "size": 287
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 560
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 6,
+      "tools": 6,
+      "errors": 0,
+      "input": 18772,
+      "output": 435,
+      "requests": 6,
+      "missing": 0,
+      "byRole": {
+        "lead": 20544
+      },
+      "peakPrompt": 3530,
+      "inferenceMs": 20544,
+      "toolMs": 8,
+      "firstEventMs": 2560,
+      "elapsedMs": 20556,
+      "cached": 9691
+    },
+    "availableTools": [
+      "mod_check",
+      "mod_ini",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "9add0aad6439fed0",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 20.6,
+    "usage": {
+      "lead": {
+        "calls": 6,
+        "input": 18772,
+        "output": 435,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "multi_edit": 1,
+      "mod_check": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "fabric.mod.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "luanti-item",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Failed: Check required and optional dependencies in mod.conf"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "mod_ini",
+        "detail": "Error: mod_ini: data/file_path must match pattern \"\\.([iI][nN][iI]|[cC][fF][gG])$\""
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics."
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 32
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 32
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 3,
+          "size": 306
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 60
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 211
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 211
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 211
+        },
+        {
+          "name": "mod_ini",
+          "provider": "unknown",
+          "access": "unknown",
+          "status": "failed",
+          "ms": 1,
+          "size": 82
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 211
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 32
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 259
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 103
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 306
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1122
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 32
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 103
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 211
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 168
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 306
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 103
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1515
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 103
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1515
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 0,
+          "size": 103
+        }
+      ],
+      "kind": "diagnosis",
+      "team": false,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 27,
+      "tools": 27,
+      "errors": 8,
+      "input": 132291,
+      "output": 2742,
+      "requests": 27,
+      "missing": 0,
+      "byRole": {
+        "lead": 146849
+      },
+      "peakPrompt": 7758,
+      "inferenceMs": 146849,
+      "toolMs": 9,
+      "firstEventMs": 2221,
+      "elapsedMs": 146862,
+      "cached": 45761
+    },
+    "availableTools": [
+      "mod_check",
+      "mod_ini",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2b708b24ca319e41",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Run mod_check on the current mod.conf and lua list containing init.lua successfully before diagnostics.",
+    "seconds": 146.9,
+    "usage": {
+      "lead": {
+        "calls": 27,
+        "input": 132291,
+        "output": 2742,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 5,
+      "mod_check": 4,
+      "diagnostics": 6,
+      "file_read": 6,
+      "file_edit": 1,
+      "multi_edit": 1,
+      "git_diff": 3
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 16,
+    "failedCalls": 8,
+    "challenges": [],
+    "checks": 6,
+    "recoveryHints": 3,
+    "duplicateChars": 1465,
+    "compactions": 0,
+    "changed": [
+      "mod.conf",
+      "init.lua"
+    ],
+    "results": {
+      "examples": [
+        "Check required and optional dependencies in mod.conf"
+      ],
+      "challenge": [
+        "Check required and optional dependencies in mod.conf"
+      ],
+      "heldOut": [
+        "Check required and optional dependencies in mod.conf"
+      ],
+      "tools": [
+        "Missing verification mod_check"
+      ]
+    }
+  },
+  {
+    "id": "legacy-video",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 164
+        },
+        {
+          "name": "mod_ini",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 35
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 165
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 338
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 5,
+      "tools": 5,
+      "errors": 0,
+      "input": 14041,
+      "output": 285,
+      "requests": 5,
+      "missing": 0,
+      "byRole": {
+        "lead": 15371
+      },
+      "peakPrompt": 3027,
+      "inferenceMs": 15371,
+      "toolMs": 2,
+      "firstEventMs": 2417,
+      "elapsedMs": 15373,
+      "cached": 6015
+    },
+    "availableTools": [
+      "mod_check",
+      "mod_ini",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2d8344895949d843",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 15.4,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 14041,
+        "output": 285,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "mod_ini": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "display.ini"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "mod-order",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 50
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 52
+        },
+        {
+          "name": "mod_check",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 379
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 248
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 7,
+      "errors": 0,
+      "input": 19994,
+      "output": 396,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 17734
+      },
+      "peakPrompt": 3186,
+      "inferenceMs": 17734,
+      "toolMs": 1,
+      "firstEventMs": 2118,
+      "elapsedMs": 17737,
+      "cached": 11448
+    },
+    "availableTools": [
+      "mod_check",
+      "mod_ini",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "16c0e6e3364dd93c",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 17.8,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 19994,
+        "output": 396,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "mod_check": 1,
+      "file_write": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "order.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "pak-release",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 33
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 43
+        },
+        {
+          "name": "mod_package",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 523
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 297
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 544
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 214
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 8,
+      "tools": 7,
+      "errors": 0,
+      "input": 25388,
+      "output": 766,
+      "requests": 8,
+      "missing": 0,
+      "byRole": {
+        "lead": 30492
+      },
+      "peakPrompt": 4093,
+      "inferenceMs": 30492,
+      "toolMs": 4,
+      "firstEventMs": 1449,
+      "elapsedMs": 30498,
+      "cached": 9743
+    },
+    "availableTools": [
+      "mod_package",
+      "mod_archive",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "cb15f82b503669eb",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 30.5,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 25388,
+        "output": 766,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "mod_package": 1,
+      "mod_archive": 1,
+      "diagnostics": 1,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "bridge-packages/bright.pak"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "wad-release",
+    "revision": "5c99e8701b77b9448436bfffd4905c56eaa5aa0478fc7b2feb7226663feeacf7",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [],
+    "browserEvidence": [],
+    "route": {
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 43
+        },
+        {
+          "name": "mod_package",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 340
+        },
+        {
+          "name": "mod_archive",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 243
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 30
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 361
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 106
+        }
+      ],
+      "kind": "modding",
+      "team": false,
+      "reason": "Identify game, target version and loader. Work in a separate mod folder. Use mod_check for metadata and Lua and mod_archive for existing indexes. Use mod_ini after file_read for section-specific settings. Preserve unrelated settings, game files and saves. Package original files only when requested. Inspect the result with mod_archive. Do not rewrite a successful package. After validation run diagnostics and git_diff. Report exactly what was statically verified and what needs in-game testing.",
+      "limit": 40,
+      "turns": 7,
+      "tools": 6,
+      "errors": 0,
+      "input": 21334,
+      "output": 595,
+      "requests": 7,
+      "missing": 0,
+      "byRole": {
+        "lead": 27292
+      },
+      "peakPrompt": 3693,
+      "inferenceMs": 27292,
+      "toolMs": 1,
+      "firstEventMs": 1621,
+      "elapsedMs": 27295,
+      "cached": 6821
+    },
+    "availableTools": [
+      "mod_package",
+      "mod_archive",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 150000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "8106d6c2697b2339",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 27.3,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 21334,
+        "output": 595,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "mod_package": 1,
+      "mod_archive": 1,
+      "diagnostics": 1,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "challenges": [
+      {
+        "passed": true,
+        "elapsedMs": 0
+      }
+    ],
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "bridge-packages/hello.wad"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

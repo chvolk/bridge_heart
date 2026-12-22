@@ -1,0 +1,26 @@
+{
+  "revision": "209bcb7e6c6b2d7686149d87689b76fea97d8adc2424c836d72130ae2172b251",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 1,
+  "timeout": 150,
+  "selected": [
+    "fabric-update",
+    "luanti-item",
+    "legacy-video",
+    "mod-order",
+    "pak-release",
+    "wad-release"
+  ]
+}

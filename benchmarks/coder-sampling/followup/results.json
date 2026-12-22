@@ -1,0 +1,2257 @@
+[
+  {
+    "id": "journey-releases",
+    "revision": "c60b3c6fa8e2ed2579fca01749daa41c4086d37ce0b4c86af23745de5e2ac834",
+    "sampling": {
+      "profile": "baseline",
+      "seed": 101,
+      "layout": "stable",
+      "lead": 0.2,
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_write",
+        "detail": "Request rejected before editing. Use only these writable paths: service.py, app/client.js, app/Panel.jsx, app/view.css. Do not create extra files. Verify the allowed deliverables."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 71, in <module>\n  File \"/tmp/tmpo50ubc4k/service.py\", line 7, i\n\n[... 250 characters omitted bec"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", lin"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", line 265, in <module>\n  File \"/tmp/tmp32s5w7ej/service.py\", line 76, in rows\n    pages = (total + pag"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - Error: Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(compile(data.pop(\"runner\"),\"fixture.py\",\"exec\"))\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"fixture.py\", lin"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "requestLog": [
+        {
+          "role": "explorer",
+          "finish": "stop",
+          "ms": 4605,
+          "prompt": 839,
+          "completion": 177,
+          "cached": 3,
+          "settings": {
+            "temperature": 0,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          }
+        },
+        {
+          "role": "planner",
+          "finish": "stop",
+          "ms": 4770,
+          "prompt": 417,
+          "completion": 150,
+          "cached": 6,
+          "settings": {
+            "temperature": 0,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          }
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 31457,
+          "prompt": 2919,
+          "completion": 1206,
+          "cached": 5,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 3477,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 25607,
+          "prompt": 4011,
+          "completion": 921,
+          "cached": 1780,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 4431,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 64639,
+          "prompt": 5004,
+          "completion": 2240,
+          "cached": 3045,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 5013,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 17331,
+          "prompt": 7316,
+          "completion": 482,
+          "cached": 4027,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 7509,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 74681,
+          "prompt": 7966,
+          "completion": 2393,
+          "cached": 6328,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 8001,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 3825,
+          "prompt": 10391,
+          "completion": 23,
+          "cached": 6862,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 9757,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 96651,
+          "prompt": 10997,
+          "completion": 2778,
+          "cached": 9316,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 10980,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 117242,
+          "prompt": 13740,
+          "completion": 3165,
+          "cached": 9522,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 14326,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 9267,
+          "prompt": 16964,
+          "completion": 137,
+          "cached": 12359,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 17232,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 28896,
+          "prompt": 17183,
+          "completion": 745,
+          "cached": 15542,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 17214,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 5827,
+          "prompt": 17987,
+          "completion": 100,
+          "cached": 15720,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18019,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 55850,
+          "prompt": 19172,
+          "completion": 1270,
+          "cached": 16524,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18831,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 50269,
+          "prompt": 20501,
+          "completion": 1153,
+          "cached": 17709,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 20839,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 10980,
+          "prompt": 21713,
+          "completion": 181,
+          "cached": 19038,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 21774,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 53488,
+          "prompt": 23575,
+          "completion": 1172,
+          "cached": 20250,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 23070,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 50428,
+          "prompt": 17825,
+          "completion": 990,
+          "cached": 1732,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 17936,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8828,
+          "prompt": 18874,
+          "completion": 172,
+          "cached": 15810,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18918,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8839,
+          "prompt": 19309,
+          "completion": 166,
+          "cached": 16859,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 19274,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8685,
+          "prompt": 19438,
+          "completion": 160,
+          "cached": 17197,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 19436,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 4597,
+          "prompt": 19630,
+          "completion": 70,
+          "cached": 17422,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 19625,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 62062,
+          "prompt": 21119,
+          "completion": 1537,
+          "cached": 17614,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 20680,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 11951,
+          "prompt": 22715,
+          "completion": 206,
+          "cached": 19103,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 22701,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 50045,
+          "prompt": 22980,
+          "completion": 1158,
+          "cached": 20699,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 22999,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 52883,
+          "prompt": 17936,
+          "completion": 1013,
+          "cached": 1785,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 17229,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 6694,
+          "prompt": 19008,
+          "completion": 109,
+          "cached": 15955,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 19116,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 50698,
+          "prompt": 20622,
+          "completion": 1229,
+          "cached": 17027,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 20232,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 42808,
+          "prompt": 21910,
+          "completion": 1080,
+          "cached": 18641,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 22084,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 55914,
+          "prompt": 23049,
+          "completion": 1259,
+          "cached": 19929,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 23184,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 17817,
+          "prompt": 17816,
+          "completion": 82,
+          "cached": 1795,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 17877,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 11252,
+          "prompt": 19694,
+          "completion": 265,
+          "cached": 15816,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 19247,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 48726,
+          "prompt": 20018,
+          "completion": 1225,
+          "cached": 17694,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 20050,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 55613,
+          "prompt": 21302,
+          "completion": 1245,
+          "cached": 18018,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 21489,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 7397,
+          "prompt": 22606,
+          "completion": 91,
+          "cached": 19302,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 22784,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 20137,
+          "prompt": 18438,
+          "completion": 123,
+          "cached": 1786,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18004,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 58799,
+          "prompt": 18754,
+          "completion": 1350,
+          "cached": 14585,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18771,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 54314,
+          "prompt": 20163,
+          "completion": 1246,
+          "cached": 16758,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 20384,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 6977,
+          "prompt": 21468,
+          "completion": 93,
+          "cached": 18167,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 21650,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 9393,
+          "prompt": 23447,
+          "completion": 121,
+          "cached": 19472,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 22999,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 61915,
+          "prompt": 23761,
+          "completion": 1340,
+          "cached": 19573,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 23780,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 64937,
+          "prompt": 18571,
+          "completion": 1266,
+          "cached": 1786,
+          "settings": {
+            "temperature": 0.2,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          },
+          "estimatedPrompt": 18478,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        }
+      ],
+      "trimmed": 0,
+      "summarized": 5,
+      "duplicateChars": 11498,
+      "unchangedCalls": 2,
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 3,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 179
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2644,
+          "size": 660
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2646,
+          "size": 664
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 21,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 1,
+          "size": 16
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 164
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 4,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 3224
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5153
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 2,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2177,
+          "size": 438
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2177,
+          "size": 536
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 2,
+          "size": 213
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 4261
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 4523
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5541
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5759
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5759
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5839
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 5839
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        }
+      ],
+      "kind": "application",
+      "team": true,
+      "reason": "Build the smallest runnable journey first. Use browser_probe if available to inspect actual controls, errors and state before styling. Extend one tested behavior at a time.",
+      "limit": 40,
+      "turns": 40,
+      "tools": 42,
+      "errors": 4,
+      "input": 711148,
+      "output": 35889,
+      "requests": 42,
+      "missing": 0,
+      "byRole": {
+        "explorer": 4605,
+        "planner": 4770,
+        "lead": 1477719
+      },
+      "peakPrompt": 23761,
+      "inferenceMs": 1477719,
+      "toolMs": 4873,
+      "firstEventMs": 1714,
+      "elapsedMs": 1492608,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 522561
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3d1ae73c4f2bf5f5",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Reached maximum agent turns (40)",
+    "seconds": 1492.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 177,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 417,
+        "output": 150,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 40,
+        "input": 709892,
+        "output": 35562,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 21,
+      "diagnostics": 4,
+      "file_edit": 7,
+      "todo_write": 1,
+      "file_read": 9
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 12,
+    "readPaths": [
+      "service.py"
+    ],
+    "failedCalls": 6,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 0,
+    "duplicateChars": 11498,
+    "compactions": 5,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0] expected [\"a07\",\"web\",\"2025-03-05\",null] observed <missing>. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.",
+        "permissions, checkout, replay, rollback and delayed events $[8] expected 403 observed 500",
+        "GET first $[0] expected 200 observed 500"
+      ],
+      "challenge": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0] expected [\"a07\",\"web\",\"2023-03-05\",null] observed <missing>. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2023-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.",
+        "permissions, checkout, replay, rollback and delayed events $[8] expected 403 observed 500",
+        "GET first $[0] expected 200 observed 500"
+      ],
+      "heldOut": [
+        "service.py database rows after import/upgrade (code, source, day, units) $[0] expected [\"a07\",\"web\",\"2024-03-05\",null] observed <missing>. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2024-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.",
+        "permissions, checkout, replay, rollback and delayed events $[8] expected 403 observed 500",
+        "GET first $[0] expected 200 observed 500"
+      ]
+    }
+  },
+  {
+    "id": "journey-releases",
+    "revision": "c60b3c6fa8e2ed2579fca01749daa41c4086d37ce0b4c86af23745de5e2ac834",
+    "sampling": {
+      "profile": "qwen",
+      "seed": 101,
+      "layout": "stable",
+      "lead": 0.7,
+      "specialist": 0
+    },
+    "timedOut": false,
+    "failures": [
+      {
+        "name": "file_write",
+        "detail": "Request rejected before editing. Use only these writable paths: service.py, app/client.js, app/Panel.jsx, app/view.css. Do not create extra files. Verify the allowed deliverables."
+      },
+      {
+        "name": "diagnostics",
+        "detail": "service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits imported fields to code, source and day. Check the stored record before serialization.; GET first $"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: service.py database -> organization scope -> HTTP rows and export permissions - service.py database rows after import/upgrade (code, source, day, units) $[0][3] expected null observed 5. Reproduce with ingest(Record, [[{\"code\":\"a07\",\"source\":\"web\",\"day\":\"2025-03-05\",\"units\":5}]]). CONTRACT.md limits i"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js public exports: before=await load(\"\"), await watch(), after=await load(\"\"), filtered=await load(\"2025-01-04\"), 503 rejection. Paginated response mismatch $.before expected array of length 3 observed object with fields [items (array of length 2)]. Requests in order (page size 2): page 1 returned 2, POST wa"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js public exports: before=await load(\"\"), await watch(), after=await load(\"\"), filtered=await load(\"2025-01-04\"), 503 rejection. Paginated response mismatch $.before expected array of length 3 observed object with fields [items "
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_edit",
+        "detail": "Repeated repair failed. No edit attempted. Inspect the current implementation or run a focused probe before another edit. Use that evidence to test a different hypothesis."
+      },
+      {
+        "name": "file_write",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "app/client.js public exports: before=await load(\"\"), await watch(), after=await load(\"\"), filtered=await load(\"2025-01-04\"), 503 rejection. Paginated response mismatch $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: app/client.js GET pages -> POST -> refresh -> error handling - app/client.js public exports: before=await load(\"\"), await watch(), after=await load(\"\"), filtered=await load(\"2025-01-04\"), 503 rejection. Paginated response mismatch $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"un"
+      },
+      {
+        "name": "file_write",
+        "detail": "Error: No change"
+      },
+      {
+        "name": "file_write",
+        "detail": "Error: No change"
+      }
+    ],
+    "browserEvidence": [],
+    "route": {
+      "requestLog": [
+        {
+          "role": "explorer",
+          "finish": "stop",
+          "ms": 6770,
+          "prompt": 839,
+          "completion": 177,
+          "cached": 5,
+          "settings": {
+            "temperature": 0,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          }
+        },
+        {
+          "role": "planner",
+          "finish": "stop",
+          "ms": 5237,
+          "prompt": 417,
+          "completion": 150,
+          "cached": 6,
+          "settings": {
+            "temperature": 0,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          }
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 3880,
+          "prompt": 2919,
+          "completion": 56,
+          "cached": 5,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 3478,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 20968,
+          "prompt": 3527,
+          "completion": 564,
+          "cached": 1780,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 3587,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 22833,
+          "prompt": 3977,
+          "completion": 710,
+          "cached": 2388,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 4092,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 2819,
+          "prompt": 4859,
+          "completion": 40,
+          "cached": 3011,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 4977,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 5553,
+          "prompt": 5498,
+          "completion": 137,
+          "cached": 3773,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 5540,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8193,
+          "prompt": 5766,
+          "completion": 224,
+          "cached": 4452,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 5813,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 39918,
+          "prompt": 6062,
+          "completion": 1219,
+          "cached": 4649,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 6080,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 43682,
+          "prompt": 7353,
+          "completion": 1309,
+          "cached": 4934,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 7494,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 2961,
+          "prompt": 8734,
+          "completion": 36,
+          "cached": 6214,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 8450,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 20833,
+          "prompt": 9336,
+          "completion": 566,
+          "cached": 7584,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 9336,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 3360,
+          "prompt": 9872,
+          "completion": 42,
+          "cached": 7825,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 10030,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 7669,
+          "prompt": 10787,
+          "completion": 170,
+          "cached": 8450,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 10632,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 21029,
+          "prompt": 11263,
+          "completion": 429,
+          "cached": 9365,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 11278,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 23290,
+          "prompt": 11660,
+          "completion": 499,
+          "cached": 9715,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 11671,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8283,
+          "prompt": 12181,
+          "completion": 195,
+          "cached": 10205,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 12184,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 22937,
+          "prompt": 14496,
+          "completion": 574,
+          "cached": 10722,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 13907,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "planner",
+          "finish": "stop",
+          "ms": 5492,
+          "prompt": 2606,
+          "completion": 113,
+          "cached": 151,
+          "settings": {
+            "temperature": 0,
+            "top_k": 40,
+            "top_p": 0.9,
+            "min_p": 0.05,
+            "repeat_penalty": 1,
+            "seed": 101
+          }
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 21592,
+          "prompt": 15075,
+          "completion": 536,
+          "cached": 13048,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 15096,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 3612,
+          "prompt": 15669,
+          "completion": 47,
+          "cached": 13701,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 15747,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 24954,
+          "prompt": 15702,
+          "completion": 341,
+          "cached": 1844,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 15708,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 4022,
+          "prompt": 16072,
+          "completion": 55,
+          "cached": 14353,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 16098,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 16396,
+          "prompt": 16480,
+          "completion": 381,
+          "cached": 14712,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 16485,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 6125,
+          "prompt": 16849,
+          "completion": 102,
+          "cached": 14980,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 16857,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 8722,
+          "prompt": 17262,
+          "completion": 176,
+          "cached": 15440,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 17196,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        },
+        {
+          "role": "lead",
+          "finish": "tool_calls",
+          "ms": 14408,
+          "prompt": 17803,
+          "completion": 342,
+          "cached": 15864,
+          "settings": {
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8,
+            "min_p": 0,
+            "repeat_penalty": 1.05,
+            "seed": 101
+          },
+          "estimatedPrompt": 17691,
+          "outputLimit": 8192,
+          "prefixHash": "0ff0d8564ed11e40"
+        }
+      ],
+      "trimmed": 0,
+      "summarized": 0,
+      "duplicateChars": 2245,
+      "unchangedCalls": 3,
+      "audit": [
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 179
+        },
+        {
+          "name": "git_diff",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2775
+        },
+        {
+          "name": "todo_write",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 255
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 37
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 36
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1202,
+          "size": 418
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1202,
+          "size": 516
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 3021
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1172,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1347,
+          "size": 375
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2519,
+          "size": 456
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 37
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 6444
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 171
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 2295
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1223,
+          "size": 84
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1329,
+          "size": 384
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 2552,
+          "size": 465
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 932
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1028
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "failed",
+          "ms": 0,
+          "size": 16
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 24,
+      "tools": 29,
+      "errors": 10,
+      "input": 263064,
+      "output": 9190,
+      "requests": 27,
+      "missing": 0,
+      "byRole": {
+        "explorer": 6770,
+        "planner": 10729,
+        "lead": 358039
+      },
+      "peakPrompt": 17803,
+      "inferenceMs": 358042,
+      "toolMs": 6277,
+      "firstEventMs": 2445,
+      "elapsedMs": 381841,
+      "skills": [
+        "next",
+        "django",
+        "charts"
+      ],
+      "cached": 199176
+    },
+    "availableTools": [
+      "function_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 1800000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "3d1ae73c4f2bf5f5",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect C:\\bridge-bench\\app\\client.js",
+    "seconds": 381.9,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 839,
+        "output": 177,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 3023,
+        "output": 263,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 24,
+        "input": 259202,
+        "output": 8750,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 6,
+      "file_write": 8,
+      "git_diff": 1,
+      "todo_write": 1,
+      "diagnostics": 8,
+      "file_edit": 5
+    },
+    "milestones": [
+      "Milestone 1 failed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling",
+      "Milestone 1 passed - service.py database -> organization scope -> HTTP rows and export permissions",
+      "Milestone 2 failed - app/client.js GET pages -> POST -> refresh -> error handling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 9,
+    "readPaths": [
+      "CONTRACT.md",
+      "service.py",
+      "app/Panel.jsx",
+      "app/client.js"
+    ],
+    "failedCalls": 13,
+    "challenges": [],
+    "checks": 0,
+    "recoveryHints": 2,
+    "duplicateChars": 2245,
+    "compactions": 0,
+    "changed": [
+      "service.py",
+      "app/client.js",
+      "app/Panel.jsx",
+      "app/view.css"
+    ],
+    "results": {
+      "examples": [
+        "app/client.js public exports: before=await load(\"\"), await watch(), after=await load(\"\"), filtered=await load(\"2025-01-04\"), 503 rejection. Paginated response mismatch $.before[2] expected {\"day\":\"2025-01-03\",\"code\":\"A3\",\"source\":\"web\",\"units\":null} observed <missing>. Requests in order (page size 2): page 1 returned 2, POST watch, page 1 returned 2, filtered page 1 returned 1, 503"
+      ],
+      "challenge": [
+        "Browser step read filtered ISO rows on deep link\nTimeoutError: page.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\nVisible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2023-03-03\n- button \"Apply\"\n- button \"Reset\"\n- textbox \"Watch new tool...\"\n- button \"Watch tools\"\n- button \"Export\"\n- text: No results\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200]]"
+      ],
+      "heldOut": [
+        "Browser step read filtered ISO rows on deep link\nTimeoutError: page.waitForSelector: Timeout 4000ms exceeded.\nCall log:\n  - waiting for locator('tbody tr') to be visible\n\nVisible state: - heading \"Release Dashboard\" [level=1]\n- text: \"Since:\"\n- textbox \"Since:\": 2024-03-03\n- button \"Apply\"\n- button \"Reset\"\n- textbox \"Watch new tool...\"\n- button \"Watch tools\"\n- button \"Export\"\n- text: No results\n- alert\nAPI responses: [[\"GET\",\"/api/list\",200]]"
+      ]
+    }
+  }
+]

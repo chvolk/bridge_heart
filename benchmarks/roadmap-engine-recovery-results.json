@@ -1,0 +1,414 @@
+[
+  {
+    "id": "engine",
+    "revision": "762db60e2368b23886dfed068c766f37579f9f12c95f744d043f12fb9f13e371",
+    "sampling": {
+      "specialist": 0
+    },
+    "timedOut": true,
+    "failures": [
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\",\"Beacon (3 credits)\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\""
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Error: Required diagnostics command in project root: test"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\",\"Beacon (3 credits)\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\""
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\",\"Beacon (3 credits)\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\""
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\",\"Beacon (3 credits)\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator (2 credits)\"],[\"\""
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Error: Required diagnostics command in project root: test"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator\"],[\"\",\"Beacon\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator\"],[\"\",\"Beacon\"],["
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator\"],[\"\",\"Beacon\"],[\"\",\"End Turn\"],[\"\",\"Restart Game\"]],\"scripts\":[\"game.js\"]}"
+      },
+      {
+        "name": "diagnostics",
+        "detail": "Milestone failed: Render clickable #market buttons labeled Generator and Beacon before styling - Expected visible enabled Generator under #market button; Expected visible enabled Beacon under #market button; Actual market buttons: []; Observed DOM {\"container\":\"missing\",\"actualButtons\":[[\"\",\"Generator\"],[\"\",\"Beacon\"],["
+      },
+      {
+        "name": "browser_probe",
+        "detail": "{\"completed\":0,\"errors\":[\"TimeoutError: locator.click: Timeout 3000ms exceeded.\\nCall log:\\n\\u001b[2m  - waiting for locator('Generator').first()\\u001b[22m\\n\"],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buyGenerator\",\"parent\":\"\",\"label\":\"Generator\",\"disabled\":false},{\"id\":\"buyBeacon\",\"parent\":\"\",\"label\":\"Beacon\",\"disabled"
+      }
+    ],
+    "browserEvidence": [
+      "{\"completed\":0,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buyGenerator\",\"parent\":\"\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"buyBeacon\",\"parent\":\"\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 1 Credits: 3 Your Score: 0 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- heading \\\"Your Hand\\\" [level=2]\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":0,\"errors\":[],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buyGenerator\",\"parent\":\"\",\"label\":\"Generator (2 credits)\",\"disabled\":false},{\"id\":\"buyBeacon\",\"parent\":\"\",\"label\":\"Beacon (3 credits)\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 1 Credits: 3 Your Score: 0 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator (2 credits)\\\"\\n- button \\\"Beacon (3 credits)\\\"\\n- heading \\\"Your Hand\\\" [level=2]\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}",
+      "{\"completed\":0,\"errors\":[\"TimeoutError: locator.click: Timeout 3000ms exceeded.\\nCall log:\\n\\u001b[2m  - waiting for locator('Generator').first()\\u001b[22m\\n\"],\"scripts\":[\"game.js\"],\"buttons\":[{\"id\":\"buyGenerator\",\"parent\":\"\",\"label\":\"Generator\",\"disabled\":false},{\"id\":\"buyBeacon\",\"parent\":\"\",\"label\":\"Beacon\",\"disabled\":false},{\"id\":\"end\",\"parent\":\"\",\"label\":\"End Turn\",\"disabled\":false},{\"id\":\"restart\",\"parent\":\"\",\"label\":\"Restart Game\",\"disabled\":false}],\"tree\":\"- heading \\\"Engine Builder Duel\\\" [level=1]\\n- text: \\\"Round: 1 Credits: 3 Your Score: 0 Rival Score: 0\\\"\\n- heading \\\"Market\\\" [level=2]\\n- button \\\"Generator\\\"\\n- button \\\"Beacon\\\"\\n- heading \\\"Your Hand\\\" [level=2]\\n- button \\\"End Turn\\\"\\n- button \\\"Restart Game\\\"\"}"
+    ],
+    "route": {
+      "audit": [
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 3,
+          "size": 34
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 33
+        },
+        {
+          "name": "file_write",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 406,
+          "size": 305
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 407,
+          "size": 402
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 1,
+          "size": 1939
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 362,
+          "size": 652
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1,
+          "size": 57
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 324,
+          "size": 305
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 324,
+          "size": 402
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 316,
+          "size": 305
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 316,
+          "size": 402
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 457,
+          "size": 652
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 665,
+          "size": 305
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 665,
+          "size": 402
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 415
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 1,
+          "size": 57
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 34
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 308,
+          "size": 281
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 308,
+          "size": 378
+        },
+        {
+          "name": "file_read",
+          "provider": "native",
+          "access": "read",
+          "status": "ok",
+          "ms": 0,
+          "size": 1833
+        },
+        {
+          "name": "multi_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 1,
+          "size": 31
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 274,
+          "size": 281
+        },
+        {
+          "name": "diagnostics",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 275,
+          "size": 378
+        },
+        {
+          "name": "browser_probe",
+          "provider": "native",
+          "access": "read",
+          "status": "failed",
+          "ms": 3262,
+          "size": 737
+        },
+        {
+          "name": "file_edit",
+          "provider": "native",
+          "access": "write",
+          "status": "ok",
+          "ms": 0,
+          "size": 34
+        }
+      ],
+      "kind": "diagnosis",
+      "team": true,
+      "reason": "Repeated failure. Reproduce, compare competing causes with a discriminating observation, repair, and retest earlier behavior.",
+      "limit": 40,
+      "turns": 22,
+      "tools": 27,
+      "errors": 9,
+      "input": 178298,
+      "output": 7266,
+      "requests": 25,
+      "missing": 1,
+      "byRole": {
+        "explorer": 4878,
+        "planner": 12099,
+        "lead": 396556
+      },
+      "peakPrompt": 12828,
+      "inferenceMs": 396556,
+      "toolMs": 6387,
+      "firstEventMs": 1625,
+      "elapsedMs": 419948,
+      "cached": 21116
+    },
+    "availableTools": [
+      "browser_probe",
+      "file_read",
+      "batch_edit",
+      "file_edit",
+      "file_write",
+      "multi_edit",
+      "apply_patch",
+      "todo_write",
+      "calculate",
+      "diagnostics",
+      "git_diff"
+    ],
+    "mode": "auto",
+    "repeat": 1,
+    "timeout": 420000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "7080f9c3adea755d",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 420,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 275,
+        "output": 192,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4515,
+        "output": 296,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 22,
+        "input": 173508,
+        "output": 6778,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 14,
+      "file_read": 3,
+      "browser_probe": 3,
+      "file_edit": 3,
+      "multi_edit": 1
+    },
+    "milestones": [
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling",
+      "Milestone 1 failed - Render clickable #market buttons labeled Generator and Beacon before styling"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 13,
+    "failedCalls": 15,
+    "checks": 0,
+    "recoveryHints": 4,
+    "duplicateChars": 602,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [
+        "Error: Beacon scoring or game end"
+      ]
+    }
+  }
+]

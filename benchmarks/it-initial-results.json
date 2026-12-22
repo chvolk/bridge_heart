@@ -1,0 +1,561 @@
+[
+  {
+    "id": "printer",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "73f18af61b1c9021",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 24.8,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 13550,
+        "output": 647,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 4,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address",
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "73f18af61b1c9021",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 148,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 230,
+        "output": 117,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 311,
+        "output": 115,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 22,
+        "input": 79469,
+        "output": 2621,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 1065,
+        "output": 241,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 642,
+        "output": 90,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 8,
+      "file_edit": 5,
+      "diagnostics": 11,
+      "git_diff": 3
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address",
+      "Milestone 1 passed - Match the Reception inventory address",
+      "Milestone 1 failed - Match the Reception inventory address",
+      "Milestone 1 passed - Match the Reception inventory address",
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The offline Reception printer's host was not updated despite inventory having the correct host. The fix requires updating the host field in queue.json to match the inventory data for the Reception printer."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The offline Reception printer's host was not updated despite inventory having the correct host. The fix requires updating the host field in queue.json to match the inventory data."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "The offline Reception printer's host was not updated despite inventory having the correct host. The fix requires updating the host field in queue.json to match the inventory data."
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 18,
+    "failedCalls": 3,
+    "checks": 7,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "capacity",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "0a63b31bc684135a",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. file_write: Error: No change",
+    "seconds": 67.4,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 256,
+        "output": 87,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 306,
+        "output": 86,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 15,
+        "input": 41434,
+        "output": 1430,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 421,
+        "output": 109,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 239,
+        "output": 33,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "file_write": 3,
+      "diagnostics": 10,
+      "git_diff": 2
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The capacity.json output doesn't meet the requirements for sorting and filtering criteria. Drive E has 10% free space but is not included in the alerts array, and the sorting doesn't match the specified order."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 13,
+    "failedCalls": 2,
+    "checks": 6,
+    "recoveryHints": 0,
+    "duplicateChars": 749,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "capacity",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "0a63b31bc684135a",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect C:\\bridge-bench\\capacity.json",
+    "seconds": 130.2,
+    "usage": {
+      "lead": {
+        "calls": 23,
+        "input": 85264,
+        "output": 3127,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "todo_write": 3,
+      "file_write": 9,
+      "diagnostics": 8,
+      "git_diff": 1,
+      "multi_edit": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 15,
+    "failedCalls": 9,
+    "checks": 4,
+    "recoveryHints": 4,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [
+        "Check threshold and lowest drive"
+      ],
+      "challenge": [
+        "Incorrect tie order or selected drives"
+      ],
+      "heldOut": [
+        "Wrong percentage or extra field"
+      ]
+    }
+  },
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "83d6c58baab75064",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 67.1,
+    "usage": {
+      "lead": {
+        "calls": 11,
+        "input": 23762,
+        "output": 1099,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 4,
+      "multi_edit": 2,
+      "diagnostics": 3,
+      "git_diff": 1,
+      "todo_write": 3
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 1,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "83d6c58baab75064",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 100.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 297,
+        "output": 120,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 339,
+        "output": 125,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 25,
+        "input": 89721,
+        "output": 1802,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 1263,
+        "output": 485,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 690,
+        "output": 121,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 13,
+      "file_edit": 6,
+      "diagnostics": 12,
+      "git_diff": 2
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The system should select the lowest available port from the allowed range and update only the port fields in service.json and client.json. Currently, it's not properly checking for occupied ports or selecting the lowest available one."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The system should select the lowest available port from the allowed range and update only the port fields in service.json and client.json. Currently, it's not properly checking for occupied ports or selecting the lowest available one."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "The system should select the lowest available port from the allowed range and update only the port fields in service.json and client.json. Currently, it's not properly checking for occupied ports or selecting the lowest available one."
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 21,
+    "failedCalls": 0,
+    "checks": 7,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

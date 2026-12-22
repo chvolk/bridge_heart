@@ -1,0 +1,25 @@
+ID = bridge.pocket_yard
+Name = "Pocket Yard"
+Version = 1.0.0
+CompatibleGameVersions = ["0.30.5a"]
+ModifiesGameplay = true
+Author = "Bridge"
+Description = "A compact shipbuilding challenge. Design within an 80 by 80 grid. Use a new creative sandbox."
+
+Actions
+[
+    {
+        Action = Overrides
+        OverrideIn = "<ships/base_ship.rules>"
+        Overrides
+        {
+            MaxBorders
+            {
+                Left = -40
+                Right = 40
+                Top = -40
+                Bottom = 40
+            }
+        }
+    }
+]

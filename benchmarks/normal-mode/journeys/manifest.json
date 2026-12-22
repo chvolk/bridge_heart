@@ -1,0 +1,23 @@
+{
+  "image": "sha256:2346b216750dbafb48b4fb63b236ef342438de7ca6ccb94851622fd113d4eb52",
+  "revision": "058f94f2bb5325e085e954ddace56aa2d533b72c7c3e940f1f4857f885fb0342",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 3,
+  "timeout": 1800,
+  "selected": [
+    "journey-releases",
+    "journey-stock"
+  ]
+}

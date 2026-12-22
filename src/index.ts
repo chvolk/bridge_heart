@@ -1,429 +1,266 @@
-import * as readline from "readline";
+import { runInteractive } from "./interactive.js";
+import { projectMemory } from "./agent/memory.js";
+import { describe, readProviders, providerTools, type Provider } from "./tools/providers.js";
+import { allTools } from "./tools/index.js";
+import { SessionStore } from "./agent/store.js";
+import { stripVTControlCharacters } from "node:util";
 import chalk from "chalk";
-import { agentLoop } from "./agent/loop.js";
-import type { AssistantMessage, ChatMessage } from "./agent/types.js";
-import { LARGE_MODEL } from "./api/client.js";
+import { createSession } from "./agent/loop.js";
+import { detectServer, target } from "./api/client.js";
+import { runPrintMode } from "./print.js";
 
-const history: ChatMessage[] = [];
-const model = process.argv[2] || LARGE_MODEL;
+// ── Arguments ────────────────────────────────────────────────────────
+const USAGE = `Usage: bridge [model] [options]
 
-// ── Terminal helpers ──────────────────────────────────────────────────
-const write = (s: string) => process.stdout.write(s);
-const hideCursor = () => write("\x1b[?25l");
-const showCursor = () => write("\x1b[?25h");
+  -m, --model <name>    qwen3-coder (default), qwen3.6, turing, or a custom server model
+  --check-model         Check model identity and context without sending a prompt
+  -y, --yolo            Auto-approve commands, writes, network requests and MCP calls
+  -p, --print <prompt>  Run one prompt non-interactively and exit
+  /goal <objective>     In chat, keep working until verified
+  /goal --step "cmd" "label" --check "final" <objective>   Run ordered prerequisite checks
+  --single              Disable specialist passes for goals
+  --team                Force specialist passes for goals (default is adaptive)
+  --inspect-mod <path>  Offline manifest, Lua or archive inspection (repeat for multiple inputs)
+  --installed-mod <id=version>  Supply an installed dependency for --inspect-mod
+  --mcp <names>         Enable trusted providers from ~/.bridge/providers.json (comma-separated)
+  --mcp-check <names>   Start named trusted providers and check discovery, then disconnect
+  --mcp-policy          Narrow allowed tools using bridge.providers.json in this directory
+  --mcp-list            Inspect configured providers without starting them
+  --mcp-demo            Isolated Everything reference tools only (requires -p)
+  --memory              Include current user-confirmed project notes (off by default)
+  --memories            Inspect project notes including stale and expired entries
+  --remember <key> <text>  Add or replace a note for 30 days
+  --forget <key>        Delete a note
+  --sessions            List saved sessions for this directory
+  --resume <id>         Restore a saved conversation
+  --continue            Restore the latest conversation
+  --no-save             Disable session checkpoints for this run
+  -h, --help            Show this help
 
-// ── Layout ───────────────────────────────────────────────────────────
-//
-// Normal scrolling terminal. The bottom two visible lines are:
-//
-//   [spinner line]   ← only present when spinner is active
-//   ❯ user input     ← always the very last line
-//
-// Before writing output we erase those bottom lines, write the output,
-// then redraw them. This keeps the prompt right below the output and
-// allows typing at all times.
+Environment: BH_BASE_URL, BH_MODEL, BH_CONTEXT, BH_API_KEY, BH_AUTO_APPROVE=1
+             BH_KAREN_LOCK=1, BH_PARALLEL_REVIEWS=0
+             BH_TEMPERATURE, BH_SPECIALIST_TEMPERATURE, BH_CACHE_LAYOUT, BH_READ_ROOTS, BH_NETWORK_ORIGINS`;
 
-const PROMPT = "\x1b[38;5;75m❯\x1b[0m "; // fixed-color ❯
-
-let spinnerShown = false;
-
-// ── Readline ─────────────────────────────────────────────────────────
-const rl = readline.createInterface({
-  input: process.stdin,
-  output: process.stdout,
-  terminal: true,
-});
-
-// Suppress readline's own rendering — we draw the prompt ourselves.
-(rl as any).output = null;
-
-// Redraw prompt on every keypress so typed characters appear immediately.
-process.stdin.on("data", () => {
-  setImmediate(() => drawPrompt());
-});
-
-function drawPrompt(): void {
-  const line: string = (rl as any).line ?? "";
-  const cursor: number = (rl as any).cursor ?? 0;
-  write("\r\x1b[2K" + PROMPT + line);
-  const back = line.length - cursor;
-  if (back > 0) write(`\x1b[${back}D`);
-  showCursor();
-}
-
-// ── Bottom-line management ───────────────────────────────────────────
-//
-// eraseBottom / redrawBottom are called around every write to the output
-// area so that the spinner + prompt never get mixed into scrollback.
-
-function eraseBottom(): void {
-  hideCursor();
-  // We're on the prompt line. Clear it.
-  write("\r\x1b[2K");
-  if (spinnerShown) {
-    // Move up to spinner line, clear it, come back down.
-    write("\x1b[A\r\x1b[2K");
-    // Cursor is now on the (cleared) spinner line.
-    // Don't move down — the next write will start here, which is correct
-    // because we're about to write output that replaces this line.
-  }
-}
-
-function redrawBottom(): void {
-  // After output was written the cursor is at the end of output.
-  // Draw spinner (if active) then prompt, each on its own line.
-  if (spinnerShown) {
-    write("\n" + buildSpinnerText());
-  }
-  write("\n");
-  drawPrompt();
-}
-
-/** Write text into the output area (above spinner + prompt). */
-function outputWrite(s: string): void {
-  eraseBottom();
-  write(s);
-  redrawBottom();
-}
-
-/** Write a complete line into the output area. */
-function outputLine(s: string): void {
-  eraseBottom();
-  write(s + "\n");
-  redrawBottom();
-}
-
-// ── Spinner ──────────────────────────────────────────────────────────
-
-const THINK_FRAMES  = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"];
-const WORK_FRAMES   = ["·∙∙∙", "∙·∙∙", "∙∙·∙", "∙∙∙·", "∙∙·∙", "∙·∙∙"];
-const REASON_FRAMES = ["·  ", "·· ", "···", " ··", "  ·", "   "];
-const THINK_VERBS   = [
-  "Thinking", "Analyzing", "Processing", "Computing", "Formulating",
-  "Evaluating", "Synthesizing", "Deliberating", "Pondering", "Calculating",
-];
-
-type SpinnerMode = "thinking" | "working" | "reasoning";
-let spinnerInterval: ReturnType<typeof setInterval> | null = null;
-let spinnerFrame = 0;
-let spinnerLabel = "";
-let spinnerMode: SpinnerMode = "thinking";
-
-const pickVerb = () => THINK_VERBS[Math.floor(Math.random() * THINK_VERBS.length)];
-
-function buildSpinnerText(): string {
-  if (spinnerMode === "thinking") {
-    return chalk.cyan(`  ${THINK_FRAMES[spinnerFrame % THINK_FRAMES.length]} `) +
-           chalk.gray(spinnerLabel);
-  } else if (spinnerMode === "working") {
-    return chalk.yellow(`  ${WORK_FRAMES[spinnerFrame % WORK_FRAMES.length]} `) +
-           chalk.yellow(spinnerLabel);
-  } else {
-    return chalk.dim(`  ${REASON_FRAMES[spinnerFrame % REASON_FRAMES.length]} `) +
-           chalk.dim(spinnerLabel);
-  }
-}
-
-/** Animate the spinner in-place without touching the output area. */
-function tickSpinner(): void {
-  spinnerFrame++;
-  hideCursor();
-  // Save cursor (on prompt line), go up to spinner line, redraw it, restore.
-  write("\x1b7");
-  write("\x1b[A\r\x1b[2K" + buildSpinnerText());
-  write("\x1b8");
-  showCursor();
-}
-
-function startSpinner(mode: SpinnerMode, label: string): void {
-  if (spinnerInterval) { clearInterval(spinnerInterval); spinnerInterval = null; }
-  spinnerMode = mode; spinnerLabel = label; spinnerFrame = 0;
-
-  if (!spinnerShown) {
-    spinnerShown = true;
-    hideCursor();
-    // Insert spinner line between output and prompt:
-    // clear prompt, write spinner + newline, redraw prompt.
-    write("\r\x1b[2K");
-    write(buildSpinnerText() + "\n");
-    drawPrompt();
-  } else {
-    // Already showing — just update the spinner line in place.
-    hideCursor();
-    write("\x1b7");
-    write("\x1b[A\r\x1b[2K" + buildSpinnerText());
-    write("\x1b8");
-  }
-
-  spinnerInterval = setInterval(tickSpinner, 120);
-}
-
-function stopSpinner(): void {
-  if (spinnerInterval) { clearInterval(spinnerInterval); spinnerInterval = null; }
-  if (!spinnerShown) return;
-  spinnerShown = false;
-
-  hideCursor();
-  // Remove the spinner line: go up from prompt, clear, delete line,
-  // then redraw prompt (which shifted up by one).
-  write("\x1b[A\r\x1b[2K\x1b[M");
-  drawPrompt();
-}
-
-// ── State ────────────────────────────────────────────────────────────
-let isProcessing = false;
-let currentAbort: AbortController | null = null;
-let pendingInput: string | null = null;
-let streamingActive = false;
-let streamCol = 0;            // 0-based column tracker for output cursor
-let streamPromptDrawn = false; // is there a temp prompt line below output?
-let streamStarted = false;
-
-// ── Streaming helpers ────────────────────────────────────────────────
-//
-// During streaming we keep the prompt visible below the output.
-// We track the output column so we can erase the temp prompt and
-// return to the exact output position without DEC save/restore
-// (which breaks when the terminal scrolls).
-//
-// After each chunk:
-//   1. Write the chunk, tracking the column
-//   2. \n + drawPrompt() to show the prompt below
-// Before the next chunk:
-//   1. \x1b[A (up to output line) + \x1b[{col}G (to saved col)
-//   2. \x1b[J (clear from cursor to end of display — wipes temp prompt)
-//   3. Continue writing
-
-function streamStart(): void {
-  streamingActive = true;
-  streamCol = 0;
-  streamPromptDrawn = false;
-  streamStarted = false;
-}
-
-function streamEnd(): void {
-  if (!streamingActive) return;
-  streamingActive = false;
-  streamStarted = false;
-  streamPromptDrawn = false;
-  // Prompt is already drawn from the last streamWrite call.
-}
-
-/** Write a chunk during streaming, keeping the prompt visible below. */
-function streamWrite(s: string): void {
-  const cols = process.stdout.columns || 80;
-  hideCursor();
-
-  if (streamPromptDrawn) {
-    // Erase the temp prompt and return to the output position.
-    write("\x1b[A");                               // up from prompt to output line
-    const col = (streamCol % cols) + 1;            // 1-based column
-    write(`\x1b[${col}G`);                         // move to output column
-    write("\x1b[J");                                // clear from here to end of display
-    streamPromptDrawn = false;
-  } else if (!streamStarted) {
-    // First chunk — cursor is on the prompt line. Replace it with output.
-    write("\r\x1b[2K");
-    streamStarted = true;
-  }
-
-  // Write the output chunk and track column position.
-  write(s);
-  for (const ch of s) {
-    if (ch === "\n") {
-      streamCol = 0;
-    } else {
-      streamCol++;
-      if (streamCol >= cols) streamCol = 0; // terminal wraps
+let modelArg = process.env.BH_MODEL || process.env.BH_LARGE_MODEL || "";
+let autoApprove = process.env.BH_AUTO_APPROVE === "1";
+let resume: string | undefined;
+let team: boolean | undefined;
+let persist = true;
+let mcpDemo = false;
+const providers: Record<string, Provider> = Object.create(null);
+let providerNames: string[] = [];
+let checkMcp = false;
+let listMcp = false;
+let projectPolicy = false;
+let memoryEnabled = false;
+let memoryAction: string[] | undefined;
+const modPaths: string[] = [],
+  modVersions: string[] = [];
+let listSessions = false;
+let checkModel = false;
+let printPrompt: string | null = null;
+{
+  const argv = process.argv.slice(2);
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i]!;
+    if (a === "-y" || a === "--yolo") autoApprove = true;
+    else if (a === "-p" || a === "--print") printPrompt = argv[++i] ?? "";
+    else if (a === "--check-model") checkModel = true;
+    else if (a === "-m" || a === "--model") {
+      if (!argv[i + 1] || argv[i + 1].startsWith("-")) {
+        console.error("Missing argument for " + a);
+        process.exit(2);
+      }
+      modelArg = argv[++i];
+    }
+    else if (a === "--team" || a === "--single") team = a === "--team";
+    else if (a === "--inspect-mod" || a === "--installed-mod") {
+      if (!argv[i + 1] || argv[i + 1].startsWith("--")) {
+        console.error("Missing argument for " + a);
+        process.exit(2);
+      }
+      (a === "--inspect-mod" ? modPaths : modVersions).push(argv[++i]);
+    } else if (a === "--mcp-policy") projectPolicy = true;
+    else if (a === "--mcp-list") listMcp = true;
+    else if (a === "--mcp" || a === "--mcp-check") {
+      if (a === "--mcp-check") checkMcp = true;
+      if (!argv[i + 1]) throw Error("--mcp requires names");
+      providerNames.push(...argv[++i].split(","));
+    } else if (a === "--mcp-demo") mcpDemo = true;
+    else if (a === "--memory" || a === "--no-memory") memoryEnabled = a === "--memory";
+    else if (a === "--memories") memoryAction = [a];
+    else if (a === "--remember") memoryAction = [a, argv[++i] ?? "", argv[++i] ?? ""];
+    else if (a === "--forget") memoryAction = [a, argv[++i] ?? ""];
+    else if (a === "--sessions") listSessions = true;
+    else if (a === "--no-save") persist = false;
+    else if (a === "--continue") resume = "";
+    else if (a === "--resume") {
+      resume = argv[++i];
+      if (!resume) {
+        console.error("--resume requires a session ID");
+        process.exit(2);
+      }
+    } else if (a === "-h" || a === "--help") {
+      console.log(USAGE);
+      process.exit(0);
+    } else if (!a.startsWith("-")) modelArg = a;
+    else {
+      console.error("Unknown option " + a + ". Run bridge --help.");
+      process.exit(2);
     }
   }
-
-  // Draw a temporary prompt below the output.
-  write("\n");
-  drawPrompt();
-  streamPromptDrawn = true;
 }
 
-// ── Logo ─────────────────────────────────────────────────────────────
-const C = chalk.cyan, W = chalk.bold.white, G = chalk.gray;
-const logo = [
-  "",
-  C("              .o."),
-  C("             / | \\"),
-  C("            /  |  \\"),
-  C("           /") + W("  / \\") + C("  \\"),
-  C("          /") + W("  / * \\") + C("  \\"),
-  C("         /") + W("  /     \\") + C("  \\"),
-  C("        /") + W("  /_     _\\") + C("  \\"),
-  C("       /") + W("     |   |") + C("     \\"),
-  C("      /") + W("      |   |") + C("      \\"),
-  C("     /") + W("       |   |") + C("       \\"),
-  C("    /________") + W("|   |") + C("________\\"),
-  G("    \\_____________________/"),
-  "",
-  chalk.bold.cyan("        Bridge Computer"),
-  chalk.gray(`  Model: ${model}`),
-  "",
-  chalk.gray("  Type your message and press Enter. Ctrl+C to quit."),
-].join("\n");
-
-// ── Boot ─────────────────────────────────────────────────────────────
-process.stdout.write("\x1b]0;Bridge Computer\x07");
-console.log(logo);
-write("\n");
-drawPrompt();
-
-process.on("exit", () => write("\x1b[?25h\n"));
-
-// ── Input ────────────────────────────────────────────────────────────
-rl.on("line", (rawInput: string) => {
-  // readline already printed a newline. If spinner was showing, we now
-  // have: output / spinner / (old prompt — now blank) / cursor.
-  // Clean up: go back and remove the spinner line if present.
-  if (spinnerShown) {
-    if (spinnerInterval) { clearInterval(spinnerInterval); spinnerInterval = null; }
-    spinnerShown = false;
-    // Cursor is one line below old prompt (readline's \n).
-    // Go up 2 (past blank prompt line, to spinner), clear + delete it.
-    write("\x1b[2A\x1b[2K\x1b[M");
-    // Now on old prompt line (shifted up). Go down 1 to where \n left us.
-    write("\x1b[B");
+// ── Connect ──────────────────────────────────────────────────────────
+async function connect() {
+  try {
+    return await detectServer(modelArg || undefined);
+  } catch (err) {
+    console.error(chalk.red(stripVTControlCharacters(err instanceof Error ? err.message : String(err))));
+    process.exit(1);
   }
-
-  const input = rawInput.trim();
-
-  if (!input) {
-    drawPrompt();
-    return;
+}
+if (checkModel) {
+  const server = await connect();
+  console.log(JSON.stringify({ ...server, baseURL: target(server.model).baseURL }, null, 2));
+  process.exit(0);
+}
+if (modPaths.length || modVersions.length) {
+  try {
+    if (
+      printPrompt !== null ||
+      resume !== undefined ||
+      providerNames.length ||
+      listMcp ||
+      mcpDemo ||
+      memoryAction ||
+      listSessions
+    )
+      throw Error("Use --inspect-mod as a standalone command");
+    const { inspectMods } = await import("./modInspect.js");
+    const { result, failed } = await inspectMods(modPaths, modVersions);
+    console.log(JSON.stringify(result, null, 2));
+    process.exitCode = failed ? 1 : 0;
+  } catch (e) {
+    console.error("Cannot inspect mods: " + stripVTControlCharacters(String(e)));
+    process.exitCode = 2;
   }
-
-  if (input.toLowerCase() === "exit" || input.toLowerCase() === "quit") {
-    console.log(chalk.gray("\nGoodbye.\n"));
+  // Allow redirected JSON output to drain before exiting.
+  await new Promise<void>((resolve) => process.stdout.write("", () => resolve()));
+  process.exit(process.exitCode);
+}
+if (
+  mcpDemo &&
+  (printPrompt === null || resume !== undefined || listSessions || /^\/goal\b/i.test(printPrompt.trim()))
+) {
+  console.error("Use --mcp-demo with a standalone -p prompt. Sessions and goals are disabled in the demo.");
+  process.exit(2);
+}
+if (projectPolicy && !listMcp && !providerNames.length)
+  throw Error("--mcp-policy requires --mcp-list or --mcp");
+if (listMcp || providerNames.length) {
+  if (mcpDemo) throw Error("Demo cannot load external providers");
+  const catalog = await readProviders(projectPolicy);
+  if (listMcp) {
+    for (const [name, p] of Object.entries(catalog)) console.log(describe(name, p));
     process.exit(0);
   }
-
-  if (isProcessing) {
-    // Queue the input for after the current turn finishes.
-    // Don't abort — let the bot finish its response.
-    pendingInput = input;
-    drawPrompt();
-  } else {
-    void handleInput(input);
-  }
-});
-
-// ── Agent loop ───────────────────────────────────────────────────────
-async function handleInput(userMessage: string): Promise<void> {
-  isProcessing = true;
-  currentAbort = new AbortController();
-  const { signal } = currentAbort;
-
-  let receivedFirstToken = false;
-  let partialAssistantText = "";
-  let completedMessage: AssistantMessage | null = null;
-
-  startSpinner("thinking", pickVerb() + "...");
-
-  try {
-    for await (const event of agentLoop(userMessage, history, model, signal)) {
-      switch (event.type) {
-        case "thinking_start":
-          streamEnd();
-          startSpinner("reasoning", "Reasoning...");
-          break;
-
-        case "thinking_end":
-          startSpinner("thinking", pickVerb() + "...");
-          break;
-
-        case "tool_building":
-          streamEnd();
-          if (!spinnerInterval) {
-            startSpinner("thinking", pickVerb() + "...");
-          }
-          break;
-
-        case "text_delta":
-          if (!receivedFirstToken) {
-            receivedFirstToken = true;
-            stopSpinner();
-            streamStart();
-          }
-          partialAssistantText += event.content;
-          streamWrite(event.content);
-          break;
-
-        case "tool_start":
-          streamEnd();
-          stopSpinner();
-          receivedFirstToken = true;
-          outputLine(
-            chalk.yellow(`  ▶ ${event.name}`) +
-            chalk.gray(`(${truncateArgs(event.args, 80)})`),
-          );
-          startSpinner("working", `${event.name}...`);
-          break;
-
-        case "tool_result":
-          stopSpinner();
-          outputLine(
-            event.isError
-              ? chalk.red("  ✗ Error: ") + chalk.gray(truncateOutput(event.content, 200))
-              : chalk.green("  ✓ ") + chalk.gray(truncateOutput(event.content, 200)),
-          );
-          startSpinner("thinking", pickVerb() + "...");
-          receivedFirstToken = false;
-          break;
-
-        case "turn_complete":
-          streamEnd();
-          stopSpinner();
-          completedMessage = event.message;
-          break;
-
-        case "error":
-          streamEnd();
-          stopSpinner();
-          if (!signal.aborted) {
-            write(chalk.red(`\nError: ${event.message}\n`));
-          }
-          break;
-      }
-    }
-  } catch (err: unknown) {
-    streamEnd();
-    stopSpinner();
-    if (!signal.aborted) {
-      write(chalk.red(`\nFatal: ${err instanceof Error ? err.message : String(err)}\n`));
-    }
-  }
-
-  streamEnd();
-  stopSpinner();
-
-  if (completedMessage) {
-    history.push({ role: "user", content: userMessage });
-    if (completedMessage.content) history.push(completedMessage);
-  }
-
-  isProcessing = false;
-  currentAbort = null;
-
-  // If the user typed something while the bot was responding, send it now.
-  if (pendingInput) {
-    const next = pendingInput;
-    pendingInput = null;
-    void handleInput(next);
-  } else {
-    // Prompt is already visible (from streamEnd or stopSpinner).
-    // Just redraw it in place to pick up any text the user typed.
-    drawPrompt();
+  for (const name of providerNames) {
+    if (!Object.hasOwn(catalog, name)) throw Error("Unknown provider " + name);
+    providers[name] = catalog[name];
+    console.error("Enabled " + describe(name, providers[name]));
   }
 }
+if (checkMcp) {
+  const group = providerTools(providers);
+  const isolated = createSession("offline", 8192, "discovery");
+  try {
+    for (const t of group.tools.filter((t) => t.name.endsWith("_search"))) {
+      const { disk } = await import("./tools/files.js");
+      const response = await t.call(
+        {},
+        { session: isolated, workspace: disk, signal: AbortSignal.timeout(20000) },
+      );
+      console.log(t.name, response.content);
+    }
+  } finally {
+    await group.close();
+  }
+  process.exit(0);
+}
+if (memoryAction) {
+  const memory = await projectMemory(process.cwd());
+  const [op, key, text] = memoryAction;
+  if (op !== "--memories" && (!key || (op === "--remember" && !text))) {
+    console.error("Expected " + op + " <key>" + (op === "--remember" ? " <text>" : ""));
+    process.exit(2);
+  }
+  if (op === "--memories") console.log(JSON.stringify(await memory.list(), null, 2));
+  else if (op === "--forget") await memory.forget(key);
+  else await memory.remember(key, text);
+  process.exit(0);
+}
+const store = new SessionStore(process.cwd());
+if (listSessions) {
+  for (const row of await store.list()) console.log(row.id, row.date.toISOString());
+  process.exit(0);
+}
+const checkpoint = persist ? store.save.bind(store) : undefined;
+const server = await connect();
+if (mcpDemo && printPrompt !== null) {
+  const prompt = printPrompt;
+  try {
+    const { withEverything, demoPrompt } = await import("./tools/mcpDemo.js");
+    const code = await withEverything(async (tools, count) => {
+      console.error("Everything MCP: " + tools.length + " enabled of " + count + " discovered");
+      const isolated = createSession(server.model, server.contextWindow, demoPrompt);
+      return runPrintMode(prompt, isolated, false, undefined, false, tools);
+    });
+    process.exit(code);
+  } catch (err) {
+    console.error("MCP demo failed:", err instanceof Error ? err.message : String(err));
+    process.exit(1);
+  }
+}
+const session = createSession(server.model, server.contextWindow);
+if (resume !== undefined) {
+  await store.restore(session, resume || undefined).catch((err: Error) => {
+    console.error("Cannot restore session: " + err.message);
+    process.exit(1);
+  });
+  console.error(
+    "Restored " +
+      session.id +
+      (session.active
+        ? session.goal
+          ? " (unfinished, type /goal resume)"
+          : " (unfinished, type continue to resume)"
+        : ""),
+  );
+}
 
-// ── Helpers ──────────────────────────────────────────────────────────
-const truncateArgs   = (s: string, n: number) => s.length <= n ? s : s.slice(0, n) + "...";
-const truncateOutput = (s: string, n: number) => {
-  const l = (s.split("\n")[0] ?? s);
-  return l.length <= n ? l : l.slice(0, n) + "...";
-};
+const basePrompt = session.systemPrompt;
+async function refreshMemory() {
+  if (memoryEnabled) session.systemPrompt = basePrompt + (await (await projectMemory(session.root)).prompt());
+}
+
+if (printPrompt !== null) {
+  const external = providerTools(providers);
+  await refreshMemory();
+  const code = await runPrintMode(printPrompt, session, autoApprove, checkpoint, team, [
+    ...allTools,
+    ...external.tools,
+  ]).finally(() => external.close());
+  process.exit(code);
+}
+
+runInteractive(session, {
+  tools: allTools,
+  checkpoint,
+  team,
+  autoApprove,
+  providers,
+  refreshMemory,
+  memoryEnabled,
+  reset: () => createSession(server.model, server.contextWindow),
+});

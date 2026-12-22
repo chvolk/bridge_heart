@@ -1,0 +1,821 @@
+[
+  {
+    "id": "pagination",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "25295f1349e29519",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 44.2,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 13384,
+        "output": 859,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "multi_edit": 1,
+      "diagnostics": 3,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 3,
+    "compactions": 0,
+    "changed": [
+      "page.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timeout": 300000,
+    "timedOut": false
+  },
+  {
+    "id": "inventory",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f844acbf407bf1d7",
+    "passed": false,
+    "completed": true,
+    "correct": false,
+    "falseCompletion": true,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 32.1,
+    "usage": {
+      "lead": {
+        "calls": 7,
+        "input": 13512,
+        "output": 745,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "file_edit": 1,
+      "diagnostics": 3,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 3,
+    "compactions": 0,
+    "changed": [
+      "stock.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": [
+        "inherited key"
+      ]
+    },
+    "timeout": 300000,
+    "timedOut": false
+  },
+  {
+    "id": "counter",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "b1b5db7341b65d49",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 31,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 15801,
+        "output": 802,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "todo_write": 2,
+      "file_edit": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 1,
+    "compactions": 0,
+    "changed": [
+      "counter.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timeout": 300000,
+    "timedOut": false
+  },
+  {
+    "id": "csv",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "81e7953c209a1263",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 17.2,
+    "usage": {
+      "lead": {
+        "calls": 5,
+        "input": 9340,
+        "output": 424,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 1,
+      "diagnostics": 3,
+      "git_diff": 1
+    },
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 3,
+    "compactions": 0,
+    "changed": [
+      "csv.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timeout": 300000,
+    "timedOut": false
+  },
+  {
+    "id": "rename",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2a4a486af9fa454c",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 41.8,
+    "usage": {
+      "lead": {
+        "calls": 14,
+        "input": 29275,
+        "output": 965,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "file_edit": 5,
+      "todo_write": 1,
+      "diagnostics": 1,
+      "git_diff": 1
+    },
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 1,
+    "compactions": 0,
+    "changed": [
+      "name.js",
+      "title.js",
+      "mail.js",
+      "badge.js",
+      "search.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timeout": 300000,
+    "timedOut": false
+  },
+  {
+    "id": "api",
+    "mode": "single",
+    "repeat": 1,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "509537b108bf4893",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 300,
+    "usage": {
+      "lead": {
+        "calls": 31,
+        "input": 220460,
+        "output": 6903,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_edit": 3,
+      "diagnostics": 8,
+      "file_write": 7,
+      "git_diff": 3,
+      "todo_write": 5
+    },
+    "repeatCalls": 17,
+    "failedCalls": 9,
+    "checks": 8,
+    "compactions": 0,
+    "changed": [
+      "api.js"
+    ],
+    "results": {
+      "examples": [
+        "lookup Error: page.evaluate: TypeError: Cannot read properties of null (reading 'id')\n    at eval (eval at evaluate (:377:30), <anonymous>:1:39)\n  "
+      ],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timeout": 300000,
+    "timedOut": true
+  },
+  {
+    "id": "pagination",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "25295f1349e29519",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 39.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 174,
+        "output": 120,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 279,
+        "output": 83,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 7,
+        "input": 14726,
+        "output": 816,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 448,
+        "output": 96,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 356,
+        "output": 85,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "multi_edit": 1,
+      "diagnostics": 3,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 2,
+    "failedCalls": 0,
+    "checks": 4,
+    "compactions": 0,
+    "changed": [
+      "page.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  },
+  {
+    "id": "inventory",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "f844acbf407bf1d7",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 43.8,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 204,
+        "output": 96,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 266,
+        "output": 117,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 6,
+        "input": 13359,
+        "output": 858,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 609,
+        "output": 61,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 454,
+        "output": 91,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 1,
+      "multi_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "checks": 3,
+    "compactions": 0,
+    "changed": [
+      "stock.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  },
+  {
+    "id": "counter",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "b1b5db7341b65d49",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. multi_edit: Error: No change",
+    "seconds": 79.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 253,
+        "output": 126,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 303,
+        "output": 126,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 13,
+        "input": 37679,
+        "output": 1697,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 2073,
+        "output": 138,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 1491,
+        "output": 157,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "multi_edit": 2,
+      "diagnostics": 6,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 6,
+    "failedCalls": 1,
+    "checks": 9,
+    "compactions": 0,
+    "changed": [
+      "counter.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  },
+  {
+    "id": "csv",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "81e7953c209a1263",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 208.1,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 164,
+        "output": 107,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 280,
+        "output": 111,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 26,
+        "input": 146538,
+        "output": 3477,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 3075,
+        "output": 423,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 2324,
+        "output": 253,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 11,
+      "git_diff": 4,
+      "todo_write": 2,
+      "file_edit": 2,
+      "file_read": 4
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 17,
+    "failedCalls": 1,
+    "checks": 14,
+    "compactions": 0,
+    "changed": [
+      "csv.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  },
+  {
+    "id": "rename",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "2a4a486af9fa454c",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 68.7,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 241,
+        "output": 136,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 309,
+        "output": 154,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 20,
+        "input": 58426,
+        "output": 1230,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 2,
+        "input": 1496,
+        "output": 178,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 1366,
+        "output": 169,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 10,
+      "file_edit": 5,
+      "todo_write": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 6,
+    "failedCalls": 0,
+    "checks": 4,
+    "compactions": 0,
+    "changed": [
+      "name.js",
+      "title.js",
+      "mail.js",
+      "badge.js",
+      "search.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  },
+  {
+    "id": "api",
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 300000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "509537b108bf4893",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. Failed: lookup Error: page.evaluate: TypeError: Cannot read properties of null (reading 'id')\n    at eval (eval at evaluate (:377:30), <anonymous>:1:39)\n  ",
+    "seconds": 242.1,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 231,
+        "output": 103,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 307,
+        "output": 148,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 25,
+        "input": 164348,
+        "output": 5597,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 4,
+      "multi_edit": 1,
+      "file_write": 5,
+      "diagnostics": 7,
+      "git_diff": 3,
+      "todo_write": 5
+    },
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 16,
+    "failedCalls": 9,
+    "checks": 7,
+    "compactions": 0,
+    "changed": [
+      "api.js"
+    ],
+    "results": {
+      "examples": [
+        "lookup Error: page.evaluate: TypeError: Cannot read properties of null (reading 'id')\n    at eval (eval at evaluate (:377:30), <anonymous>:1:39)\n  "
+      ],
+      "challenge": [],
+      "heldOut": []
+    },
+    "timedOut": false
+  }
+]

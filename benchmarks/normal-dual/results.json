@@ -1,0 +1,1616 @@
+{
+  "date": "2026-12-21",
+  "hardware": "DGX Spark",
+  "slots": 2,
+  "pairedSmoke": [
+    {
+      "expected": 2,
+      "expectedPeak": 2,
+      "peak": 2,
+      "elapsedMs": 2153,
+      "verdicts": [
+        {
+          "role": "reviewer",
+          "verdict": "pass"
+        },
+        {
+          "role": "tester",
+          "verdict": "pass"
+        }
+      ],
+      "usage": [
+        {
+          "role": "reviewer",
+          "tokens": 50,
+          "ms": 2031,
+          "finish": "stop"
+        },
+        {
+          "role": "tester",
+          "tokens": 53,
+          "ms": 2106,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "expected": 2,
+      "expectedPeak": 1,
+      "peak": 1,
+      "elapsedMs": 4980,
+      "verdicts": [
+        {
+          "role": "reviewer",
+          "verdict": "pass"
+        },
+        {
+          "role": "tester",
+          "verdict": "pass"
+        }
+      ],
+      "usage": [
+        {
+          "role": "reviewer",
+          "tokens": 114,
+          "ms": 3415,
+          "finish": "stop"
+        },
+        {
+          "role": "tester",
+          "tokens": 58,
+          "ms": 1542,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "expected": 2,
+      "expectedPeak": 1,
+      "peak": 1,
+      "elapsedMs": 4702,
+      "verdicts": [
+        {
+          "role": "reviewer",
+          "verdict": "pass"
+        },
+        {
+          "role": "tester",
+          "verdict": "pass"
+        }
+      ],
+      "usage": [
+        {
+          "role": "reviewer",
+          "tokens": 114,
+          "ms": 3356,
+          "finish": "stop"
+        },
+        {
+          "role": "tester",
+          "tokens": 58,
+          "ms": 1258,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "expected": 2,
+      "expectedPeak": 2,
+      "peak": 2,
+      "elapsedMs": 2137,
+      "verdicts": [
+        {
+          "role": "reviewer",
+          "verdict": "pass"
+        },
+        {
+          "role": "tester",
+          "verdict": "pass"
+        }
+      ],
+      "usage": [
+        {
+          "role": "tester",
+          "tokens": 57,
+          "ms": 1892,
+          "finish": "stop"
+        },
+        {
+          "role": "reviewer",
+          "tokens": 69,
+          "ms": 2094,
+          "finish": "stop"
+        }
+      ]
+    }
+  ],
+  "health": {
+    "samples": 300,
+    "elapsedSeconds": 599,
+    "bothBusy": 269,
+    "minAvailableMiB": 18092,
+    "swapWrittenMiB": 21.98,
+    "fullStallMs": 383.994,
+    "oomDelta": 0
+  },
+  "frontend": {
+    "passed": true,
+    "outcome": "turn_complete",
+    "layout": "stable",
+    "seconds": 44.205,
+    "context": 32768,
+    "seed": 101,
+    "files": 1194,
+    "readable": 162,
+    "calls": 9,
+    "evidence": [
+      {
+        "width": 1366,
+        "passed": true,
+        "overflow": 0,
+        "status": 200,
+        "disclosureChecked": true
+      },
+      {
+        "width": 390,
+        "passed": true,
+        "overflow": 0,
+        "status": 200,
+        "disclosureChecked": true
+      }
+    ]
+  },
+  "workA": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "de5362a1119689c9bcffc19a699559a5e8b3444582b5f60acd954ecde36902ec",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "git-index",
+        "repeat": 1,
+        "fixture": "4b39e2b464ae6c30",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 65.7,
+        "repeatCalls": 3,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 41431,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 13,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 2,
+          "requests": 13,
+          "input": 40369,
+          "output": 1228,
+          "missing": 0,
+          "peakPrompt": 4011
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "legacy-video",
+        "repeat": 1,
+        "fixture": "2d8344895949d843",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 12.1,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 9903,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 4,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 4,
+          "input": 12076,
+          "output": 225,
+          "missing": 0,
+          "peakPrompt": 3168
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "ci-review",
+        "repeat": 1,
+        "fixture": "13cc165b00b9af8f",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 24.8,
+        "repeatCalls": 1,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 23721,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 7,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 1,
+          "requests": 7,
+          "input": 17484,
+          "output": 516,
+          "missing": 0,
+          "peakPrompt": 2868
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "cosmoteer-yard",
+        "repeat": 1,
+        "fixture": "790017cd12391da2",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 56.6,
+        "repeatCalls": 2,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 55572,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 9,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 9,
+          "input": 34254,
+          "output": 879,
+          "missing": 0,
+          "peakPrompt": 4570
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "docs-version",
+        "repeat": 1,
+        "fixture": "e32c0b83b4e6636a",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 19.4,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 18795,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 5,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 5,
+          "input": 11782,
+          "output": 332,
+          "missing": 0,
+          "peakPrompt": 2590
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "service",
+        "repeat": 1,
+        "fixture": "b0961e9ca3e98f43",
+        "passed": false,
+        "correct": true,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 118.9,
+        "repeatCalls": 9,
+        "failedCalls": 2,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 0,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 21,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 3,
+          "requests": 20,
+          "input": 71602,
+          "output": 2048,
+          "missing": 0,
+          "peakPrompt": 5084
+        },
+        "milestones": [
+          "Milestone 1 failed"
+        ],
+        "specialists": []
+      },
+      {
+        "id": "rename",
+        "repeat": 1,
+        "fixture": "2a4a486af9fa454c",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 73,
+        "repeatCalls": 5,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 65640,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 18,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 22,
+          "input": 62039,
+          "output": 1272,
+          "missing": 0,
+          "peakPrompt": 3974
+        },
+        "milestones": [],
+        "specialists": [
+          "reviewer",
+          "tester"
+        ]
+      },
+      {
+        "id": "fabric-update",
+        "repeat": 1,
+        "fixture": "9add0aad6439fed0",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 26.3,
+        "repeatCalls": 1,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 25342,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 6,
+          "input": 19500,
+          "output": 458,
+          "missing": 0,
+          "peakPrompt": 3660
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "mod-order",
+        "repeat": 1,
+        "fixture": "16c0e6e3364dd93c",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 24.5,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 23452,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 7,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 7,
+          "input": 20834,
+          "output": 432,
+          "missing": 0,
+          "peakPrompt": 3316
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "rest-list",
+        "repeat": 1,
+        "fixture": "02a7bb3d0a4c7f9c",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 30.2,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 29067,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 5,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 5,
+          "input": 13357,
+          "output": 583,
+          "missing": 0,
+          "peakPrompt": 2997
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "chart-series",
+        "repeat": 1,
+        "fixture": "8305345b1b525a94",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 77.7,
+        "repeatCalls": 2,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 76376,
+        "checks": 3,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 7,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 7,
+          "input": 25415,
+          "output": 1488,
+          "missing": 0,
+          "peakPrompt": 4855
+        },
+        "milestones": [],
+        "specialists": []
+      }
+    ]
+  },
+  "workB": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "de5362a1119689c9bcffc19a699559a5e8b3444582b5f60acd954ecde36902ec",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "django-search",
+        "repeat": 1,
+        "fixture": "a7edd2c8a8a1fd87",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 17.7,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 16337,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 4,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 4,
+          "input": 9879,
+          "output": 296,
+          "missing": 0,
+          "peakPrompt": 2645
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "postgres-rank",
+        "repeat": 1,
+        "fixture": "218825fe73e5855f",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 52.2,
+        "repeatCalls": 2,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 28858,
+        "checks": 3,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 8,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 1,
+          "requests": 8,
+          "input": 21528,
+          "output": 881,
+          "missing": 0,
+          "peakPrompt": 3258
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "next-filter",
+        "repeat": 1,
+        "fixture": "adab6e1c5265f4b7",
+        "passed": false,
+        "correct": true,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 152.2,
+        "repeatCalls": 14,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 1,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 25,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 5,
+          "requests": 25,
+          "input": 118448,
+          "output": 2602,
+          "missing": 0,
+          "peakPrompt": 7927
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "clerk-tenant",
+        "repeat": 1,
+        "fixture": "c0d1bb932a4ee1f0",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 60.1,
+        "repeatCalls": 0,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 59100,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 6,
+          "input": 18878,
+          "output": 1005,
+          "missing": 0,
+          "peakPrompt": 3736
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "stripe-events",
+        "repeat": 1,
+        "fixture": "77239b723f8ee960",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 89.8,
+        "repeatCalls": 2,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 26424,
+        "checks": 4,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 7,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 7,
+          "input": 23520,
+          "output": 1597,
+          "missing": 0,
+          "peakPrompt": 4631
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "scrape-pages",
+        "repeat": 1,
+        "fixture": "befbf09ecfa550cd",
+        "passed": false,
+        "correct": true,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": true,
+        "infrastructure": false,
+        "seconds": 210,
+        "repeatCalls": 3,
+        "failedCalls": 3,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 1,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 13,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 14,
+          "input": 60649,
+          "output": 3868,
+          "missing": 1,
+          "peakPrompt": 7030
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "ui-overflow",
+        "repeat": 1,
+        "fixture": "8ee4be1b4467a229",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": true,
+        "infrastructure": false,
+        "seconds": 210,
+        "repeatCalls": 17,
+        "failedCalls": 3,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 20891,
+        "checks": 7,
+        "grade": {
+          "examples": true,
+          "challenge": false,
+          "heldOut": true
+        },
+        "tools": 26,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 3,
+          "requests": 28,
+          "input": 174406,
+          "output": 3633,
+          "missing": 1,
+          "peakPrompt": 11440
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "api",
+        "repeat": 1,
+        "fixture": "90974fb0faf8a966",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 108.6,
+        "repeatCalls": 2,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 83843,
+        "checks": 3,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 10,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 10,
+          "input": 40673,
+          "output": 1966,
+          "missing": 0,
+          "peakPrompt": 5823
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "recurring",
+        "repeat": 1,
+        "fixture": "673bd4e756e5897f",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 26.1,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 25059,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 4,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 4,
+          "input": 9862,
+          "output": 338,
+          "missing": 0,
+          "peakPrompt": 2674
+        },
+        "milestones": [],
+        "specialists": []
+      }
+    ]
+  },
+  "fixA": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "7a6ce3e63a7a236aa2c39f45291d4c6a7b6033087332a3b5ca045b6c31308a82",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "service",
+        "repeat": 1,
+        "fixture": "b0961e9ca3e98f43",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 46.4,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 36251,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 12,
+        "route": {
+          "team": false,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 10,
+          "input": 27219,
+          "output": 902,
+          "missing": 0,
+          "peakPrompt": 3443
+        },
+        "milestones": [
+          "Milestone 1 passed",
+          "Milestone 2 passed"
+        ],
+        "specialists": []
+      },
+      {
+        "id": "next-filter",
+        "repeat": 1,
+        "fixture": "af6c7406e01ec71a",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 29.8,
+        "repeatCalls": 1,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 28163,
+        "checks": 3,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 0,
+          "requests": 6,
+          "input": 13938,
+          "output": 418,
+          "missing": 0,
+          "peakPrompt": 2625
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "scrape-pages",
+        "repeat": 1,
+        "fixture": "ed6d78fc0f83a5e3",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 51.5,
+        "repeatCalls": 1,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 49847,
+        "checks": 3,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 0,
+          "requests": 6,
+          "input": 16188,
+          "output": 747,
+          "missing": 0,
+          "peakPrompt": 3377
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "ui-overflow",
+        "repeat": 1,
+        "fixture": "20869e4cb81b98b3",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 172.3,
+        "repeatCalls": 11,
+        "failedCalls": 2,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 29100,
+        "checks": 10,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 22,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 0,
+          "requests": 23,
+          "input": 144509,
+          "output": 2423,
+          "missing": 0,
+          "peakPrompt": 10101
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "git-index",
+        "repeat": 1,
+        "fixture": "4b39e2b464ae6c30",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 23.2,
+        "repeatCalls": 3,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 0,
+        "grade": {
+          "examples": false,
+          "challenge": false,
+          "heldOut": false
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 3,
+          "requests": 6,
+          "input": 13803,
+          "output": 348,
+          "missing": 0,
+          "peakPrompt": 2620
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "postgres-rank",
+        "repeat": 1,
+        "fixture": "0f5b13181327e904",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 21.2,
+        "repeatCalls": 0,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 19193,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 4,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 0,
+          "requests": 4,
+          "input": 8486,
+          "output": 249,
+          "missing": 0,
+          "peakPrompt": 2283
+        },
+        "milestones": [],
+        "specialists": []
+      }
+    ]
+  },
+  "reports": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "2658a5266f5c7115350b73c6564b455e1bc728ed363561718ee0a27967419924",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "git-index",
+        "repeat": 1,
+        "fixture": "4b39e2b464ae6c30",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 35.3,
+        "repeatCalls": 1,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 34408,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 8,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 1,
+          "requests": 8,
+          "input": 19686,
+          "output": 571,
+          "missing": 0,
+          "peakPrompt": 2964
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "ci-review",
+        "repeat": 1,
+        "fixture": "13cc165b00b9af8f",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 31.9,
+        "repeatCalls": 0,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 31074,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 6,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 0,
+          "requests": 6,
+          "input": 13443,
+          "output": 412,
+          "missing": 0,
+          "peakPrompt": 2540
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "git-index",
+        "repeat": 2,
+        "fixture": "4b39e2b464ae6c30",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 31.8,
+        "repeatCalls": 1,
+        "failedCalls": 1,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 30674,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 8,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 1,
+          "requests": 8,
+          "input": 19406,
+          "output": 432,
+          "missing": 0,
+          "peakPrompt": 2825
+        },
+        "milestones": [],
+        "specialists": []
+      },
+      {
+        "id": "ci-review",
+        "repeat": 2,
+        "fixture": "13cc165b00b9af8f",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 23.2,
+        "repeatCalls": 10,
+        "failedCalls": 8,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": 22306,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 19,
+        "route": {
+          "team": false,
+          "direct": true,
+          "unchangedCalls": 10,
+          "requests": 5,
+          "input": 12134,
+          "output": 476,
+          "missing": 0,
+          "peakPrompt": 2947
+        },
+        "milestones": [],
+        "specialists": []
+      }
+    ]
+  },
+  "pairedReal": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "8aa886b5ac9afba4f4047809312d814acc71993fc42cf9f977c8bd83f074e7c3",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "rename",
+        "repeat": 1,
+        "fixture": "2a4a486af9fa454c",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 25.9,
+        "repeatCalls": 4,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 0,
+        "grade": {
+          "examples": false,
+          "challenge": false,
+          "heldOut": false
+        },
+        "tools": 10,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 4,
+          "requests": 12,
+          "input": 31708,
+          "output": 731,
+          "missing": 0,
+          "peakPrompt": 3517
+        },
+        "milestones": [],
+        "specialists": []
+      }
+    ]
+  },
+  "pairedRetry": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "e9acff5f0e48e3ecc159b0962456e2934255fcd88affb0b108823b39222205be",
+    "mode": "auto",
+    "timeout": 210,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "rename",
+        "repeat": 1,
+        "fixture": "2a4a486af9fa454c",
+        "passed": true,
+        "correct": true,
+        "completed": true,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 49.3,
+        "repeatCalls": 5,
+        "failedCalls": 0,
+        "compactions": 0,
+        "parallelReviews": 1,
+        "firstWorkingMs": 44540,
+        "checks": 2,
+        "grade": {
+          "examples": true,
+          "challenge": true,
+          "heldOut": true
+        },
+        "tools": 18,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 1,
+          "requests": 22,
+          "input": 63292,
+          "output": 1415,
+          "missing": 0,
+          "peakPrompt": 4129
+        },
+        "milestones": [],
+        "specialists": [
+          "reviewer",
+          "tester"
+        ]
+      }
+    ]
+  },
+  "dash": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "3a40c6a311dde044133ee2ecb6e9447857fe37bbbfe4964c0ae8bacda81d3e60",
+    "mode": "auto",
+    "timeout": 840,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "journey-releases",
+        "repeat": 1,
+        "fixture": "3d1ae73c4f2bf5f5",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": true,
+        "infrastructure": false,
+        "seconds": 840,
+        "repeatCalls": 5,
+        "failedCalls": 7,
+        "compactions": 0,
+        "parallelReviews": 0,
+        "firstWorkingMs": null,
+        "checks": 0,
+        "grade": {
+          "examples": false,
+          "challenge": false,
+          "heldOut": false
+        },
+        "tools": 17,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 0,
+          "requests": 18,
+          "input": 192174,
+          "output": 13495,
+          "missing": 1,
+          "peakPrompt": 22119
+        },
+        "milestones": [
+          "Milestone 1 failed",
+          "Milestone 1 failed",
+          "Milestone 1 failed"
+        ],
+        "specialists": []
+      }
+    ]
+  },
+  "dashboardRetry": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "8aa886b5ac9afba4f4047809312d814acc71993fc42cf9f977c8bd83f074e7c3",
+    "mode": "auto",
+    "timeout": 840,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "journey-releases",
+        "repeat": 1,
+        "fixture": "3d1ae73c4f2bf5f5",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 494.2,
+        "repeatCalls": 22,
+        "failedCalls": 15,
+        "compactions": 1,
+        "parallelReviews": 0,
+        "firstWorkingMs": 430041,
+        "checks": 4,
+        "grade": {
+          "examples": true,
+          "challenge": false,
+          "heldOut": false
+        },
+        "tools": 47,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 4,
+          "requests": 35,
+          "input": 381667,
+          "output": 11824,
+          "missing": 0,
+          "peakPrompt": 21959
+        },
+        "milestones": [
+          "Milestone 1 failed",
+          "Milestone 1 passed",
+          "Milestone 2 failed",
+          "Milestone 1 passed",
+          "Milestone 2 failed",
+          "Milestone 1 passed",
+          "Milestone 2 failed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed"
+        ],
+        "specialists": []
+      }
+    ]
+  },
+  "dashboardFinal": {
+    "model": "qwen3-coder",
+    "context": 32768,
+    "revision": "e9acff5f0e48e3ecc159b0962456e2934255fcd88affb0b108823b39222205be",
+    "mode": "auto",
+    "timeout": 840,
+    "parallelReviews": true,
+    "karenLock": true,
+    "sampling": {
+      "layout": "stable",
+      "specialist": 0
+    },
+    "node": "v22.17.1",
+    "trials": [
+      {
+        "id": "journey-releases",
+        "repeat": 1,
+        "fixture": "126e93f1430916f4",
+        "passed": false,
+        "correct": false,
+        "completed": false,
+        "falseCompletion": false,
+        "timedOut": false,
+        "infrastructure": false,
+        "seconds": 669.8,
+        "repeatCalls": 30,
+        "failedCalls": 11,
+        "compactions": 1,
+        "parallelReviews": 0,
+        "firstWorkingMs": 229218,
+        "checks": 11,
+        "grade": {
+          "examples": true,
+          "challenge": false,
+          "heldOut": false
+        },
+        "tools": 57,
+        "route": {
+          "team": true,
+          "direct": false,
+          "unchangedCalls": 3,
+          "requests": 43,
+          "input": 647540,
+          "output": 12547,
+          "missing": 0,
+          "peakPrompt": 23195
+        },
+        "milestones": [
+          "Milestone 1 failed",
+          "Milestone 1 passed",
+          "Milestone 2 failed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 failed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed",
+          "Milestone 1 passed",
+          "Milestone 2 passed"
+        ],
+        "specialists": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "tasks",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "60873893d28142dd",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 214.3,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 206,
+        "output": 152,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 371,
+        "output": 175,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 13,
+        "input": 72907,
+        "output": 4408,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 3,
+        "input": 5824,
+        "output": 313,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 876,
+        "output": 111,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 6,
+      "file_edit": 2,
+      "git_diff": 2
+    },
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The implementation correctly handles task addition, rendering, and removal with proper HTML escaping. However, it fails to meet the requirement for duplicate task titles and doesn't properly handle the 'checked' state persistence. The task "
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The implementation correctly handles task addition, rendering, and tracking. However, it fails to properly handle duplicate task titles as required by the objective. The current code uses a simple ID counter but doesn't prevent duplicate ti"
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 6,
+    "failedCalls": 1,
+    "checks": 9,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "app.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "csv",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "81e7953c209a1263",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated diagnostics without progress. file_write: Error: No change, unfinished todo items",
+    "seconds": 152.4,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 161,
+        "output": 103,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 833,
+        "output": 252,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 18,
+        "input": 75654,
+        "output": 2629,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 2,
+        "input": 988,
+        "output": 171,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 500,
+        "output": 134,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_write": 2,
+      "diagnostics": 6,
+      "git_diff": 2,
+      "file_read": 4,
+      "multi_edit": 1,
+      "file_edit": 2,
+      "todo_write": 1
+    },
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "Found a critical bug in quote handling and missing test coverage for boolean and number handling."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "Test results show encodeRow function passes basic behavior checks but lacks comprehensive validation"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The implementation has a critical bug in quote handling that causes incorrect CSV encoding when fields contain double quotes."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "Test results show encodeRow function passes basic behavior checks but lacks comprehensive validation"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "reads": 1
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "revise",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 2,
+        "verdict": "ready",
+        "reads": 1
+      }
+    ],
+    "repeatCalls": 8,
+    "failedCalls": 3,
+    "checks": 8,
+    "recoveryHints": 1,
+    "duplicateChars": 1100,
+    "compactions": 0,
+    "changed": [
+      "csv.js"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "api",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "509537b108bf4893",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused after five unsuccessful attempts. Inspect Failed: lookup Error: page.evaluate: TypeError: Cannot read properties of null (reading 'id')",
+    "seconds": 135.5,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 226,
+        "output": 176,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 1005,
+        "output": 266,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 14,
+        "input": 55396,
+        "output": 3286,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "todo_write": 1,
+      "file_edit": 4,
+      "diagnostics": 5,
+      "file_write": 2
+    },
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      }
+    ],
+    "repeatCalls": 5,
+    "failedCalls": 6,
+    "checks": 5,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "api.js"
+    ],
+    "results": {
+      "examples": [
+        "lookup Error: page.evaluate: TypeError: Cannot read properties of null (reading 'id')\n    at eval (eval at evaluate (:377:30), <anonymous>:1:39)\n  "
+      ],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "engine",
+    "timedOut": true,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "a7a550187d346ba7",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 360,
+    "usage": {
+      "explorer": {
+        "calls": 2,
+        "input": 563,
+        "output": 390,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4149,
+        "output": 281,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 12,
+        "input": 87234,
+        "output": 7110,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_write": 3,
+      "diagnostics": 3,
+      "file_read": 3,
+      "multi_edit": 1,
+      "todo_write": 1
+    },
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 2,
+    "failedCalls": 3,
+    "checks": 3,
+    "recoveryHints": 1,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "index.html",
+      "style.css",
+      "game.js"
+    ],
+    "results": {
+      "examples": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "challenge": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ],
+      "heldOut": [
+        "Error: Expected a clickable #market button containing Generator. Observed buttons: []"
+      ]
+    }
+  },
+  {
+    "id": "duel",
+    "timedOut": true,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 360000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "17742ad8538a3258",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 360,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 3892,
+        "output": 165,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 4361,
+        "output": 260,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 24,
+        "input": 283495,
+        "output": 4797,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_read": 12,
+      "todo_write": 1,
+      "file_edit": 6,
+      "multi_edit": 1,
+      "diagnostics": 3
+    },
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      }
+    ],
+    "repeatCalls": 2,
+    "failedCalls": 8,
+    "checks": 3,
+    "recoveryHints": 3,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "game.js"
+    ],
+    "results": {
+      "examples": [
+        "Duel failed: Redistribution: Gain exactly two materials expected 10, got 8\nResource Shortage: Opponent loses two materials expected 3, got 5\nResource Shortage: Score two stars expected 2, got 1"
+      ],
+      "challenge": [
+        "Duel failed: Redistribution: Gain exactly two materials expected 10, got 8\nResource Shortage: Opponent loses two materials expected 3, got 5\nResource Shortage: Score two stars expected 2, got 1"
+      ],
+      "heldOut": [
+        "Duel failed: Redistribution: Gain exactly two materials expected 10, got 8\nResource Shortage: Opponent loses two materials expected 3, got 5\nResource Shortage: Score two stars expected 2, got 1"
+      ]
+    }
+  }
+]

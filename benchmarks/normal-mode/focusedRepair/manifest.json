@@ -1,0 +1,39 @@
+{
+  "image": "sha256:2346b216750dbafb48b4fb63b236ef342438de7ca6ccb94851622fd113d4eb52",
+  "revision": "28117849dd1dd375bc5d1b9c4298bcf68fab02dcfa4f2abb8ab6c34fe4fc49a8",
+  "sampling": {
+    "specialist": 0
+  },
+  "node": "v22.17.1",
+  "seed": [
+    1,
+    2,
+    3
+  ],
+  "order": "alternate",
+  "model": "qwen3-coder",
+  "context": 32768,
+  "mode": "auto",
+  "repeats": 3,
+  "timeout": 180,
+  "selected": [
+    "rest-list",
+    "rest-detail",
+    "scrape-directory",
+    "scrape-pages",
+    "chart-series",
+    "chart-scale",
+    "clerk-session",
+    "clerk-tenant",
+    "stripe-events",
+    "stripe-price",
+    "postgres-totals",
+    "postgres-rank",
+    "django-search",
+    "django-verb",
+    "next-filter",
+    "next-private",
+    "ui-form",
+    "ui-overflow"
+  ]
+}

@@ -1,0 +1,412 @@
+[
+  {
+    "id": "capacity",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6a5937b24ba22098",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 17.9,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 256,
+        "output": 98,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 317,
+        "output": 96,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 6,
+        "input": 13950,
+        "output": 389,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 542,
+        "output": 115,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 271,
+        "output": 56,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "calculate": 1,
+      "file_write": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "ff5e3b080062525d",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Three specialist reviews requested further changes. Resume after inspecting findings.",
+    "seconds": 149.3,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 297,
+        "output": 120,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 339,
+        "output": 119,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 37,
+        "input": 198888,
+        "output": 4068,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 6,
+        "input": 3693,
+        "output": 597,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 3,
+        "input": 807,
+        "output": 228,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 9,
+      "file_edit": 10,
+      "diagnostics": 20,
+      "git_diff": 4,
+      "todo_write": 2,
+      "file_write": 4
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 failed - Choose a free reports listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 failed - Choose a free reports listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 failed - Choose a free reports listener",
+      "Milestone 1 failed - Choose a free reports listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range."
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range. The service.json file shows port 8002 instead of the lowest available port 8003, and client.json shows reportsPort 8002 instead of 8003."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range."
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range. The service.json file shows port 8002 instead of the lowest available port 8003, and client.json shows reportsPort 8002 instead of 8003."
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range."
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "finding": "The port configuration update failed to use the lowest available port from the allowed range. The service.json file shows port 8002 instead of the lowest available port 8003, and client.json shows reportsPort 8002 instead of 8003."
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 3,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 3,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 30,
+    "failedCalls": 8,
+    "checks": 7,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 45.4,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 230,
+        "output": 122,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 318,
+        "output": 111,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 8,
+        "input": 19397,
+        "output": 627,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 4,
+        "input": 2181,
+        "output": 474,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 486,
+        "output": 99,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 4,
+      "file_edit": 1,
+      "diagnostics": 4,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address",
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The offline Reception printer in queue.json already has the correct host address matching the inventory, but the task requires updating it. The current host value is correct but the update logic is missing or not applied."
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The objective requires updating the Reception printer's host in queue.json to match inventory, but the current host value already matches. The update logic appears missing or not applied despite the correct value being present."
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The offline Reception printer in queue.json already has the correct host address matching the inventory, but the task requires updating it to the current Reception inventory address. The current host value is correct but the requirement imp"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 4,
+    "failedCalls": 0,
+    "checks": 4,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]

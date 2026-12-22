@@ -1,0 +1,493 @@
+[
+  {
+    "id": "printer",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 31.1,
+    "usage": {
+      "lead": {
+        "calls": 8,
+        "input": 16164,
+        "output": 791,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 1,
+    "failedCalls": 0,
+    "checks": 1,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "printer",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "879ed1a4fd9f991d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 24.2,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 230,
+        "output": 122,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 318,
+        "output": 108,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 5,
+        "input": 9708,
+        "output": 299,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 1,
+        "input": 417,
+        "output": 66,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 1,
+        "input": 243,
+        "output": 56,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 2,
+      "file_edit": 1,
+      "diagnostics": 2,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Match the Reception inventory address"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 2
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 0,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "queue.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "capacity",
+    "timedOut": true,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6a5937b24ba22098",
+    "passed": false,
+    "completed": false,
+    "correct": false,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Interrupted",
+    "seconds": 180,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 256,
+        "output": 97,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 2,
+        "input": 793,
+        "output": 270,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 14,
+        "input": 37793,
+        "output": 2101,
+        "missing": 1
+      }
+    },
+    "tools": {
+      "file_read": 5,
+      "file_write": 2,
+      "file_edit": 2,
+      "diagnostics": 4,
+      "todo_write": 1,
+      "apply_patch": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 1
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 2
+      }
+    ],
+    "repeatCalls": 5,
+    "failedCalls": 5,
+    "checks": 2,
+    "recoveryHints": 2,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [
+        "Observed 2 alerts, first drive E. Recompute 100 * freeGiB / totalGiB for every drive. Include exactly 10% and sort by percentage before name."
+      ],
+      "challenge": [
+        "Incorrect tie order or selected drives"
+      ],
+      "heldOut": [
+        "Wrong percentage or extra field"
+      ]
+    }
+  },
+  {
+    "id": "capacity",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "6a5937b24ba22098",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 37,
+    "usage": {
+      "lead": {
+        "calls": 9,
+        "input": 19852,
+        "output": 982,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 3,
+      "file_write": 1,
+      "diagnostics": 6,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array",
+      "Milestone 1 passed - Produce a JSON alerts array"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 5,
+    "failedCalls": 0,
+    "checks": 3,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "capacity.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "single",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "ff5e3b080062525d",
+    "passed": true,
+    "completed": true,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "",
+    "seconds": 43.9,
+    "usage": {
+      "lead": {
+        "calls": 10,
+        "input": 21422,
+        "output": 1070,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 4,
+      "multi_edit": 2,
+      "diagnostics": 6,
+      "git_diff": 1,
+      "todo_write": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [],
+    "roles": [],
+    "repeatCalls": 3,
+    "failedCalls": 0,
+    "checks": 2,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  },
+  {
+    "id": "service",
+    "timedOut": false,
+    "mode": "team",
+    "repeat": 1,
+    "timeout": 180000,
+    "model": "qwen3-coder",
+    "context": 32768,
+    "fixture": "ff5e3b080062525d",
+    "passed": false,
+    "completed": false,
+    "correct": true,
+    "falseCompletion": false,
+    "infrastructure": false,
+    "stopped": "Goal paused: repeated file_read without progress. The code fails to preserve the original port when no free port is available in the allowed range. Instead of keeping the original port 8002 (which is allowed and occupied), it assigns the first allowed port 8000, violating the requirement to preserve the original port when it's within the allowed range. In service.json, original port 8002 is occupi",
+    "seconds": 173.8,
+    "usage": {
+      "explorer": {
+        "calls": 1,
+        "input": 297,
+        "output": 123,
+        "missing": 0
+      },
+      "planner": {
+        "calls": 1,
+        "input": 342,
+        "output": 122,
+        "missing": 0
+      },
+      "lead": {
+        "calls": 17,
+        "input": 52190,
+        "output": 3654,
+        "missing": 0
+      },
+      "reviewer": {
+        "calls": 4,
+        "input": 2378,
+        "output": 571,
+        "missing": 0
+      },
+      "tester": {
+        "calls": 2,
+        "input": 538,
+        "output": 179,
+        "missing": 0
+      }
+    },
+    "tools": {
+      "file_read": 12,
+      "multi_edit": 2,
+      "diagnostics": 6,
+      "git_diff": 1
+    },
+    "milestones": [
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener",
+      "Milestone 1 passed - Choose a free reports listener",
+      "Milestone 2 passed - Align client and listener"
+    ],
+    "reviews": [
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The code correctly identifies the lowest available port and updates both configuration files. However, it fails to preserve the original port value in service.json when no free port is available in the allowed range, instead using the first"
+      },
+      {
+        "role": "reviewer",
+        "run": 1,
+        "verdict": "revise",
+        "finding": "The code fails to preserve the original port when no free port is available in the allowed range. Instead of keeping the original port 8002, it incorrectly assigns the first allowed port 8000 which is occupied by 'catalog'. This violates th"
+      },
+      {
+        "role": "tester",
+        "run": 1,
+        "verdict": "pass"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The code correctly identifies the lowest available port and updates both configuration files. However, it fails to preserve the original port value in service.json when no free port is available in the allowed range, instead using the first"
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "finding": "The code fails to preserve the original port when no free port is available in the allowed range. Instead of keeping the original port 8002 (which is allowed and occupied), it assigns the first allowed port 8000, violating the requirement t"
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass"
+      }
+    ],
+    "roles": [
+      {
+        "role": "explorer",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 3
+      },
+      {
+        "role": "planner",
+        "run": 0,
+        "verdict": "ready",
+        "reads": 0
+      },
+      {
+        "role": "reviewer",
+        "run": 2,
+        "verdict": "revise",
+        "reads": 3
+      },
+      {
+        "role": "tester",
+        "run": 2,
+        "verdict": "pass",
+        "reads": 0
+      }
+    ],
+    "repeatCalls": 11,
+    "failedCalls": 0,
+    "checks": 4,
+    "recoveryHints": 0,
+    "duplicateChars": 0,
+    "compactions": 0,
+    "changed": [
+      "service.json",
+      "client.json"
+    ],
+    "results": {
+      "examples": [],
+      "challenge": [],
+      "heldOut": []
+    }
+  }
+]
